@@ -1,0 +1,2273 @@
+# Copyright (C) 2026 UNIFYPIXELS
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Pixelpup 0.30.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pixelpup\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Nederlands\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-15T16:41:32+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: pixelpup\n"
+"Language: nl_NL\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: pixelpup.php
+#: includes/class-pixelpup-admin.php:33
+#: includes/class-pixelpup-admin.php:41
+msgid "Pixelpup"
+msgstr ""
+
+#. Description of the plugin
+#: pixelpup.php
+#: includes/pro/class-pixelpup-updater.php:251
+msgid "Media library manager with folders. Stable URLs, big libraries, its own interface."
+msgstr "Beheerder voor de mediabibliotheek met mappen. Stabiele URL's, grote bibliotheken, eigen interface."
+
+#. Author of the plugin
+#: pixelpup.php
+msgid "UNIFYPIXELS"
+msgstr ""
+
+#: includes/class-pixelpup-admin.php:32
+#: includes/class-pixelpup-admin.php:41
+#: includes/class-pixelpup-settings.php:84
+msgid "Media manager"
+msgstr "Mediabeheer"
+
+#: includes/class-pixelpup-admin.php:60
+msgid "Pixelpup needs JavaScript to work."
+msgstr "Pixelpup heeft JavaScript nodig om te werken."
+
+#: includes/class-pixelpup-lifecycle.php:37
+msgid "Open Pixelpup"
+msgstr "Pixelpup openen"
+
+#: includes/class-pixelpup-lifecycle.php:38
+#: includes/class-pixelpup-settings.php:85
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/class-pixelpup-rest.php:271
+#: includes/class-pixelpup-rest.php:327
+msgid "The folder needs a name."
+msgstr "De map heeft een naam nodig."
+
+#: includes/class-pixelpup-rest.php:291
+msgid "Nothing to reorder."
+msgstr "Niets om te herordenen."
+
+#: includes/class-pixelpup-rest.php:297
+#: includes/class-pixelpup-rest.php:321
+#: includes/class-pixelpup-rest.php:367
+#: includes/class-pixelpup-rest.php:600
+#: includes/class-pixelpup-rest.php:702
+#: includes/pro/class-pixelpup-shares.php:169
+msgid "Folder not found."
+msgstr "Map niet gevonden."
+
+#: includes/class-pixelpup-rest.php:302
+msgid "Only folders at the same level can be reordered."
+msgstr "Alleen mappen van hetzelfde niveau kunnen opnieuw worden geordend."
+
+#: includes/class-pixelpup-rest.php:334
+msgid "A folder cannot be moved inside itself."
+msgstr "Een map kan niet in zichzelf worden verplaatst."
+
+#: includes/class-pixelpup-rest.php:559
+msgid "Media not found."
+msgstr "Media niet gevonden."
+
+#: includes/class-pixelpup-rest.php:562
+msgid "You are not allowed to edit this media."
+msgstr "Je mag dit media-item niet bewerken."
+
+#: includes/class-pixelpup-rest.php:624
+msgid "You cannot move a whole selection of the library."
+msgstr "Je kunt geen hele selectie van de bibliotheek verplaatsen."
+
+#: includes/class-pixelpup-rest.php:641
+msgid "Nothing to move."
+msgstr "Niets om te verplaatsen."
+
+#: includes/class-pixelpup-rest.php:707
+msgid "Nothing to delete."
+msgstr "Niets om te verwijderen."
+
+#: includes/class-pixelpup-settings.php:84
+msgid "Manager"
+msgstr "Beheer"
+
+#: includes/class-pixelpup-settings.php:85
+#: includes/class-pixelpup-settings.php:96
+msgid "Pixelpup settings"
+msgstr "Pixelpup-instellingen"
+
+#: includes/class-pixelpup-settings.php:98
+msgid "Settings saved."
+msgstr "Instellingen opgeslagen."
+
+#: includes/class-pixelpup-settings.php:105
+msgid "Language"
+msgstr "Taal"
+
+#: includes/class-pixelpup-settings.php:107
+msgid "Automatic (WordPress language)"
+msgstr "Automatisch (taal van WordPress)"
+
+#: includes/class-pixelpup-settings.php:112
+msgid "The language of Pixelpup for you. Other users keep their own choice."
+msgstr "De taal van Pixelpup voor jou. Andere gebruikers behouden hun eigen keuze."
+
+#: includes/class-pixelpup-settings.php:115
+msgid "Uninstall"
+msgstr "Verwijderen"
+
+#: includes/class-pixelpup-settings.php:117
+msgid "Delete Pixelpup data when the plugin is deleted"
+msgstr "Pixelpup-gegevens verwijderen wanneer de plugin wordt verwijderd"
+
+#: includes/class-pixelpup-settings.php:118
+msgid "Removes the folders, the shared links and the results of the unused media scan. Your media files are never deleted."
+msgstr "Verwijdert de mappen, de gedeelde links en de resultaten van de scan op ongebruikte media. Je mediabestanden worden nooit verwijderd."
+
+#: includes/class-pixelpup-settings.php:121
+msgid "About"
+msgstr "Info"
+
+#. translators: 1: plugin version, 2: edition name (Pro or Free)
+#: includes/class-pixelpup-settings.php:125
+msgid "Pixelpup %1$s, %2$s edition"
+msgstr "Pixelpup %1$s, editie %2$s"
+
+#: includes/class-pixelpup-settings.php:127
+#: assets/modal.js:66
+#: build/manager.js:1504
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/class-pixelpup-settings.php:127
+#: assets/modal.js:66
+#: build/manager.js:1504
+msgid "Free"
+msgstr "Gratis"
+
+#: includes/class-pixelpup-settings.php:131
+#: build/manager.js:720
+msgid "Save changes"
+msgstr "Wijzigingen opslaan"
+
+#: includes/class-pixelpup-settings.php:141
+msgid "You cannot change these settings."
+msgstr "Je kunt deze instellingen niet wijzigen."
+
+#: includes/class-pixelpup-taxonomy.php:38
+#: assets/modal.js:87
+#: build/manager.js:283
+#: build/manager.js:1523
+msgid "Folders"
+msgstr "Mappen"
+
+#: includes/class-pixelpup-taxonomy.php:39
+#: build/manager.js:720
+#: build/manager.js:725
+msgid "Folder"
+msgstr "Map"
+
+#: includes/pro/class-pixelpup-alt-bulk.php:77
+msgid "Write the alternative text first."
+msgstr "Schrijf eerst de alternatieve tekst."
+
+#: includes/pro/class-pixelpup-alt-bulk.php:102
+msgid "No media chosen."
+msgstr "Geen media gekozen."
+
+#: includes/pro/class-pixelpup-license.php:164
+#: includes/pro/class-pixelpup-license.php:451
+#: includes/pro/class-pixelpup-license.php:479
+#: includes/pro/class-pixelpup-license.php:494
+#: includes/pro/class-pixelpup-license.php:528
+#: includes/pro/class-pixelpup-license.php:554
+msgid "The licence server sent an answer that could not be verified."
+msgstr "De licentieserver stuurde een antwoord dat niet kon worden geverifieerd."
+
+#. translators: %s: technical reason, e.g. "cURL error 6: Could not resolve host"
+#: includes/pro/class-pixelpup-license.php:236
+msgid "The licence server cannot be reached right now (%s)."
+msgstr "De licentieserver is op dit moment niet bereikbaar (%s)."
+
+#. translators: %d: HTTP status code
+#: includes/pro/class-pixelpup-license.php:244
+msgid "The licence server had a problem (error %d). Try again in a few minutes."
+msgstr "De licentieserver had een probleem (fout %d). Probeer het over een paar minuten opnieuw."
+
+#. translators: %d: HTTP status code, 0 when none
+#: includes/pro/class-pixelpup-license.php:248
+msgid "The licence server sent an unexpected answer (HTTP %d). A firewall or security rule may be blocking this site."
+msgstr "De licentieserver stuurde een onverwacht antwoord (HTTP %d). Een firewall of beveiligingsregel blokkeert deze site mogelijk."
+
+#: includes/pro/class-pixelpup-license.php:410
+msgid "This does not look like a licence key. It starts with PXPUP and has four groups of five characters."
+msgstr "Dit lijkt geen licentiesleutel. Hij begint met PXPUP en heeft vier groepen van vijf tekens."
+
+#. translators: 1: sites in use, 2: sites allowed
+#: includes/pro/class-pixelpup-license.php:437
+msgid "This licence is already used on %1$d sites out of %2$d."
+msgstr "Deze licentie wordt al gebruikt op %1$d van de %2$d sites."
+
+#: includes/pro/class-pixelpup-license.php:455
+msgid "Too many attempts. Wait a few minutes before trying again."
+msgstr "Te veel pogingen. Wacht een paar minuten voordat je het opnieuw probeert."
+
+#: includes/pro/class-pixelpup-license.php:457
+msgid "This key does not exist. Check it in the purchase e-mail, with no space before or after."
+msgstr "Deze sleutel bestaat niet. Controleer hem in de aankoop-e-mail, zonder spatie ervoor of erna."
+
+#: includes/pro/class-pixelpup-license.php:468
+#: includes/pro/class-pixelpup-license.php:513
+#: includes/pro/class-pixelpup-license.php:547
+msgid "No licence is activated on this site."
+msgstr "Op deze site is geen licentie geactiveerd."
+
+#: includes/pro/class-pixelpup-license.php:491
+msgid "This licence was deactivated for this site, from another site or from your account. Activate it again to use Pro."
+msgstr "Deze licentie is voor deze site gedeactiveerd, vanaf een andere site of vanuit je account. Activeer haar opnieuw om Pro te gebruiken."
+
+#: includes/pro/class-pixelpup-license.php:524
+msgid "The licence server cannot be reached, so the slot was not freed. Try again in a few minutes."
+msgstr "De licentieserver is niet bereikbaar, dus de plek is niet vrijgemaakt. Probeer het over een paar minuten opnieuw."
+
+#: includes/pro/class-pixelpup-license.php:632
+msgid "Activate your Pixelpup Pro licence to use this feature."
+msgstr "Activeer je Pixelpup Pro-licentie om deze functie te gebruiken."
+
+#: includes/pro/class-pixelpup-license.php:634
+msgid "Your Pixelpup Pro licence is no longer valid (refunded or cancelled), so this feature is locked. Your folders and everything already done stay in place."
+msgstr "Je Pixelpup Pro-licentie is niet meer geldig (terugbetaald of geannuleerd), dus deze functie is vergrendeld. Je mappen en alles wat al is gedaan blijven staan."
+
+#: includes/pro/class-pixelpup-license.php:635
+msgid "Your Pixelpup Pro licence has expired, so this feature is locked. Renew the licence to use it again. Your folders and everything already done stay in place."
+msgstr "Je Pixelpup Pro-licentie is verlopen, dus deze functie is vergrendeld. Verleng de licentie om hem weer te gebruiken. Je mappen en alles wat al is gedaan blijven staan."
+
+#: includes/pro/class-pixelpup-license.php:670
+msgid "Pixelpup licence"
+msgstr "Pixelpup-licentie"
+
+#: includes/pro/class-pixelpup-license.php:670
+#: includes/pro/class-pixelpup-license.php:880
+msgid "Licence"
+msgstr "Licentie"
+
+#. translators: 1: expiry date, 2: last day of the grace period
+#: includes/pro/class-pixelpup-license.php:691
+msgid "Your Pixelpup Pro licence expired on %1$s. Pro stays active until %2$s; after that, new Pro actions are locked. Your folders stay in place."
+msgstr "Je Pixelpup Pro-licentie is verlopen op %1$s. Pro blijft actief tot %2$s; daarna worden nieuwe Pro-acties vergrendeld. Je mappen blijven staan."
+
+#: includes/pro/class-pixelpup-license.php:697
+msgid "Pixelpup Pro is locked because the licence has expired. Your folders and everything already done stay in place."
+msgstr "Pixelpup Pro is vergrendeld omdat de licentie is verlopen. Je mappen en alles wat al is gedaan blijven staan."
+
+#: includes/pro/class-pixelpup-license.php:702
+msgid "Open the licence screen"
+msgstr "Het licentiescherm openen"
+
+#: includes/pro/class-pixelpup-license.php:759
+#: includes/pro/class-pixelpup-license.php:773
+#: includes/pro/class-pixelpup-license.php:807
+#: includes/pro/class-pixelpup-updater.php:354
+msgid "You are not allowed to do this."
+msgstr "Je mag dit niet doen."
+
+#: includes/pro/class-pixelpup-license.php:883
+msgid "Development build"
+msgstr "Ontwikkelversie"
+
+#: includes/pro/class-pixelpup-license.php:883
+msgid "The licence is not applied yet: every Pro feature stays available. It will be applied once the licence server is in service."
+msgstr "De licentie wordt nog niet toegepast: alle Pro-functies blijven beschikbaar. Ze wordt toegepast zodra de licentieserver in gebruik is."
+
+#: includes/pro/class-pixelpup-license.php:887
+msgid "Licence activated on this site."
+msgstr "Licentie geactiveerd op deze site."
+
+#: includes/pro/class-pixelpup-license.php:888
+msgid "Licence deactivated on this site. The slot is free again."
+msgstr "Licentie gedeactiveerd op deze site. De plek is weer vrij."
+
+#: includes/pro/class-pixelpup-license.php:889
+msgid "Licence checked."
+msgstr "Licentie gecontroleerd."
+
+#: includes/pro/class-pixelpup-license.php:902
+msgid "Your trial ends today"
+msgstr "Je proefperiode eindigt vandaag"
+
+#. translators: %d: days left
+#: includes/pro/class-pixelpup-license.php:902
+msgid "Your trial ends in %d day"
+msgid_plural "Your trial ends in %d days"
+msgstr[0] "Je proefperiode eindigt over %d dag"
+msgstr[1] "Je proefperiode eindigt over %d dagen"
+
+#. translators: %d: days left
+#: includes/pro/class-pixelpup-license.php:903
+msgid "After that, new Pro actions are locked. Your folders and everything already done stay in place."
+msgstr "Daarna worden nieuwe Pro-acties vergrendeld. Je mappen en alles wat al is gedaan blijven staan."
+
+#. translators: 1: days left, 2: end date
+#: includes/pro/class-pixelpup-license.php:904
+#: includes/pro/class-pixelpup-license.php:933
+#: includes/pro/class-pixelpup-license.php:967
+msgid "Buy Pixelpup Pro"
+msgstr "Pixelpup Pro kopen"
+
+#. translators: %s: date
+#: includes/pro/class-pixelpup-license.php:909
+msgid "Your licence expired on %s"
+msgstr "Je licentie is verlopen op %s"
+
+#. translators: 1: days left, 2: last day
+#: includes/pro/class-pixelpup-license.php:913
+msgid "Pixelpup Pro stays active for %1$d more day, until %2$s. After that date, new Pro actions are locked. Your folders and everything already done stay in place."
+msgid_plural "Pixelpup Pro stays active for %1$d more days, until %2$s. After that date, new Pro actions are locked. Your folders and everything already done stay in place."
+msgstr[0] "Pixelpup Pro blijft nog %1$d dag actief, tot %2$s. Na die datum worden nieuwe Pro-acties vergrendeld. Je mappen en alles wat al is gedaan blijven staan."
+msgstr[1] "Pixelpup Pro blijft nog %1$d dagen actief, tot %2$s. Na die datum worden nieuwe Pro-acties vergrendeld. Je mappen en alles wat al is gedaan blijven staan."
+
+#: includes/pro/class-pixelpup-license.php:918
+#: includes/pro/class-pixelpup-license.php:935
+msgid "Renew the licence"
+msgstr "De licentie verlengen"
+
+#. translators: %s: date
+#: includes/pro/class-pixelpup-license.php:924
+msgid "Your trial ended on %s"
+msgstr "Je proefperiode is geëindigd op %s"
+
+#. translators: %s: date
+#: includes/pro/class-pixelpup-license.php:924
+msgid "This licence is no longer valid"
+msgstr "Deze licentie is niet meer geldig"
+
+#. translators: %s: date
+#: includes/pro/class-pixelpup-license.php:924
+msgid "Pixelpup Pro has been locked since %s"
+msgstr "Pixelpup Pro is vergrendeld sinds %s"
+
+#. translators: %s: date
+#: includes/pro/class-pixelpup-license.php:924
+msgid "Pixelpup Pro is locked"
+msgstr "Pixelpup Pro is vergrendeld"
+
+#: includes/pro/class-pixelpup-license.php:926
+msgid "It was refunded or cancelled, so Pro is locked. If you think this is a mistake, write to us and we will sort it out."
+msgstr "Ze is terugbetaald of geannuleerd, dus Pro is vergrendeld. Denk je dat dit een vergissing is, schrijf ons dan en we lossen het op."
+
+#: includes/pro/class-pixelpup-license.php:928
+#: includes/pro/class-pixelpup-license.php:947
+msgid "Locked"
+msgstr "Vergrendeld"
+
+#: includes/pro/class-pixelpup-license.php:928
+msgid "Optimize and convert new images"
+msgstr "Nieuwe afbeeldingen optimaliseren en converteren"
+
+#: includes/pro/class-pixelpup-license.php:928
+msgid "Duplicates, unused media, alt text in bulk, new share links"
+msgstr "Dubbele bestanden, ongebruikte media, alternatieve teksten in bulk, nieuwe deellinks"
+
+#: includes/pro/class-pixelpup-license.php:928
+msgid "Plugin updates"
+msgstr "Plugin-updates"
+
+#: includes/pro/class-pixelpup-license.php:929
+msgid "Still active"
+msgstr "Nog actief"
+
+#: includes/pro/class-pixelpup-license.php:929
+msgid "Your folders and their organization"
+msgstr "Je mappen en hun indeling"
+
+#: includes/pro/class-pixelpup-license.php:929
+msgid "Images already converted and their redirects"
+msgstr "Reeds geconverteerde afbeeldingen en hun doorverwijzingen"
+
+#: includes/pro/class-pixelpup-license.php:929
+msgid "Restoring the original of an image"
+msgstr "Het origineel van een afbeelding terugzetten"
+
+#: includes/pro/class-pixelpup-license.php:929
+msgid "Share links already created"
+msgstr "Reeds gemaakte deellinks"
+
+#: includes/pro/class-pixelpup-license.php:931
+msgid "Contact us"
+msgstr "Neem contact met ons op"
+
+#: includes/pro/class-pixelpup-license.php:941
+msgid "The licence cannot be verified right now"
+msgstr "De licentie kan op dit moment niet worden geverifieerd"
+
+#: includes/pro/class-pixelpup-license.php:941
+msgid "Pixelpup Pro stays as it is. A new attempt is made automatically in 24 hours. Nothing to do on your side."
+msgstr "Pixelpup Pro blijft zoals het is. Over 24 uur wordt automatisch een nieuwe poging gedaan. Je hoeft niets te doen."
+
+#: includes/pro/class-pixelpup-license.php:945
+msgid "Active"
+msgstr "Actief"
+
+#: includes/pro/class-pixelpup-license.php:946
+msgid "Expired, grace period"
+msgstr "Verlopen, respijtperiode"
+
+#: includes/pro/class-pixelpup-license.php:951
+msgid "Trial"
+msgstr "Proef"
+
+#. translators: %d: number of sites
+#: includes/pro/class-pixelpup-license.php:956
+msgid "Pixelpup Pro, %d site"
+msgid_plural "Pixelpup Pro, %d sites"
+msgstr[0] "Pixelpup Pro, %d site"
+msgstr[1] "Pixelpup Pro, %d sites"
+
+#: includes/pro/class-pixelpup-license.php:960
+msgid "Key"
+msgstr "Sleutel"
+
+#: includes/pro/class-pixelpup-license.php:961
+msgid "This site"
+msgstr "Deze site"
+
+#: includes/pro/class-pixelpup-license.php:963
+msgid "Sites used"
+msgstr "Gebruikte sites"
+
+#. translators: 1: used, 2: allowed
+#: includes/pro/class-pixelpup-license.php:963
+msgid "%1$d of %2$d"
+msgstr "%1$d van %2$d"
+
+#: includes/pro/class-pixelpup-license.php:965
+msgid "Free trial"
+msgstr "Gratis proefperiode"
+
+#. translators: 1: days left, 2: end date
+#: includes/pro/class-pixelpup-license.php:966
+msgid "%1$d day left, until %2$s"
+msgid_plural "%1$d days left, until %2$s"
+msgstr[0] "Nog %1$d dag, tot %2$s"
+msgstr[1] "Nog %1$d dagen, tot %2$s"
+
+#: includes/pro/class-pixelpup-license.php:969
+#: includes/pro/class-pixelpup-updater.php:369
+msgid "Updates"
+msgstr "Updates"
+
+#: includes/pro/class-pixelpup-license.php:969
+msgid "Expired on"
+msgstr "Verlopen op"
+
+#. translators: %s: date
+#: includes/pro/class-pixelpup-license.php:970
+msgid "Included until %s"
+msgstr "Inbegrepen tot %s"
+
+#: includes/pro/class-pixelpup-license.php:974
+msgid "Deactivate on this site"
+msgstr "Op deze site deactiveren"
+
+#: includes/pro/class-pixelpup-license.php:975
+#: includes/pro/class-pixelpup-updater.php:408
+msgid "Check now"
+msgstr "Nu controleren"
+
+#: includes/pro/class-pixelpup-license.php:976
+#: includes/pro/class-pixelpup-license.php:1022
+msgid "Manage my sites and billing"
+msgstr "Mijn sites en facturatie beheren"
+
+#: includes/pro/class-pixelpup-license.php:977
+msgid "Deactivating frees a slot: you can activate the licence on another site. Pro features of this site get locked."
+msgstr "Deactiveren maakt een plek vrij: je kunt de licentie op een andere site activeren. De Pro-functies van deze site worden vergrendeld."
+
+#: includes/pro/class-pixelpup-license.php:993
+msgid "Free a slot by deactivating the licence on one of these sites, then try again. Or switch to a plan with more sites."
+msgstr "Maak een plek vrij door de licentie op een van deze sites te deactiveren en probeer het dan opnieuw. Of kies een abonnement met meer sites."
+
+#. translators: %s: time since
+#: includes/pro/class-pixelpup-license.php:995
+msgid "active for %s"
+msgstr "actief sinds %s"
+
+#: includes/pro/class-pixelpup-license.php:998
+msgid "Deactivate"
+msgstr "Deactiveren"
+
+#: includes/pro/class-pixelpup-license.php:1008
+msgid "Try the activation again"
+msgstr "De activering opnieuw proberen"
+
+#: includes/pro/class-pixelpup-license.php:1009
+msgid "Switch to a plan with more sites"
+msgstr "Overstappen op een abonnement met meer sites"
+
+#: includes/pro/class-pixelpup-license.php:1012
+msgid "Activate Pixelpup Pro"
+msgstr "Pixelpup Pro activeren"
+
+#: includes/pro/class-pixelpup-license.php:1016
+msgid "Licence key"
+msgstr "Licentiesleutel"
+
+#: includes/pro/class-pixelpup-license.php:1018
+msgid "Activate the licence"
+msgstr "De licentie activeren"
+
+#: includes/pro/class-pixelpup-license.php:1022
+msgid "The key is in the purchase e-mail."
+msgstr "De sleutel staat in de aankoop-e-mail."
+
+#: includes/pro/class-pixelpup-merge.php:327
+msgid "Nothing to merge."
+msgstr "Niets om samen te voegen."
+
+#: includes/pro/class-pixelpup-merge.php:336
+msgid "These files are not identical."
+msgstr "Deze bestanden zijn niet identiek."
+
+#: includes/pro/class-pixelpup-optimize.php:203
+msgid "You cannot edit this media."
+msgstr "Je kunt dit media-item niet bewerken."
+
+#: includes/pro/class-pixelpup-optimize.php:210
+msgid "Only JPEG, PNG and WebP images can be optimized."
+msgstr "Alleen JPEG-, PNG- en WebP-afbeeldingen kunnen worden geoptimaliseerd."
+
+#: includes/pro/class-pixelpup-optimize.php:214
+msgid "The file of this media is missing on the server."
+msgstr "Het bestand van dit media-item ontbreekt op de server."
+
+#: includes/pro/class-pixelpup-optimize.php:260
+msgid "No optimized file received."
+msgstr "Geen geoptimaliseerd bestand ontvangen."
+
+#: includes/pro/class-pixelpup-optimize.php:269
+msgid "Converting to another format rewrites the pages that use the image. Ask an editor or an administrator."
+msgstr "Converteren naar een ander formaat herschrijft de pagina's die de afbeelding gebruiken. Vraag het aan een redacteur of beheerder."
+
+#: includes/pro/class-pixelpup-optimize.php:272
+msgid "The converted image must be WebP or AVIF."
+msgstr "De geconverteerde afbeelding moet WebP of AVIF zijn."
+
+#: includes/pro/class-pixelpup-optimize.php:275
+msgid "Your server cannot process this image format."
+msgstr "Je server kan dit afbeeldingsformaat niet verwerken."
+
+#: includes/pro/class-pixelpup-optimize.php:280
+msgid "The optimized image is not smaller than the current one."
+msgstr "De geoptimaliseerde afbeelding is niet kleiner dan de huidige."
+
+#: includes/pro/class-pixelpup-optimize.php:288
+msgid "The original could not be kept, so nothing was changed."
+msgstr "Het origineel kon niet worden bewaard, dus er is niets gewijzigd."
+
+#: includes/pro/class-pixelpup-optimize.php:318
+#: includes/pro/class-pixelpup-optimize.php:377
+#: includes/pro/class-pixelpup-optimize.php:474
+msgid "The file could not be replaced."
+msgstr "Het bestand kon niet worden vervangen."
+
+#: includes/pro/class-pixelpup-optimize.php:457
+msgid "The original is no longer available."
+msgstr "Het origineel is niet meer beschikbaar."
+
+#: includes/pro/class-pixelpup-share-page.php:286
+#: build/manager.js:1736
+msgid "Shared with Pixelpup"
+msgstr "Gedeeld met Pixelpup"
+
+#: includes/pro/class-pixelpup-shares.php:295
+#: build/manager.js:1873
+msgid "This folder has no file to share."
+msgstr "Deze map bevat geen bestanden om te delen."
+
+#: includes/pro/class-pixelpup-shares.php:298
+msgid "This folder has too many files for a single ZIP (65,535 at most). Share a sub-folder instead."
+msgstr "Deze map bevat te veel bestanden voor één ZIP (maximaal 65.535). Deel in plaats daarvan een submap."
+
+#. translators: %s: biggest size allowed, like "2 GB"
+#. translators: %s: biggest size, like "2 GB"
+#: includes/pro/class-pixelpup-shares.php:305
+#: build/manager.js:1871
+msgid "This folder is bigger than the %s a link can share. Share a sub-folder instead."
+msgstr "Deze map is groter dan de %s die een link kan delen. Deel in plaats daarvan een submap."
+
+#: includes/pro/class-pixelpup-shares.php:334
+msgid "The link could not be created."
+msgstr "De link kon niet worden gemaakt."
+
+#: includes/pro/class-pixelpup-shares.php:521
+#: includes/pro/class-pixelpup-shares.php:697
+#: includes/pro/class-pixelpup-shares.php:705
+#: includes/pro/class-pixelpup-shares.php:720
+#: includes/pro/class-pixelpup-shares.php:761
+msgid "This link does not work"
+msgstr "Deze link werkt niet"
+
+#: includes/pro/class-pixelpup-shares.php:521
+msgid "The link is wrong, or the person who shared it stopped the sharing."
+msgstr "De link is onjuist, of de persoon die hem deelde heeft het delen gestopt."
+
+#: includes/pro/class-pixelpup-shares.php:524
+msgid "This link has expired"
+msgstr "Deze link is verlopen"
+
+#: includes/pro/class-pixelpup-shares.php:524
+msgid "Ask the person who shared it to send you a new link."
+msgstr "Vraag de persoon die hem deelde om je een nieuwe link te sturen."
+
+#: includes/pro/class-pixelpup-shares.php:553
+msgid "Too many wrong passwords. Try again in 15 minutes."
+msgstr "Te veel onjuiste wachtwoorden. Probeer het over 15 minuten opnieuw."
+
+#: includes/pro/class-pixelpup-shares.php:563
+msgid "The password is not right."
+msgstr "Het wachtwoord is onjuist."
+
+#. translators: %s: date and time
+#: includes/pro/class-pixelpup-shares.php:649
+msgid "Available until %s"
+msgstr "Beschikbaar tot %s"
+
+#: includes/pro/class-pixelpup-shares.php:652
+#: build/manager.js:1736
+#: build/manager.js:1806
+msgid "No expiry date"
+msgstr "Geen vervaldatum"
+
+#. translators: 1: number of files, 2: size like "12 MB"
+#: includes/pro/class-pixelpup-shares.php:657
+msgid "%1$s file · %2$s"
+msgid_plural "%1$s files · %2$s"
+msgstr[0] "%1$s bestand · %2$s"
+msgstr[1] "%1$s bestanden · %2$s"
+
+#: includes/pro/class-pixelpup-shares.php:664
+#: build/manager.js:1873
+msgid "Password"
+msgstr "Wachtwoord"
+
+#: includes/pro/class-pixelpup-shares.php:669
+#: build/manager.js:1736
+msgid "Download (.zip)"
+msgstr "Downloaden (.zip)"
+
+#: includes/pro/class-pixelpup-shares.php:697
+#: includes/pro/class-pixelpup-shares.php:720
+msgid "There is nothing to download."
+msgstr "Er valt niets te downloaden."
+
+#: includes/pro/class-pixelpup-shares.php:705
+msgid "The folder is no longer shared."
+msgstr "De map wordt niet meer gedeeld."
+
+#: includes/pro/class-pixelpup-shares.php:761
+msgid "The files cannot be packed into a single ZIP."
+msgstr "De bestanden kunnen niet in één ZIP worden verpakt."
+
+#: includes/pro/class-pixelpup-shares.php:773
+msgid "Too many downloads at once"
+msgstr "Te veel downloads tegelijk"
+
+#: includes/pro/class-pixelpup-shares.php:773
+msgid "This link is being downloaded several times right now. Try again in a minute."
+msgstr "Deze link wordt op dit moment meerdere keren gedownload. Probeer het over een minuut opnieuw."
+
+#. translators: PHP date format for a date with the time, as written in your language.
+#: includes/pro/class-pixelpup-shares.php:900
+msgid "F j, Y, g:i a"
+msgstr "j F Y, H:i"
+
+#: includes/pro/class-pixelpup-updater.php:271
+msgid "Updates need a valid licence. Open Pixelpup > Licence."
+msgstr "Voor updates is een geldige licentie nodig. Open Pixelpup > Licentie."
+
+#: includes/pro/class-pixelpup-updater.php:276
+msgid "No update is available for this licence right now."
+msgstr "Er is op dit moment geen update beschikbaar voor deze licentie."
+
+#: includes/pro/class-pixelpup-updater.php:283
+msgid "The update could not be downloaded. Try again in a few minutes."
+msgstr "De update kon niet worden gedownload. Probeer het over een paar minuten opnieuw."
+
+#: includes/pro/class-pixelpup-updater.php:304
+msgid "The downloaded update does not match its signature, so it was not installed."
+msgstr "De gedownloade update komt niet overeen met zijn handtekening en is daarom niet geïnstalleerd."
+
+#: includes/pro/class-pixelpup-updater.php:317
+msgid "The downloaded update is not a valid Pixelpup Pro package, so it was not installed."
+msgstr "De gedownloade update is geen geldig Pixelpup Pro-pakket en is daarom niet geïnstalleerd."
+
+#: includes/pro/class-pixelpup-updater.php:371
+msgid "Updates are locked until the licence is active."
+msgstr "Updates zijn vergrendeld totdat de licentie actief is."
+
+#. translators: 1: installed version, 2: new version
+#: includes/pro/class-pixelpup-updater.php:379
+msgid "Installed version: %1$s. Version %2$s is available."
+msgstr "Geïnstalleerde versie: %1$s. Versie %2$s is beschikbaar."
+
+#. translators: %s: installed version
+#: includes/pro/class-pixelpup-updater.php:387
+msgid "Installed version: %s. A new version is announced, but its release signature is not valid, so it will not be installed. Contact support."
+msgstr "Geïnstalleerde versie: %s. Er is een nieuwe versie aangekondigd, maar de releasehandtekening is niet geldig, dus ze wordt niet geïnstalleerd. Neem contact op met support."
+
+#. translators: %s: installed version
+#: includes/pro/class-pixelpup-updater.php:394
+msgid "Installed version: %s. The update server cannot be reached right now."
+msgstr "Geïnstalleerde versie: %s. De updateserver is op dit moment niet bereikbaar."
+
+#. translators: %s: installed version
+#: includes/pro/class-pixelpup-updater.php:400
+msgid "Installed version: %s. You have the latest version."
+msgstr "Geïnstalleerde versie: %s. Je hebt de nieuwste versie."
+
+#. translators: %s: time since
+#: includes/pro/class-pixelpup-updater.php:410
+msgid "Last check: %s ago"
+msgstr "Laatste controle: %s geleden"
+
+#: includes/pro/class-pixelpup-updater.php:413
+msgid "Go to Plugins to update"
+msgstr "Ga naar Plugins om te updaten"
+
+#: includes/pro/class-pixelpup-updater.php:415
+msgid "When a version is out, it appears in Plugins like any WordPress update."
+msgstr "Wanneer er een versie uitkomt, verschijnt ze bij Plugins zoals elke WordPress-update."
+
+#: assets/modal.js:38
+#: build/manager.js:272
+msgid "Collapse"
+msgstr "Inklappen"
+
+#: assets/modal.js:38
+#: build/manager.js:272
+msgid "Expand"
+msgstr "Uitklappen"
+
+#: assets/modal.js:92
+#: build/manager.js:608
+#: build/manager.js:1578
+#: build/manager.js:1749
+msgid "Loading…"
+msgstr "Laden…"
+
+#: assets/modal.js:98
+msgid "Could not load the folders."
+msgstr "De mappen konden niet worden geladen."
+
+#: assets/modal.js:119
+#: build/manager.js:283
+#: build/manager.js:904
+msgid "All media"
+msgstr "Alle media"
+
+#: assets/modal.js:120
+#: build/manager.js:283
+#: build/manager.js:600
+#: build/manager.js:720
+#: build/manager.js:725
+#: build/manager.js:904
+#: build/manager.js:1965
+msgid "Unfiled"
+msgstr "Niet ingedeeld"
+
+#. translators: %s: folder name
+#: assets/modal.js:138
+msgid "Files you drop in this window go into “%s”."
+msgstr "Bestanden die je in dit venster loslaat, komen in “%s”."
+
+#: assets/modal.js:139
+msgid "Files you drop in this window stay unfiled. Open a folder first to file them there."
+msgstr "Bestanden die je in dit venster loslaat, blijven niet ingedeeld. Open eerst een map om ze daar in te delen."
+
+#. translators: %s: HTTP status code, like 504
+#: build/manager.js:44
+msgid "HTTP %s"
+msgstr "HTTP %s"
+
+#: build/manager.js:47
+msgid "The server refused the file."
+msgstr "De server heeft het bestand geweigerd."
+
+#: build/manager.js:50
+msgid "No answer from the server (connection interrupted)."
+msgstr "Geen antwoord van de server (verbinding verbroken)."
+
+#: build/manager.js:51
+msgid "No answer from the server (timed out)."
+msgstr "Geen antwoord van de server (time-out)."
+
+#. translators: 1: hours, 2: minutes
+#: build/manager.js:75
+msgid "%1$s h %2$s min"
+msgstr "%1$s u %2$s min"
+
+#. translators: 1: minutes, 2: seconds
+#: build/manager.js:83
+msgid "%1$s min %2$s s"
+msgstr "%1$s min %2$s s"
+
+#. translators: %s: seconds
+#: build/manager.js:90
+msgid "%s s"
+msgstr "%s s"
+
+#. translators: %s: size in gigabytes
+#: build/manager.js:99
+msgid "%s GB"
+msgstr "%s GB"
+
+#. translators: %s: size in megabytes
+#: build/manager.js:106
+msgid "%s MB"
+msgstr "%s MB"
+
+#. translators: %s: size in kilobytes
+#: build/manager.js:113
+msgid "%s KB"
+msgstr "%s KB"
+
+#. translators: %s: size in bytes
+#: build/manager.js:119
+msgid "%s B"
+msgstr "%s B"
+
+#. translators: %s: remaining time, like "2 min 10 s"
+#: build/manager.js:133
+msgid "about %s left"
+msgstr "nog ongeveer %s"
+
+#: build/manager.js:135
+msgid "Estimate only: it varies with your connection and your hosting."
+msgstr "Alleen een schatting: het hangt af van je verbinding en je hosting."
+
+#: build/manager.js:283
+#: build/manager.js:585
+#: build/manager.js:904
+msgid "Duplicates"
+msgstr "Dubbele bestanden"
+
+#: build/manager.js:283
+#: build/manager.js:904
+msgid "Unused media"
+msgstr "Ongebruikte media"
+
+#. translators: %s: new format, like "WebP"
+#: build/manager.js:363
+msgid "Convert to %s?"
+msgstr "Converteren naar %s?"
+
+#. translators: 1: new format, 2: size before, 3: size after, 4: space saved
+#: build/manager.js:367
+msgid "This image will be replaced by its %1$s version (%2$s → %3$s, %4$s saved). Its address changes:"
+msgstr "Deze afbeelding wordt vervangen door haar %1$s-versie (%2$s → %3$s, %4$s bespaard). Haar adres verandert:"
+
+#: build/manager.js:372
+msgid "Before"
+msgstr "Voor"
+
+#: build/manager.js:372
+msgid "After"
+msgstr "Na"
+
+#. translators: %s: number of pages
+#: build/manager.js:374
+msgid "Used in %s page. It will be updated to use the new file."
+msgid_plural "Used in %s pages. They will be updated to use the new file."
+msgstr[0] "Gebruikt op %s pagina. Ze wordt bijgewerkt om het nieuwe bestand te gebruiken."
+msgstr[1] "Gebruikt op %s pagina's. Ze worden bijgewerkt om het nieuwe bestand te gebruiken."
+
+#: build/manager.js:376
+#: build/manager.js:604
+msgid "Not used in any page"
+msgstr "Op geen enkele pagina gebruikt"
+
+#: build/manager.js:376
+msgid "Redirect the old address to the new one (recommended)"
+msgstr "Het oude adres doorverwijzen naar het nieuwe (aanbevolen)"
+
+#: build/manager.js:376
+msgid "Links written in the code of a theme or plugin, in an email already sent or on another site keep working thanks to the redirect. The original is kept: \"Restore the original\" puts everything back."
+msgstr "Links in de code van een thema of plugin, in een al verzonden e-mail of op een andere site blijven werken dankzij de doorverwijzing. Het origineel blijft bewaard: met «Het origineel terugzetten» wordt alles hersteld."
+
+#: build/manager.js:376
+msgid "Tip: back up your site before converting many images."
+msgstr "Tip: maak een back-up van je site voordat je veel afbeeldingen converteert."
+
+#: build/manager.js:376
+msgid "Back"
+msgstr "Terug"
+
+#. translators: %s: new format, like "WebP"
+#: build/manager.js:378
+msgid "Convert to %s"
+msgstr "Converteren naar %s"
+
+#: build/manager.js:496
+#: build/manager.js:513
+msgid "Optimize this image"
+msgstr "Deze afbeelding optimaliseren"
+
+#: build/manager.js:496
+msgid "Optimize before uploading"
+msgstr "Optimaliseren vóór het uploaden"
+
+#: build/manager.js:496
+msgid "Zoom"
+msgstr "Zoom"
+
+#: build/manager.js:496
+msgid "Zoom out"
+msgstr "Uitzoomen"
+
+#: build/manager.js:496
+msgid "Fit"
+msgstr "Passend"
+
+#: build/manager.js:496
+msgid "Zoom in"
+msgstr "Inzoomen"
+
+#: build/manager.js:496
+msgid "Scroll to zoom, drag to move"
+msgstr "Scrol om te zoomen, sleep om te verplaatsen"
+
+#: build/manager.js:496
+#: build/manager.js:508
+msgid "Original"
+msgstr "Origineel"
+
+#: build/manager.js:496
+#: build/manager.js:508
+msgid "Optimized"
+msgstr "Geoptimaliseerd"
+
+#: build/manager.js:496
+msgid "Calculating…"
+msgstr "Berekenen…"
+
+#: build/manager.js:496
+msgid "Compare the original and the optimized image"
+msgstr "Het origineel en de geoptimaliseerde afbeelding vergelijken"
+
+#: build/manager.js:496
+msgid "Previous image"
+msgstr "Vorige afbeelding"
+
+#. translators: 1: image number, 2: number of images
+#: build/manager.js:498
+msgid "Image %1$s of %2$s"
+msgstr "Afbeelding %1$s van %2$s"
+
+#: build/manager.js:501
+msgid "Next image"
+msgstr "Volgende afbeelding"
+
+#: build/manager.js:501
+msgid "Format"
+msgstr "Formaat"
+
+#: build/manager.js:501
+msgid "AVIF (the smallest files, slower)"
+msgstr "AVIF (de kleinste bestanden, langzamer)"
+
+#: build/manager.js:501
+msgid "AVIF is not available: your server cannot process AVIF images (it needs PHP 8.1 or later with GD or Imagick built with AVIF support). Ask your host."
+msgstr "AVIF is niet beschikbaar: je server kan geen AVIF-afbeeldingen verwerken (PHP 8.1 of nieuwer met GD of Imagick met AVIF-ondersteuning is nodig). Vraag het aan je hostingprovider."
+
+#: build/manager.js:501
+msgid "WebP (smaller files)"
+msgstr "WebP (kleinere bestanden)"
+
+#: build/manager.js:501
+msgid "Keep the format"
+msgstr "Het formaat behouden"
+
+#: build/manager.js:501
+msgid "Quality"
+msgstr "Kwaliteit"
+
+#: build/manager.js:504
+msgid "PNG files are lossless: only the size can change. Choose WebP to compress them."
+msgstr "PNG-bestanden zijn verliesvrij: alleen de afmetingen kunnen veranderen. Kies WebP om ze te comprimeren."
+
+#: build/manager.js:504
+msgid "Lower means a smaller file and less detail. Check the result on the image."
+msgstr "Lager betekent een kleiner bestand en minder detail. Controleer het resultaat op de afbeelding."
+
+#: build/manager.js:504
+msgid "Largest side"
+msgstr "Langste zijde"
+
+#. translators: %s: pixels
+#: build/manager.js:506
+msgid "%s px"
+msgstr "%s px"
+
+#: build/manager.js:508
+msgid "Original size"
+msgstr "Oorspronkelijke afmetingen"
+
+#: build/manager.js:508
+msgid "This setting does not make this image smaller: nothing will be changed."
+msgstr "Deze instelling maakt deze afbeelding niet kleiner: er wordt niets gewijzigd."
+
+#: build/manager.js:508
+msgid "This setting does not make this image smaller: it will be uploaded as it is."
+msgstr "Deze instelling maakt deze afbeelding niet kleiner: ze wordt geüpload zoals ze is."
+
+#: build/manager.js:508
+msgid "This image cannot be optimized here: nothing will be changed."
+msgstr "Deze afbeelding kan hier niet worden geoptimaliseerd: er wordt niets gewijzigd."
+
+#: build/manager.js:508
+msgid "This image cannot be optimized here: it will be uploaded as it is."
+msgstr "Deze afbeelding kan hier niet worden geoptimaliseerd: ze wordt geüpload zoals ze is."
+
+#. translators: 1: number of images, 2: estimated space saved
+#: build/manager.js:510
+msgid "Estimated for the %1$s images: about %2$s saved."
+msgstr "Geschat voor de %1$s afbeeldingen: ongeveer %2$s bespaard."
+
+#: build/manager.js:513
+msgid "The format changes, so the file address changes too. Pixelpup updates the pages that use it."
+msgstr "Het formaat verandert, dus het bestandsadres verandert ook. Pixelpup werkt de pagina's bij die het gebruiken."
+
+#: build/manager.js:513
+msgid "The file address does not change and the original is kept: you can put it back at any time. Camera data (EXIF, location) is removed from the optimized image."
+msgstr "Het bestandsadres verandert niet en het origineel blijft bewaard: je kunt het altijd terugzetten. Cameragegevens (EXIF, locatie) worden uit de geoptimaliseerde afbeelding verwijderd."
+
+#: build/manager.js:513
+msgid "Camera data (EXIF, location) is removed from optimized images. Files that do not get smaller are uploaded unchanged."
+msgstr "Cameragegevens (EXIF, locatie) worden uit geoptimaliseerde afbeeldingen verwijderd. Bestanden die niet kleiner worden, worden ongewijzigd geüpload."
+
+#: build/manager.js:513
+#: build/manager.js:614
+#: build/manager.js:1657
+#: build/manager.js:1665
+#: build/manager.js:1677
+#: build/manager.js:1785
+#: build/manager.js:1896
+#: build/manager.js:1942
+#: build/manager.js:1945
+#: build/manager.js:1972
+#: build/manager.js:1987
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: build/manager.js:513
+msgid "Upload without optimizing"
+msgstr "Uploaden zonder optimaliseren"
+
+#: build/manager.js:513
+msgid "Continue"
+msgstr "Doorgaan"
+
+#. translators: %s: number of files
+#: build/manager.js:515
+msgid "Optimize and upload %s file"
+msgid_plural "Optimize and upload %s files"
+msgstr[0] "%s bestand optimaliseren en uploaden"
+msgstr[1] "%s bestanden optimaliseren en uploaden"
+
+#. translators: 1: number of copies deleted, 2: space freed, 3: number of pages or posts updated
+#: build/manager.js:570
+msgid "%1$s copies merged. %2$s freed, %3$s pages updated."
+msgstr "%1$s kopieën samengevoegd. %2$s vrijgemaakt, %3$s pagina's bijgewerkt."
+
+#. translators: %s: number of media
+#: build/manager.js:576
+#: build/manager.js:1255
+msgid "%s could not be deleted (not allowed)."
+msgstr "%s kon niet worden verwijderd (niet toegestaan)."
+
+#. translators: 1: number of extra copies, 2: number of groups, 3: space used by the extra copies
+#: build/manager.js:587
+msgid "%1$s extra copies in %2$s groups, %3$s that could be freed."
+msgstr "%1$s extra kopieën in %2$s groepen, %3$s die kunnen worden vrijgemaakt."
+
+#. translators: %s: number of media still being analysed
+#: build/manager.js:593
+msgid "%s media are still being analysed: the list may grow."
+msgstr "%s media-items worden nog geanalyseerd: de lijst kan groeien."
+
+#: build/manager.js:595
+msgid "Identical files are found by their content, whatever their name. Choose the copy to keep: the others are replaced by it wherever they are used (pages, featured images, Elementor), then deleted. Nothing happens until you confirm."
+msgstr "Identieke bestanden worden herkend aan hun inhoud, ongeacht de naam. Kies de kopie die je wilt houden: de andere worden overal waar ze worden gebruikt (pagina's, uitgelichte afbeeldingen, Elementor) door die kopie vervangen en daarna verwijderd. Er gebeurt niets voordat je bevestigt."
+
+#: build/manager.js:595
+msgid "The analysis was interrupted: the server took too long to answer. The duplicates found so far are shown below."
+msgstr "De analyse is onderbroken: de server deed er te lang over om te antwoorden. De tot nu toe gevonden dubbele bestanden staan hieronder."
+
+#: build/manager.js:595
+#: build/manager.js:1903
+msgid "Resume the analysis"
+msgstr "De analyse hervatten"
+
+#. translators: 1: media analysed so far, 2: total number of media
+#: build/manager.js:597
+msgid "Analyzing your media library: %1$s of %2$s"
+msgstr "Je mediabibliotheek analyseren: %1$s van %2$s"
+
+#: build/manager.js:600
+msgid "Analyzing your media library"
+msgstr "Je mediabibliotheek analyseren"
+
+#: build/manager.js:600
+msgid "This only happens the first time. You can keep working: duplicates appear as they are found."
+msgstr "Dit gebeurt alleen de eerste keer. Je kunt doorwerken: dubbele bestanden verschijnen zodra ze worden gevonden."
+
+#: build/manager.js:600
+msgid "Analyzing your media library…"
+msgstr "Je mediabibliotheek analyseren…"
+
+#: build/manager.js:600
+msgid "No duplicates found so far."
+msgstr "Tot nu toe geen dubbele bestanden gevonden."
+
+#: build/manager.js:600
+msgid "No duplicates found."
+msgstr "Geen dubbele bestanden gevonden."
+
+#. translators: %s: number of pages
+#: build/manager.js:602
+msgid "Used in %s page"
+msgid_plural "Used in %s pages"
+msgstr[0] "Gebruikt op %s pagina"
+msgstr[1] "Gebruikt op %s pagina's"
+
+#: build/manager.js:604
+msgid "Keep"
+msgstr "Houden"
+
+#. translators: %s: number of copies
+#: build/manager.js:606
+msgid "Merge %s copy into the one kept…"
+msgid_plural "Merge %s copies into the one kept…"
+msgstr[0] "%s kopie samenvoegen met de behouden kopie…"
+msgstr[1] "%s kopieën samenvoegen met de behouden kopie…"
+
+#: build/manager.js:608
+msgid "Show more groups"
+msgstr "Meer groepen tonen"
+
+#: build/manager.js:608
+msgid "Merge these copies?"
+msgstr "Deze kopieën samenvoegen?"
+
+#. translators: 1: number of copies deleted, 2: space freed, 3: number of pages updated
+#: build/manager.js:610
+msgid "%1$s copy will be deleted for good (%2$s freed). Everywhere it is used, %3$s page will be updated to use the media you kept. This cannot be undone."
+msgid_plural "%1$s copies will be deleted for good (%2$s freed). Everywhere they are used, %3$s pages will be updated to use the media you kept. This cannot be undone."
+msgstr[0] "%1$s kopie wordt definitief verwijderd (%2$s vrijgemaakt). Overal waar ze wordt gebruikt, wordt %3$s pagina bijgewerkt om het media-item te gebruiken dat je hebt behouden. Dit kan niet ongedaan worden gemaakt."
+msgstr[1] "%1$s kopieën worden definitief verwijderd (%2$s vrijgemaakt). Overal waar ze worden gebruikt, worden %3$s pagina's bijgewerkt om het media-item te gebruiken dat je hebt behouden. Dit kan niet ongedaan worden gemaakt."
+
+#: build/manager.js:614
+msgid "Tip: make a backup of your site before merging many copies."
+msgstr "Tip: maak een back-up van je site voordat je veel kopieën samenvoegt."
+
+#: build/manager.js:614
+msgid "Merging…"
+msgstr "Bezig met samenvoegen…"
+
+#: build/manager.js:614
+msgid "Merge and delete the copies"
+msgstr "Samenvoegen en de kopieën verwijderen"
+
+#. translators: %s: media title
+#: build/manager.js:632
+msgid "Select %s"
+msgstr "%s selecteren"
+
+#. translators: %s: media title
+#: build/manager.js:637
+msgid "Details of %s"
+msgstr "Details van %s"
+
+#: build/manager.js:670
+#: build/manager.js:676
+msgid "You have unsaved changes. Leave without saving?"
+msgstr "Je hebt niet-opgeslagen wijzigingen. Verlaten zonder op te slaan?"
+
+#: build/manager.js:710
+#: build/manager.js:725
+msgid "Media details"
+msgstr "Mediadetails"
+
+#. translators: 1: position, 2: total
+#. translators: 1: media done, 2: media total
+#: build/manager.js:712
+#: build/manager.js:938
+#: build/manager.js:1053
+#: build/manager.js:1063
+#: build/manager.js:1097
+#: build/manager.js:1209
+#: build/manager.js:1212
+#: build/manager.js:1226
+#: build/manager.js:1279
+#: build/manager.js:1283
+#: build/manager.js:1310
+msgid "%1$s of %2$s"
+msgstr "%1$s van %2$s"
+
+#: build/manager.js:715
+msgid "Previous media"
+msgstr "Vorig media-item"
+
+#: build/manager.js:715
+msgid "Next media"
+msgstr "Volgend media-item"
+
+#: build/manager.js:715
+#: build/manager.js:725
+#: build/manager.js:1873
+msgid "Close"
+msgstr "Sluiten"
+
+#: build/manager.js:720
+msgid "Uploaded on"
+msgstr "Geüpload op"
+
+#: build/manager.js:720
+msgid "Uploaded by"
+msgstr "Geüpload door"
+
+#: build/manager.js:720
+#: build/manager.js:725
+#: build/manager.js:1512
+msgid "Type"
+msgstr "Type"
+
+#: build/manager.js:720
+msgid "File size"
+msgstr "Bestandsgrootte"
+
+#: build/manager.js:720
+msgid "Dimensions"
+msgstr "Afmetingen"
+
+#: build/manager.js:720
+#: build/manager.js:1556
+#: build/manager.js:1896
+msgid "Alternative text"
+msgstr "Alternatieve tekst"
+
+#: build/manager.js:720
+msgid "Describe the image for people who cannot see it. Leave empty if it is purely decorative."
+msgstr "Beschrijf de afbeelding voor mensen die haar niet kunnen zien. Laat leeg als ze puur decoratief is."
+
+#: build/manager.js:720
+#: build/manager.js:725
+msgid "Title"
+msgstr "Titel"
+
+#: build/manager.js:720
+msgid "Caption"
+msgstr "Bijschrift"
+
+#: build/manager.js:720
+msgid "Description"
+msgstr "Beschrijving"
+
+#: build/manager.js:720
+#: build/manager.js:725
+msgid "File address"
+msgstr "Bestandsadres"
+
+#: build/manager.js:720
+#: build/manager.js:725
+msgid "The file address never changes when you move a media to another folder."
+msgstr "Het bestandsadres verandert nooit als je een media-item naar een andere map verplaatst."
+
+#: build/manager.js:720
+#: build/manager.js:1785
+msgid "Saving…"
+msgstr "Opslaan…"
+
+#: build/manager.js:720
+msgid "Saved"
+msgstr "Opgeslagen"
+
+#: build/manager.js:720
+#: build/manager.js:730
+#: build/manager.js:1575
+msgid "Move to…"
+msgstr "Verplaatsen naar…"
+
+#: build/manager.js:720
+msgid "More options in WordPress"
+msgstr "Meer opties in WordPress"
+
+#: build/manager.js:720
+msgid "Open the file"
+msgstr "Het bestand openen"
+
+#: build/manager.js:720
+#: build/manager.js:1578
+msgid "Delete"
+msgstr "Verwijderen"
+
+#. translators: 1: space saved, like "1.2 MB", 2: percentage
+#: build/manager.js:727
+msgid "Optimized: %1$s saved (−%2$s %%). The original is kept."
+msgstr "Geoptimaliseerd: %1$s bespaard (−%2$s %%). Het origineel blijft bewaard."
+
+#: build/manager.js:730
+msgid "Enlarge and edit"
+msgstr "Vergroten en bewerken"
+
+#: build/manager.js:730
+msgid "Optimize…"
+msgstr "Optimaliseren…"
+
+#: build/manager.js:730
+msgid "Restore the original"
+msgstr "Het origineel terugzetten"
+
+#: build/manager.js:934
+msgid "Writing alternative texts"
+msgstr "Alternatieve teksten schrijven"
+
+#. translators: %s: number of images
+#: build/manager.js:972
+msgid "Alternative text written for %s image."
+msgid_plural "Alternative text written for %s images."
+msgstr[0] "Alternatieve tekst geschreven voor %s afbeelding."
+msgstr[1] "Alternatieve tekst geschreven voor %s afbeeldingen."
+
+#: build/manager.js:1003
+msgid "Selecting media"
+msgstr "Media selecteren"
+
+#: build/manager.js:1013
+msgid "To check"
+msgstr "Te controleren"
+
+#: build/manager.js:1039
+msgid "Undoing the move"
+msgstr "Verplaatsing ongedaan maken"
+
+#. translators: %s: number of media
+#: build/manager.js:1042
+msgid "%s media put back."
+msgid_plural "%s media put back."
+msgstr[0] "%s media-item teruggezet."
+msgstr[1] "%s media-items teruggezet."
+
+#: build/manager.js:1044
+msgid "Nothing to undo."
+msgstr "Niets om ongedaan te maken."
+
+#: build/manager.js:1051
+#: build/manager.js:1063
+#: build/manager.js:1209
+#: build/manager.js:1212
+msgid "Moving media"
+msgstr "Media verplaatsen"
+
+#. translators: %s: number of media
+#: build/manager.js:1070
+#: build/manager.js:1217
+msgid "%s media moved."
+msgid_plural "%s media moved."
+msgstr[0] "%s media-item verplaatst."
+msgstr[1] "%s media-items verplaatst."
+
+#: build/manager.js:1086
+msgid "Every media is already in a folder."
+msgstr "Elk media-item zit al in een map."
+
+#: build/manager.js:1096
+msgid "Arranging media"
+msgstr "Media ordenen"
+
+#. translators: %s: number of media
+#: build/manager.js:1109
+msgid "%s media arranged."
+msgid_plural "%s media arranged."
+msgstr[0] "%s media-item geordend."
+msgstr[1] "%s media-items geordend."
+
+#: build/manager.js:1115
+msgid "Loading the image"
+msgstr "De afbeelding laden"
+
+#: build/manager.js:1118
+msgid "The image could not be loaded."
+msgstr "De afbeelding kon niet worden geladen."
+
+#: build/manager.js:1135
+msgid "Converting the image"
+msgstr "De afbeelding converteren"
+
+#: build/manager.js:1135
+msgid "Optimizing the image"
+msgstr "De afbeelding optimaliseren"
+
+#: build/manager.js:1140
+#: build/manager.js:1178
+msgid "This setting does not make the image smaller: nothing was changed."
+msgstr "Deze instelling maakt de afbeelding niet kleiner: er is niets gewijzigd."
+
+#. translators: 1: new format, like "WebP", 2: space saved, like "12.4 MB"
+#: build/manager.js:1153
+msgid "Image converted to %1$s: %2$s saved."
+msgstr "Afbeelding geconverteerd naar %1$s: %2$s bespaard."
+
+#. translators: %s: space saved, like "12.4 MB"
+#: build/manager.js:1158
+msgid "Image optimized: %s saved."
+msgstr "Afbeelding geoptimaliseerd: %s bespaard."
+
+#: build/manager.js:1172
+#: build/manager.js:1279
+#: build/manager.js:1283
+msgid "Checking files"
+msgstr "Bestanden controleren"
+
+#: build/manager.js:1189
+msgid "Putting the original back"
+msgstr "Het origineel terugzetten"
+
+#: build/manager.js:1193
+msgid "The original image is back."
+msgstr "De originele afbeelding is terug."
+
+#: build/manager.js:1205
+msgid "These media are already unfiled."
+msgstr "Deze media zitten al in geen enkele map."
+
+#: build/manager.js:1225
+msgid "Deleting media"
+msgstr "Media verwijderen"
+
+#. translators: %s: number of media
+#: build/manager.js:1251
+msgid "%s media deleted."
+msgid_plural "%s media deleted."
+msgstr[0] "%s media-item verwijderd."
+msgstr[1] "%s media-items verwijderd."
+
+#: build/manager.js:1310
+msgid "Uploading media"
+msgstr "Media uploaden"
+
+#. translators: %s: number of files
+#: build/manager.js:1388
+msgid "%s file uploaded."
+msgid_plural "%s files uploaded."
+msgstr[0] "%s bestand geüpload."
+msgstr[1] "%s bestanden geüpload."
+
+#. translators: 1: number of files, 2: file names
+#: build/manager.js:1395
+msgid "%1$s file skipped, already in the library: %2$s."
+msgid_plural "%1$s files skipped, already in the library: %2$s."
+msgstr[0] "%1$s bestand overgeslagen, staat al in de bibliotheek: %2$s."
+msgstr[1] "%1$s bestanden overgeslagen, staan al in de bibliotheek: %2$s."
+
+#. translators: %s: space saved, like "12.4 MB"
+#: build/manager.js:1403
+msgid "Optimization saved %s."
+msgstr "Optimalisatie heeft %s bespaard."
+
+#. translators: %s: number of files
+#: build/manager.js:1410
+msgid "%s file failed."
+msgid_plural "%s files failed."
+msgstr[0] "%s bestand mislukt."
+msgstr[1] "%s bestanden mislukt."
+
+#: build/manager.js:1504
+msgid "Trial ended"
+msgstr "Proefperiode afgelopen"
+
+#: build/manager.js:1504
+msgid "Trial: last day"
+msgstr "Proef: laatste dag"
+
+#. translators: %d: days left
+#: build/manager.js:1506
+msgid "Trial: %d day left"
+msgid_plural "Trial: %d days left"
+msgstr[0] "Proef: nog %d dag"
+msgstr[1] "Proef: nog %d dagen"
+
+#. translators: %s: plugin version
+#: build/manager.js:1510
+msgid "Version %s"
+msgstr "Versie %s"
+
+#: build/manager.js:1512
+msgid "Search media"
+msgstr "Media zoeken"
+
+#: build/manager.js:1512
+msgid "Type: all"
+msgstr "Type: alle"
+
+#: build/manager.js:1512
+#: build/manager.js:1911
+msgid "Images"
+msgstr "Afbeeldingen"
+
+#: build/manager.js:1512
+#: build/manager.js:1913
+msgid "Videos"
+msgstr "Video's"
+
+#: build/manager.js:1512
+#: build/manager.js:1914
+msgid "Audio"
+msgstr "Audio"
+
+#: build/manager.js:1512
+#: build/manager.js:1912
+msgid "Documents"
+msgstr "Documenten"
+
+#: build/manager.js:1512
+msgid "Arrange by type…"
+msgstr "Ordenen op type…"
+
+#: build/manager.js:1512
+msgid "Added more than 6 months ago"
+msgstr "Meer dan 6 maanden geleden toegevoegd"
+
+#: build/manager.js:1512
+msgid "Show only the images that have no alternative text"
+msgstr "Alleen afbeeldingen zonder alternatieve tekst tonen"
+
+#: build/manager.js:1512
+msgid "No alternative text"
+msgstr "Geen alternatieve tekst"
+
+#: build/manager.js:1512
+msgid "Display mode"
+msgstr "Weergavemodus"
+
+#: build/manager.js:1512
+msgid "Grid view"
+msgstr "Rasterweergave"
+
+#: build/manager.js:1512
+msgid "List view"
+msgstr "Lijstweergave"
+
+#: build/manager.js:1515
+msgid "Add media"
+msgstr "Media toevoegen"
+
+#: build/manager.js:1515
+msgid "Show the files that failed"
+msgstr "De mislukte bestanden tonen"
+
+#: build/manager.js:1515
+msgid "Error"
+msgstr "Fout"
+
+#: build/manager.js:1515
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+#: build/manager.js:1519
+msgid "Retry the files that failed"
+msgstr "De mislukte bestanden opnieuw proberen"
+
+#: build/manager.js:1519
+msgid "Dismiss"
+msgstr "Sluiten"
+
+#: build/manager.js:1519
+msgid "Creating thumbnails"
+msgstr "Miniaturen maken"
+
+#. translators: %s: number of images
+#: build/manager.js:1521
+msgid "%s image left"
+msgid_plural "%s images left"
+msgstr[0] "%s afbeelding resterend"
+msgstr[1] "%s afbeeldingen resterend"
+
+#: build/manager.js:1523
+msgid "New"
+msgstr "Nieuw"
+
+#: build/manager.js:1523
+msgid "Drag media onto a folder to file them. File addresses never change."
+msgstr "Sleep media naar een map om ze in te delen. Bestandsadressen veranderen nooit."
+
+#: build/manager.js:1523
+msgid "Path"
+msgstr "Pad"
+
+#. translators: %s: number of media
+#: build/manager.js:1525
+#: build/manager.js:1541
+msgid "%s media"
+msgid_plural "%s media"
+msgstr[0] "%s media-item"
+msgstr[1] "%s media-items"
+
+#: build/manager.js:1527
+msgid "Size of the media files, sub-folders included. Thumbnails are not counted."
+msgstr "Grootte van de mediabestanden, inclusief submappen. Miniaturen worden niet meegeteld."
+
+#. translators: %s: total size of the folder, like "675.7 MB"
+#: build/manager.js:1529
+msgid "Total size: %s"
+msgstr "Totale grootte: %s"
+
+#: build/manager.js:1530
+msgid "calculating…"
+msgstr "berekenen…"
+
+#. translators: %s: number of media directly in the folder
+#: build/manager.js:1533
+msgid "including %s directly in this folder"
+msgstr "waarvan %s direct in deze map"
+
+#: build/manager.js:1535
+msgid "Share"
+msgstr "Delen"
+
+#: build/manager.js:1535
+msgid "Rename"
+msgstr "Hernoemen"
+
+#: build/manager.js:1535
+#: build/manager.js:1677
+msgid "Delete folder"
+msgstr "Map verwijderen"
+
+#. translators: %s: number of sub-folders
+#: build/manager.js:1537
+msgid "Sub-folder (%s)"
+msgid_plural "Sub-folders (%s)"
+msgstr[0] "Submap (%s)"
+msgstr[1] "Submappen (%s)"
+
+#: build/manager.js:1549
+msgid "Media in this folder"
+msgstr "Media in deze map"
+
+#: build/manager.js:1549
+msgid "Media"
+msgstr "Media"
+
+#. translators: %s: number of media
+#: build/manager.js:1551
+#: build/manager.js:1575
+msgid "Select all %s media"
+msgstr "Alle %s media-items selecteren"
+
+#: build/manager.js:1556
+msgid "Select all"
+msgstr "Alles selecteren"
+
+#: build/manager.js:1556
+msgid "Include media from sub-folders"
+msgstr "Media uit submappen meenemen"
+
+#. translators: %s: number of images
+#: build/manager.js:1558
+msgid "%s image has no alternative text here"
+msgid_plural "%s images have no alternative text here"
+msgstr[0] "%s afbeelding heeft hier geen alternatieve tekst"
+msgstr[1] "%s afbeeldingen hebben hier geen alternatieve tekst"
+
+#: build/manager.js:1560
+msgid "Fill them all in…"
+msgstr "Alle invullen…"
+
+#: build/manager.js:1560
+msgid "Selection"
+msgstr "Selectie"
+
+#. translators: %s: number of media
+#: build/manager.js:1562
+msgid "All %s media of the folder are selected"
+msgstr "Alle %s media-items van de map zijn geselecteerd"
+
+#. translators: %s: number of selected media
+#: build/manager.js:1566
+msgid "%s selected"
+msgid_plural "%s selected"
+msgstr[0] "%s geselecteerd"
+msgstr[1] "%s geselecteerd"
+
+#. translators: %s: number of media in the folder
+#: build/manager.js:1573
+msgid "Select all %s media of the folder"
+msgstr "Alle %s media-items van de map selecteren"
+
+#: build/manager.js:1575
+msgid "Put aside…"
+msgstr "Opzijzetten…"
+
+#: build/manager.js:1575
+msgid "Alternative text…"
+msgstr "Alternatieve tekst…"
+
+#: build/manager.js:1578
+msgid "Clear selection"
+msgstr "Selectie wissen"
+
+#: build/manager.js:1578
+msgid "No media here yet. Add media or drag some from another folder."
+msgstr "Hier staat nog geen media. Voeg media toe of sleep ze uit een andere map."
+
+#. translators: %s: number of media to load
+#: build/manager.js:1580
+msgid "Show the next %s"
+msgstr "De volgende %s tonen"
+
+#. translators: %s: number of media
+#: build/manager.js:1655
+msgid "Put %s media aside?"
+msgid_plural "Put %s media aside?"
+msgstr[0] "%s media-item opzijzetten?"
+msgstr[1] "%s media-items opzijzetten?"
+
+#: build/manager.js:1657
+msgid "They are moved to a folder named “To check”, created if needed. Nothing is deleted and their file addresses do not change. Once you have seen that your site is fine, delete them from that folder."
+msgstr "Ze worden verplaatst naar een map met de naam “Te controleren”, die zo nodig wordt aangemaakt. Er wordt niets verwijderd en hun bestandsadressen veranderen niet. Als je hebt gezien dat je site goed werkt, verwijder je ze uit die map."
+
+#: build/manager.js:1661
+msgid "Put aside"
+msgstr "Opzijzetten"
+
+#: build/manager.js:1661
+msgid "Delete these media permanently?"
+msgstr "Deze media definitief verwijderen?"
+
+#. translators: %s: number of media
+#: build/manager.js:1663
+msgid "%s media will be deleted for good, with its file and all its sizes. This cannot be undone, and anywhere it is used on your site it will no longer display."
+msgid_plural "%s media will be deleted for good, with their files and all their sizes. This cannot be undone, and anywhere they are used on your site they will no longer display."
+msgstr[0] "%s media-item wordt definitief verwijderd, met zijn bestand en alle formaten. Dit kan niet ongedaan worden gemaakt en overal waar het op je site wordt gebruikt, wordt het niet meer getoond."
+msgstr[1] "%s media-items worden definitief verwijderd, met hun bestanden en alle formaten. Dit kan niet ongedaan worden gemaakt en overal waar ze op je site worden gebruikt, worden ze niet meer getoond."
+
+#: build/manager.js:1665
+msgid "No use was found in pages, posts, featured images, Elementor pages or settings, but they may still be called by code that Pixelpup cannot see. Tip: make a backup of your site first, or put them aside instead."
+msgstr "Er is geen gebruik gevonden in pagina's, berichten, uitgelichte afbeeldingen, Elementor-pagina's of instellingen, maar ze kunnen nog worden aangeroepen door code die Pixelpup niet kan zien. Tip: maak eerst een back-up van je site, of zet ze liever opzij."
+
+#: build/manager.js:1669
+msgid "Put aside instead"
+msgstr "In plaats daarvan opzijzetten"
+
+#: build/manager.js:1673
+msgid "Delete permanently"
+msgstr "Definitief verwijderen"
+
+#: build/manager.js:1673
+msgid "Delete this folder?"
+msgstr "Deze map verwijderen?"
+
+#. translators: %s: folder name
+#: build/manager.js:1675
+msgid "The folder “%s” will be deleted. Its media are not deleted: they go back to “Unfiled”, and its sub-folders move up one level."
+msgstr "De map “%s” wordt verwijderd. De media worden niet verwijderd: ze gaan terug naar “Niet ingedeeld” en de submappen gaan een niveau omhoog."
+
+#. translators: %s: name of a colour setting
+#: build/manager.js:1705
+msgid "%s (hexadecimal code)"
+msgstr "%s (hexadecimale code)"
+
+#: build/manager.js:1731
+msgid "Preview of the download page"
+msgstr "Voorbeeld van de downloadpagina"
+
+#: build/manager.js:1731
+msgid "Folder name"
+msgstr "Mapnaam"
+
+#. translators: 1: number of files, 2: size
+#: build/manager.js:1733
+msgid "%1$s files · %2$s"
+msgstr "%1$s bestanden · %2$s"
+
+#: build/manager.js:1749
+msgid "Download page"
+msgstr "Downloadpagina"
+
+#: build/manager.js:1767
+msgid "Download page saved. It applies to every link, old and new."
+msgstr "Downloadpagina opgeslagen. Ze geldt voor alle links, oude en nieuwe."
+
+#: build/manager.js:1775
+msgid "Customize the download page"
+msgstr "De downloadpagina aanpassen"
+
+#: build/manager.js:1775
+msgid "This is the page people see when they open a sharing link. These settings apply to all your links."
+msgstr "Dit is de pagina die mensen zien wanneer ze een deellink openen. Deze instellingen gelden voor al je links."
+
+#: build/manager.js:1775
+msgid "Logo"
+msgstr "Logo"
+
+#: build/manager.js:1775
+msgid "No logo of yours yet."
+msgstr "Nog geen eigen logo."
+
+#: build/manager.js:1778
+#: build/manager.js:1785
+msgid "Sending…"
+msgstr "Bezig met verzenden…"
+
+#: build/manager.js:1778
+msgid "Change the logo"
+msgstr "Het logo wijzigen"
+
+#: build/manager.js:1778
+msgid "Choose a logo…"
+msgstr "Kies een logo…"
+
+#: build/manager.js:1778
+#: build/manager.js:1785
+msgid "Remove"
+msgstr "Verwijderen"
+
+#: build/manager.js:1778
+msgid "Recommended: a PNG with a transparent background, at least 96 px high. It is shown 48 px high."
+msgstr "Aanbevolen: een PNG met transparante achtergrond, minstens 96 px hoog. Het wordt 48 px hoog getoond."
+
+#. translators: %s: address of the Pixelpup site
+#: build/manager.js:1780
+msgid "Show the Pixelpup logo and a link to %s"
+msgstr "Het Pixelpup-logo en een link naar %s tonen"
+
+#: build/manager.js:1782
+msgid "Off by default. If you turn it on, thank you: it helps Pixelpup reach other people. Without a logo of yours, the Pixelpup logo is shown at the top; otherwise a small “Shared with Pixelpup” line goes at the bottom."
+msgstr "Standaard uitgeschakeld. Als je dit inschakelt: bedankt, het helpt Pixelpup andere mensen te bereiken. Zonder eigen logo wordt bovenaan het Pixelpup-logo getoond; anders staat onderaan een kleine regel “Gedeeld met Pixelpup”."
+
+#: build/manager.js:1782
+msgid "Background"
+msgstr "Achtergrond"
+
+#: build/manager.js:1782
+msgid "Colour"
+msgstr "Kleur"
+
+#: build/manager.js:1782
+msgid "Image"
+msgstr "Afbeelding"
+
+#: build/manager.js:1782
+msgid "Gradient mesh"
+msgstr "Kleurverloop (mesh)"
+
+#: build/manager.js:1785
+msgid "Background colour"
+msgstr "Achtergrondkleur"
+
+#: build/manager.js:1785
+msgid "Change the image"
+msgstr "De afbeelding wijzigen"
+
+#: build/manager.js:1785
+msgid "Recommended: 1920 × 1080 px or larger, JPG or WebP, under 500 KB. The image covers the whole page and its edges may be cropped on small screens."
+msgstr "Aanbevolen: 1920 × 1080 px of groter, JPG of WebP, kleiner dan 500 KB. De afbeelding bedekt de hele pagina en de randen kunnen op kleine schermen worden afgesneden."
+
+#: build/manager.js:1785
+msgid "Colour shown while the image loads"
+msgstr "Kleur die wordt getoond terwijl de afbeelding laadt"
+
+#: build/manager.js:1785
+msgid "Generate another"
+msgstr "Nog een genereren"
+
+#: build/manager.js:1785
+msgid "Random soft colours. Keep generating until you like it."
+msgstr "Willekeurige zachte kleuren. Blijf genereren tot je er een mooi vindt."
+
+#: build/manager.js:1785
+msgid "Texts and button"
+msgstr "Teksten en knop"
+
+#: build/manager.js:1785
+msgid "Button colour"
+msgstr "Knopkleur"
+
+#: build/manager.js:1785
+msgid "Welcome message (optional)"
+msgstr "Welkomstbericht (optioneel)"
+
+#: build/manager.js:1785
+msgid "Footer text (optional)"
+msgstr "Voettekst (optioneel)"
+
+#: build/manager.js:1785
+msgid "Preview. The real page also shows the folder name, its size and the password field."
+msgstr "Voorbeeld. De echte pagina toont ook de mapnaam, de grootte en het wachtwoordveld."
+
+#: build/manager.js:1785
+msgid "Reset to defaults"
+msgstr "Standaardwaarden herstellen"
+
+#: build/manager.js:1785
+#: build/manager.js:1987
+msgid "Save"
+msgstr "Opslaan"
+
+#. translators: %s: date
+#: build/manager.js:1811
+msgid "Expired on %s"
+msgstr "Verlopen op %s"
+
+#. translators: %s: date
+#: build/manager.js:1815
+msgid "Until %s"
+msgstr "Tot %s"
+
+#. translators: %s: folder name
+#: build/manager.js:1858
+msgid "Share “%s”"
+msgstr "“%s” delen"
+
+#: build/manager.js:1860
+msgid "Checking the folder…"
+msgstr "De map controleren…"
+
+#. translators: 1: number of files, 2: size like "12 MB"
+#: build/manager.js:1862
+msgid "Anyone with the link can download this folder as one ZIP file: %1$s file, %2$s, sub-folders included."
+msgid_plural "Anyone with the link can download this folder as one ZIP file: %1$s files, %2$s, sub-folders included."
+msgstr[0] "Iedereen met de link kan deze map als één ZIP-bestand downloaden: %1$s bestand, %2$s, inclusief submappen."
+msgstr[1] "Iedereen met de link kan deze map als één ZIP-bestand downloaden: %1$s bestanden, %2$s, inclusief submappen."
+
+#: build/manager.js:1865
+msgid "Files added to the folder later are not shared."
+msgstr "Bestanden die later aan de map worden toegevoegd, worden niet gedeeld."
+
+#. translators: %s: number of media
+#: build/manager.js:1867
+msgid "%s media has no file on the server and will be left out."
+msgid_plural "%s media have no file on the server and will be left out."
+msgstr[0] "%s media-item heeft geen bestand op de server en wordt weggelaten."
+msgstr[1] "%s media-items hebben geen bestand op de server en worden weggelaten."
+
+#: build/manager.js:1873
+msgid "The link stops working"
+msgstr "De link werkt niet meer"
+
+#: build/manager.js:1873
+msgid "after 24 hours"
+msgstr "na 24 uur"
+
+#: build/manager.js:1873
+msgid "after 7 days"
+msgstr "na 7 dagen"
+
+#: build/manager.js:1873
+msgid "after 30 days"
+msgstr "na 30 dagen"
+
+#: build/manager.js:1873
+msgid "never (until you stop it)"
+msgstr "nooit (tot je het stopt)"
+
+#: build/manager.js:1873
+msgid "Ask for a password"
+msgstr "Om een wachtwoord vragen"
+
+#: build/manager.js:1873
+msgid "Password (at least 4 characters)"
+msgstr "Wachtwoord (minstens 4 tekens)"
+
+#: build/manager.js:1873
+msgid "Customize the download page…"
+msgstr "De downloadpagina aanpassen…"
+
+#: build/manager.js:1873
+msgid "Creating…"
+msgstr "Aanmaken…"
+
+#: build/manager.js:1873
+msgid "Create a link"
+msgstr "Een link maken"
+
+#: build/manager.js:1873
+msgid "Links of this folder"
+msgstr "Links van deze map"
+
+#: build/manager.js:1873
+msgid "Link"
+msgstr "Link"
+
+#. translators: %s: number of downloads
+#: build/manager.js:1875
+msgid "%s download"
+msgid_plural "%s downloads"
+msgstr[0] "%s download"
+msgstr[1] "%s downloads"
+
+#: build/manager.js:1877
+msgid "Copied"
+msgstr "Gekopieerd"
+
+#: build/manager.js:1877
+msgid "Copy the link"
+msgstr "De link kopiëren"
+
+#: build/manager.js:1877
+msgid "Stop sharing"
+msgstr "Delen stoppen"
+
+#. translators: %s: number of media
+#: build/manager.js:1894
+msgid "Alternative text for %s media"
+msgid_plural "Alternative text for %s media"
+msgstr[0] "Alternatieve tekst voor %s media-item"
+msgstr[1] "Alternatieve tekst voor %s media-items"
+
+#: build/manager.js:1896
+msgid "The alternative text describes an image for people who cannot see it, and helps search engines. Only images are changed."
+msgstr "De alternatieve tekst beschrijft een afbeelding voor mensen die haar niet kunnen zien en helpt zoekmachines. Alleen afbeeldingen worden gewijzigd."
+
+#: build/manager.js:1896
+msgid "The same text for all"
+msgstr "Dezelfde tekst voor alle"
+
+#: build/manager.js:1896
+msgid "A text made from each file name"
+msgstr "Een tekst gemaakt van elke bestandsnaam"
+
+#: build/manager.js:1896
+msgid "Example: “mon-chat-roux_1200x800.jpg” becomes “Mon chat roux”. Files named only with numbers are left alone. Check the result: a file name is only a starting point."
+msgstr "Voorbeeld: “mon-chat-roux_1200x800.jpg” wordt “Mon chat roux”. Bestanden met alleen cijfers als naam blijven ongemoeid. Controleer het resultaat: een bestandsnaam is slechts een beginpunt."
+
+#: build/manager.js:1896
+msgid "Also replace texts that already exist"
+msgstr "Ook bestaande teksten vervangen"
+
+#: build/manager.js:1896
+msgid "Apply"
+msgstr "Toepassen"
+
+#: build/manager.js:1903
+msgid "Unused media analysis"
+msgstr "Analyse van ongebruikte media"
+
+#: build/manager.js:1903
+msgid "Analyse the whole media library"
+msgstr "De hele mediabibliotheek analyseren"
+
+#: build/manager.js:1903
+msgid "Pixelpup looks through your pages, posts, featured images, Elementor pages and site settings to find out which media are used. The analysis changes nothing and may take a few minutes on a large library; you can keep working."
+msgstr "Pixelpup doorzoekt je pagina's, berichten, uitgelichte afbeeldingen, Elementor-pagina's en site-instellingen om te achterhalen welke media worden gebruikt. De analyse verandert niets en kan bij een grote bibliotheek enkele minuten duren; je kunt gewoon doorwerken."
+
+#: build/manager.js:1903
+msgid "Start the analysis"
+msgstr "De analyse starten"
+
+#: build/manager.js:1903
+#: build/manager.js:1908
+msgid "How does it work?"
+msgstr "Hoe werkt het?"
+
+#: build/manager.js:1903
+msgid "Nothing is deleted automatically. You choose, you review, then you confirm."
+msgstr "Er wordt niets automatisch verwijderd. Jij kiest, je bekijkt het en dan bevestig je."
+
+#: build/manager.js:1903
+msgid "Analysis in progress…"
+msgstr "Analyse bezig…"
+
+#: build/manager.js:1903
+msgid "You can keep working while Pixelpup reads your site. Leaving this screen does not stop it."
+msgstr "Je kunt doorwerken terwijl Pixelpup je site leest. Dit scherm verlaten stopt de analyse niet."
+
+#: build/manager.js:1903
+msgid "media with no use found"
+msgstr "media-items waarvoor geen gebruik is gevonden"
+
+#: build/manager.js:1903
+msgid "of space to free"
+msgstr "ruimte om vrij te maken"
+
+#. translators: 1: date and time, 2: number of media checked
+#: build/manager.js:1905
+msgid "Analysis finished on %1$s · %2$s media checked"
+msgstr "Analyse voltooid op %1$s · %2$s media-items gecontroleerd"
+
+#: build/manager.js:1908
+msgid "Run the analysis again"
+msgstr "De analyse opnieuw uitvoeren"
+
+#: build/manager.js:1930
+msgid "Welcome to Pixelpup"
+msgstr "Welkom bij Pixelpup"
+
+#: build/manager.js:1930
+msgid "Arrange media by type"
+msgstr "Media ordenen op type"
+
+#. translators: %s: number of media
+#: build/manager.js:1932
+msgid "Your site already has %s media that is not in a folder. Would you like Pixelpup to arrange it by type? You can then reorganize everything as you wish."
+msgid_plural "Your site already has %s media that are not in a folder. Would you like Pixelpup to arrange them by type? You can then reorganize everything as you wish."
+msgstr[0] "Je site heeft al %s media-item dat niet in een map zit. Wil je dat Pixelpup het op type ordent? Daarna kun je alles naar eigen wens herindelen."
+msgstr[1] "Je site heeft al %s media-items die niet in een map zitten. Wil je dat Pixelpup ze op type ordent? Daarna kun je alles naar eigen wens herindelen."
+
+#. translators: %s: number of files
+#: build/manager.js:1936
+msgid "%s file"
+msgid_plural "%s files"
+msgstr[0] "%s bestand"
+msgstr[1] "%s bestanden"
+
+#. translators: %s: folder name
+#: build/manager.js:1940
+msgid "into the folder “%s”"
+msgstr "in de map “%s”"
+
+#: build/manager.js:1942
+msgid "Nothing changes on the disk and no address moves: your pages stay intact. You can undo the arrangement with one click right after."
+msgstr "Op de schijf verandert niets en er verhuist geen adres: je pagina's blijven intact. Je kunt het ordenen meteen daarna met één klik ongedaan maken."
+
+#: build/manager.js:1942
+msgid "I will arrange them myself"
+msgstr "Ik orden ze zelf"
+
+#: build/manager.js:1942
+msgid "Arrange my media"
+msgstr "Mijn media ordenen"
+
+#: build/manager.js:1945
+msgid "How does the detection work?"
+msgstr "Hoe werkt de detectie?"
+
+#: build/manager.js:1945
+msgid "A media is “unused” when Pixelpup finds it nowhere on your site."
+msgstr "Een media-item is “ongebruikt” wanneer Pixelpup het nergens op je site vindt."
+
+#: build/manager.js:1945
+msgid "What is checked"
+msgstr "Wat wordt gecontroleerd"
+
+#: build/manager.js:1945
+msgid "The content of pages and posts (images, galleries, videos, links to a file)"
+msgstr "De inhoud van pagina's en berichten (afbeeldingen, galerijen, video's, links naar een bestand)"
+
+#: build/manager.js:1945
+msgid "Featured images"
+msgstr "Uitgelichte afbeeldingen"
+
+#: build/manager.js:1945
+msgid "Elementor pages and other page builders that store their data in the site"
+msgstr "Elementor-pagina's en andere paginabouwers die hun gegevens in de site opslaan"
+
+#: build/manager.js:1945
+msgid "Menus, widgets and theme settings (logo, site icon)"
+msgstr "Menu's, widgets en thema-instellingen (logo, site-icoon)"
+
+#: build/manager.js:1945
+msgid "What can escape the analysis"
+msgstr "Wat aan de analyse kan ontsnappen"
+
+#: build/manager.js:1945
+msgid "A media called directly by an address written in the code of a theme or a plugin"
+msgstr "Een media-item dat rechtstreeks wordt aangeroepen met een adres in de code van een thema of plugin"
+
+#: build/manager.js:1945
+msgid "A media used in a page that no longer exists, or in an email already sent"
+msgstr "Een media-item dat wordt gebruikt op een pagina die niet meer bestaat, of in een e-mail die al is verzonden"
+
+#: build/manager.js:1945
+msgid "This is why we advise you to put media aside before deleting them: they stay available, and you delete them once you have seen that your site is fine."
+msgstr "Daarom raden we aan media opzij te zetten voordat je ze verwijdert: ze blijven beschikbaar en je verwijdert ze pas als je hebt gezien dat je site goed werkt."
+
+#: build/manager.js:1945
+msgid "I understand, start the analysis"
+msgstr "Ik begrijp het, start de analyse"
+
+#: build/manager.js:1945
+msgid "I understand"
+msgstr "Ik begrijp het"
+
+#. translators: %s: number of media
+#: build/manager.js:1963
+msgid "Move %s media to…"
+msgid_plural "Move %s media to…"
+msgstr[0] "%s media-item verplaatsen naar…"
+msgstr[1] "%s media-items verplaatsen naar…"
+
+#: build/manager.js:1965
+#: build/manager.js:1987
+msgid "New folder"
+msgstr "Nieuwe map"
+
+#: build/manager.js:1965
+msgid "Name of the new folder"
+msgstr "Naam van de nieuwe map"
+
+#. translators: %s: folder name
+#: build/manager.js:1967
+msgid "It will be created inside “%s”. Pick another folder above to change that."
+msgstr "Ze wordt aangemaakt in “%s”. Kies hierboven een andere map om dat te wijzigen."
+
+#: build/manager.js:1969
+msgid "It will be created at the top level. Pick a folder above to create it inside."
+msgstr "Ze wordt op het hoogste niveau aangemaakt. Kies hierboven een map om ze daarin aan te maken."
+
+#: build/manager.js:1969
+msgid "File addresses do not change."
+msgstr "Bestandsadressen veranderen niet."
+
+#: build/manager.js:1972
+msgid "Choose an existing folder"
+msgstr "Kies een bestaande map"
+
+#: build/manager.js:1972
+msgid "Create and move"
+msgstr "Aanmaken en verplaatsen"
+
+#: build/manager.js:1972
+msgid "Move"
+msgstr "Verplaatsen"
+
+#: build/manager.js:1987
+msgid "Rename folder"
+msgstr "Map hernoemen"
+
+#: build/manager.js:1987
+msgid "Name"
+msgstr "Naam"
+
+#: build/manager.js:1987
+msgid "Color"
+msgstr "Kleur"
+
+#: build/manager.js:1987
+msgid "Custom color"
+msgstr "Eigen kleur"
+
+#: build/manager.js:1987
+msgid "Inside"
+msgstr "Binnen"
+
+#: build/manager.js:1987
+msgid "Top level"
+msgstr "Hoogste niveau"
+
+#: build/manager.js:1987
+msgid "Create folder"
+msgstr "Map maken"

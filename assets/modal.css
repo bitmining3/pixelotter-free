@@ -1,0 +1,48 @@
+/* Pixelpup folder tree in the WordPress media window. Logical properties: works in right-to-left languages. */
+/* WordPress positions these four boxes with left/right (right/left in RTL): shift the start side to make room for the tree. */
+.media-modal .attachments-browser.pp-m-has-tree .media-toolbar,
+.media-modal .attachments-browser.pp-m-has-tree.has-load-more .attachments-wrapper,
+.media-modal .attachments-browser.pp-m-has-tree:not(.has-load-more) .attachments,
+.media-modal .attachments-browser.pp-m-has-tree .uploader-inline { left: 270px; }
+html[dir="rtl"] .media-modal .attachments-browser.pp-m-has-tree .media-toolbar,
+html[dir="rtl"] .media-modal .attachments-browser.pp-m-has-tree.has-load-more .attachments-wrapper,
+html[dir="rtl"] .media-modal .attachments-browser.pp-m-has-tree:not(.has-load-more) .attachments,
+html[dir="rtl"] .media-modal .attachments-browser.pp-m-has-tree .uploader-inline { left: auto; right: 270px; }
+.pp-m-tree { display: flex; flex-direction: column; position: absolute; inset-block: 0; inset-inline-start: 0; inline-size: 270px; overflow: auto; background: #F6F4F0; border-inline-end: 1px solid #E3DFD7; padding: 12px 6px; box-sizing: border-box; z-index: 3; font-size: 13px; color: #1B2236; }
+.pp-m-head { display: flex; align-items: center; gap: 8px; margin: -12px -6px 10px; padding: 10px 12px; background: #1B2236; color: #fff; }
+.pp-m-brand { font-size: 14px; }
+.pp-m-edition { margin-inline-start: auto; background: #F28C38; color: #1B2236; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; border-radius: 3px; padding: 1px 6px; }
+.pp-m-edition.is-free { background: transparent; color: #E6EAF2; border: 1px solid #AEB6C8; }
+/* The only colour we ask of WordPress: its own accent variable, for windows that show our tree.
+   Buttons, ticks, links and focus rings follow it. Navy, because white text on orange fails the contrast. */
+.media-modal.pp-themed {
+	--wp-admin-theme-color: #1B2236;
+	--wp-admin-theme-color--rgb: 27, 34, 54;
+	--wp-admin-theme-color-darker-10: #10151F;
+	--wp-admin-theme-color-darker-20: #0A0D14;
+	--wp-admin-border-width-focus: 2px;
+}
+.pp-m-hint { margin: auto 0 0; padding-block-start: 12px; padding-inline: 8px; color: #5B6475; font-size: 12px; line-height: 1.4; }
+.pp-m-note { padding-inline: 8px; color: #5B6475; }
+.pp-m-list, .pp-m-list ul { list-style: none; margin: 0; padding: 0; }
+.pp-m-line { display: flex; align-items: center; }
+.pp-m-toggle { flex: 0 0 18px; inline-size: 18px; block-size: 24px; padding: 0; border: 0; background: transparent; color: #5B6475; cursor: pointer; font-size: 11px; }
+.pp-m-blank { cursor: default; }
+.pp-m-name { flex: 1; min-inline-size: 0; display: flex; align-items: center; gap: 8px; padding: 5px 8px; border: 0; border-radius: 4px; background: transparent; color: inherit; text-align: start; cursor: pointer; font: inherit; }
+.pp-m-name:hover { background: #ECE8E0; }
+.pp-m-name.is-current { background: #FFF1E3; color: #8A3F05; font-weight: 600; }
+.pp-m-name:focus-visible, .pp-m-toggle:focus-visible { outline: 2px solid #F28C38; outline-offset: -2px; }
+.pp-m-dot { flex: 0 0 10px; inline-size: 10px; block-size: 10px; border-radius: 2px; }
+.pp-m-label { flex: 1; min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pp-m-count { color: #5B6475; font-size: 12px; font-variant-numeric: tabular-nums; }
+@media (max-width: 782px) {
+	.pp-m-tree { display: none; }
+	.media-modal .attachments-browser.pp-m-has-tree .media-toolbar,
+	.media-modal .attachments-browser.pp-m-has-tree.has-load-more .attachments-wrapper,
+	.media-modal .attachments-browser.pp-m-has-tree:not(.has-load-more) .attachments,
+	.media-modal .attachments-browser.pp-m-has-tree .uploader-inline { left: 0; }
+	html[dir="rtl"] .media-modal .attachments-browser.pp-m-has-tree .media-toolbar,
+	html[dir="rtl"] .media-modal .attachments-browser.pp-m-has-tree.has-load-more .attachments-wrapper,
+	html[dir="rtl"] .media-modal .attachments-browser.pp-m-has-tree:not(.has-load-more) .attachments,
+	html[dir="rtl"] .media-modal .attachments-browser.pp-m-has-tree .uploader-inline { right: 0; }
+}
