@@ -4,7 +4,7 @@ Tags: media, media library, folders, organize, attachments
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.30.12
+Stable tag: 0.30.13
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -55,7 +55,18 @@ Folders and their organization are removed only if you tick the option on the Se
 
 The interface is built from a readable, unminified bundle (`build/manager.js`) compiled from React with esbuild. The source and build instructions are in the public repository: https://github.com/bitmining3/pixelpup-free
 
+== Screenshots ==
+
+1. Organize your media library into color-coded folders and sub-folders.
+2. Select several files and move or delete them in one go.
+3. Move files to any folder from a simple dialog.
+4. Optimize images before uploading, with a live before/after preview.
+5. Browse your files in a large viewer without leaving the folder.
+
 == Changelog ==
+
+= 0.30.13 =
+* Changes after the first review: the menu icon style is added with wp_add_inline_style(), the library-wide scan needs the management capability, the media list leaves out files attached to posts the user cannot read, and long file names are shortened only for uploads.
 
 = 0.30.12 =
 * First release on WordPress.org.

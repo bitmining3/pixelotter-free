@@ -22,7 +22,26 @@ class Pixelpup_Filenames {
 	 * Hooks.
 	 */
 	public static function init() {
-		add_filter( 'sanitize_file_name', array( __CLASS__, 'shorten' ), 20 );
+		// Only files being uploaded or sideloaded: file names built elsewhere in WordPress are left alone.
+		add_filter( 'wp_handle_upload_prefilter', array( __CLASS__, 'shorten_upload' ) );
+		add_filter( 'wp_handle_sideload_prefilter', array( __CLASS__, 'shorten_upload' ) );
+	}
+
+	/**
+	 * Shortens the name of a file being uploaded (the title shown in the library keeps the original name).
+	 *
+	 * @param array $file Upload array with a "name" key.
+	 * @return array
+	 */
+	public static function shorten_upload( $file ) {
+		if ( is_array( $file ) && ! empty( $file['name'] ) && is_string( $file['name'] ) ) {
+			$clean = sanitize_file_name( $file['name'] );
+			$short = self::shorten( $clean );
+			if ( $short !== $clean ) {
+				$file['name'] = $short;
+			}
+		}
+		return $file;
 	}
 
 	/**

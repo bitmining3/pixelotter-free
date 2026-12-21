@@ -83,10 +83,10 @@ class Pixelpup_Duplicates {
 		}
 		$in   = implode( ',', array_fill( 0, count( $hashes ), '%s' ) );
 		$rows = $wpdb->get_results( // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
-			$wpdb->prepare(
+			$wpdb->prepare( // phpcs:ignore WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- the number of %s is built from the list.
 				"SELECT m.meta_value AS hash, MIN(m.post_id) AS id FROM {$wpdb->postmeta} m
 				INNER JOIN {$wpdb->posts} p ON p.ID = m.post_id AND p.post_type = 'attachment'
-				WHERE m.meta_key IN (%s, %s) AND m.meta_value IN ($in) GROUP BY m.meta_value", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- the number of %s is built from the list.
+				WHERE m.meta_key IN (%s, %s) AND m.meta_value IN ($in) GROUP BY m.meta_value", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 				array_merge( array( self::META, self::SRC ), $hashes )
 			)
 		);

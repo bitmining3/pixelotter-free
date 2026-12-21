@@ -1,4 +1,4 @@
-// Pixelpup free edition: interface source (JSX). Generated from the full source with the Pro parts removed; see README.md.
+// ../pixelpup/src/manager/index.jsx
 var { useState, useEffect, useCallback, useMemo, useRef, render, Fragment } = wp.element, { __, _n, sprintf } = wp.i18n, apiFetch = wp.apiFetch, DATA = window.pixelpupData || {}, PRO = !1, PRO_ON = PRO && !(DATA.license && DATA.license.locked), NUMBER = new Intl.NumberFormat(DATA.locale || void 0), fmt = (n) => NUMBER.format(n), MANAGE = DATA.manage !== !1, PER_PAGE = 60, api = (path, method = "GET", data) => apiFetch({ path: "/pixelpup/v1" + path, method, data });
 async function fingerprint(file) {
   if (!window.crypto || !window.crypto.subtle || file.size > 150 * 1024 * 1024)
@@ -574,7 +574,8 @@ function App() {
     loadFolders().catch((e) => setNotice({ error: !0, text: e.message }));
   }, [loadFolders]);
   let [indexProg, setIndexProg] = useState(null), [indexError, setIndexError] = useState(!1), [dupTick, setDupTick] = useState(0), indexStop = useRef(null), startIndexing = useCallback(() => {
-    indexStop.current && indexStop.current();
+    if (indexStop.current && indexStop.current(), !MANAGE)
+      return;
     let stop = !1, limit = 100, fails = 0, rounds = 0;
     indexStop.current = () => {
       stop = !0;

@@ -145,7 +145,7 @@ class Pixelpup_REST {
 			array(
 				'methods'             => 'POST',
 				'callback'            => array( __CLASS__, 'index_media' ),
-				'permission_callback' => $perm,
+				'permission_callback' => $manage,
 			)
 		);
 		register_rest_route(
@@ -477,11 +477,11 @@ class Pixelpup_REST {
 			$args['fields']         = 'ids';
 			$args['posts_per_page'] = $per_page; // Exact pages: no extra row, or each page would skip one.
 			$q                      = new WP_Query( $args );
-			$ids                    = array_map( 'intval', $q->posts );
+			$ids                    = array_values( array_filter( array_map( 'intval', $q->posts ), array( __CLASS__, 'can_see' ) ) );
 			return rest_ensure_response(
 				array(
 					'ids'      => $ids,
-					'has_more' => count( $ids ) === $per_page,
+					'has_more' => count( $q->posts ) === $per_page,
 				)
 			);
 		}
@@ -490,6 +490,14 @@ class Pixelpup_REST {
 		$posts = $q->posts;
 		$more  = count( $posts ) > $per_page;
 		$posts = array_slice( $posts, 0, $per_page );
+		$posts = array_values(
+			array_filter(
+				$posts,
+				function ( $p ) {
+					return self::can_see( $p->ID );
+				}
+			)
+		);
 
 		$ids = wp_list_pluck( $posts, 'ID' );
 		$tt  = $ids ? wp_get_object_terms( $ids, Pixelpup_Taxonomy::NAME, array( 'fields' => 'all_with_object_id' ) ) : array();
@@ -519,6 +527,18 @@ class Pixelpup_REST {
 				'has_more' => $more,
 			)
 		);
+	}
+
+	/**
+	 * Whether the current user may see a media in the lists: media attached to a post
+	 * (for instance a private one) the user cannot read is left out.
+	 *
+	 * @param int $id Attachment ID.
+	 * @return bool
+	 */
+	private static function can_see( $id ) {
+		$parent = (int) wp_get_post_parent_id( $id );
+		return ! $parent || current_user_can( 'read_post', $parent );
 	}
 
 	/**

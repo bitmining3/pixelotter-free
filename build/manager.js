@@ -409,7 +409,8 @@
       loadFolders().catch((e) => setNotice({ error: !0, text: e.message }));
     }, [loadFolders]);
     let [indexProg, setIndexProg] = useState(null), [indexError, setIndexError] = useState(!1), [dupTick, setDupTick] = useState(0), indexStop = useRef(null), startIndexing = useCallback(() => {
-      indexStop.current && indexStop.current();
+      if (indexStop.current && indexStop.current(), !MANAGE)
+        return;
       let stop = !1, limit = 100, fails = 0, rounds = 0;
       indexStop.current = () => {
         stop = !0;
