@@ -4,7 +4,7 @@ Tags: media, media library, folders, organize, attachments
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.30.16
+Stable tag: 0.30.17
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -64,6 +64,9 @@ The interface is built from a readable, unminified bundle (`build/manager.js`) c
 5. Browse your files in a large viewer without leaving the folder.
 
 == Changelog ==
+
+= 0.30.17 =
+* New otter icon in the admin menu.
 
 = 0.30.16 =
 * Redrawn otter icon in the admin menu.
