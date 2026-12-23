@@ -42,11 +42,11 @@ class Pixelpup_Admin {
 	}
 
 	/**
-	 * The menu icon: the PixelOtter mascot in its own orange, drawn by CSS from an inline SVG (nothing to download), added with wp_add_inline_style().
+	 * The menu icon: the PixelOtter mascot (an otter) in its own orange, drawn by CSS from an inline SVG (nothing to download), added with wp_add_inline_style().
 	 * WordPress repaints a regular menu icon in the menu colour, and the mascot keeps its own.
 	 */
 	public static function menu_icon_css() {
-		$svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect x="2" y="6" width="28" height="22" rx="4" fill="#F28C38"/><path d="M5 5L12 5L9 13Z" fill="#F28C38"/><path d="M27 5L20 5L23 13Z" fill="#F28C38"/><rect x="9" y="14" width="4" height="4" fill="#1B2236"/><rect x="19" y="14" width="4" height="4" fill="#1B2236"/><rect x="14" y="20" width="4" height="3" fill="#1B2236"/></svg>';
+		$svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect x="2" y="7" width="28" height="21" rx="5" fill="#F28C38"/><circle cx="6.5" cy="7.6" r="2.7" fill="#F28C38"/><circle cx="25.5" cy="7.6" r="2.7" fill="#F28C38"/><rect x="5" y="15" width="22" height="12" rx="6" fill="#FBE6CF"/><rect x="8.5" y="11" width="4" height="4" fill="#1B2236"/><rect x="19.5" y="11" width="4" height="4" fill="#1B2236"/><rect x="13.5" y="16" width="5" height="3.5" rx="1" fill="#1B2236"/><rect x="7.5" y="20" width="2" height="1.3" fill="#1B2236"/><rect x="7.5" y="22.5" width="2" height="1.3" fill="#1B2236"/><rect x="22.5" y="20" width="2" height="1.3" fill="#1B2236"/><rect x="22.5" y="22.5" width="2" height="1.3" fill="#1B2236"/><rect x="15" y="21.5" width="2" height="2" fill="#1B2236"/></svg>';
 		// Not base64: WordPress's own script repaints base64 SVG menu icons in the menu colour.
 		$url = 'data:image/svg+xml,' . rawurlencode( $svg );
 		wp_register_style( 'pixelpup-menu-icon', false, array(), PIXELPUP_VERSION );
