@@ -42,11 +42,11 @@ class Pixelpup_Admin {
 	}
 
 	/**
-	 * The menu icon: the PixelOtter mascot (an otter) in its own orange, drawn by CSS from an inline SVG (nothing to download), added with wp_add_inline_style().
+	 * The menu icon: the PixelOtter mascot (an otter), drawn by CSS from an inline SVG (nothing to download), added with wp_add_inline_style().
 	 * WordPress repaints a regular menu icon in the menu colour, and the mascot keeps its own.
 	 */
 	public static function menu_icon_css() {
-		$svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect x="2" y="7" width="28" height="21" rx="5" fill="#F28C38"/><circle cx="6.5" cy="7.6" r="2.7" fill="#F28C38"/><circle cx="25.5" cy="7.6" r="2.7" fill="#F28C38"/><rect x="5" y="15" width="22" height="12" rx="6" fill="#FBE6CF"/><rect x="8.5" y="11" width="4" height="4" fill="#1B2236"/><rect x="19.5" y="11" width="4" height="4" fill="#1B2236"/><rect x="13.5" y="16" width="5" height="3.5" rx="1" fill="#1B2236"/><rect x="7.5" y="20" width="2" height="1.3" fill="#1B2236"/><rect x="7.5" y="22.5" width="2" height="1.3" fill="#1B2236"/><rect x="22.5" y="20" width="2" height="1.3" fill="#1B2236"/><rect x="22.5" y="22.5" width="2" height="1.3" fill="#1B2236"/><rect x="15" y="21.5" width="2" height="2" fill="#1B2236"/></svg>';
+		$svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="6.2" cy="7.2" r="3" fill="#A8723E"/><circle cx="25.8" cy="7.2" r="3" fill="#A8723E"/><rect x="2.5" y="5" width="27" height="20" rx="9" fill="#A8723E"/><rect x="7.5" y="12.5" width="17" height="12.5" rx="6.2" fill="#F3DFC1"/><rect x="8.6" y="9.6" width="3.6" height="3.6" fill="#1B2236"/><rect x="19.8" y="9.6" width="3.6" height="3.6" fill="#1B2236"/><rect x="13.3" y="14.2" width="5.4" height="3.6" rx="1.6" fill="#1B2236"/><path d="M16 17.8v2.2M13.6 21.2Q16 22.8 18.4 21.2" fill="none" stroke="#1B2236" stroke-width="1" stroke-linecap="round"/><rect x="8.8" y="16.4" width="2.6" height="1" fill="#1B2236"/><rect x="8.8" y="18.6" width="2.6" height="1" fill="#1B2236"/><rect x="20.6" y="16.4" width="2.6" height="1" fill="#1B2236"/><rect x="20.6" y="18.6" width="2.6" height="1" fill="#1B2236"/><path d="M2 28.4q3.5-2.4 7 0t7 0t7 0t7 0" fill="none" stroke="#4FA3D9" stroke-width="2" stroke-linecap="round"/></svg>';
 		// Not base64: WordPress's own script repaints base64 SVG menu icons in the menu colour.
 		$url = 'data:image/svg+xml,' . rawurlencode( $svg );
 		wp_register_style( 'pixelpup-menu-icon', false, array(), PIXELPUP_VERSION );

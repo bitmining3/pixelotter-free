@@ -17,7 +17,7 @@ Everything else (PHP, CSS, translations) is plain source and is used as is.
 
 ## About PixelOtter Pro
 
-PixelOtter Pro is a separate paid edition sold on https://pixelotter.org/. Its code is not part of this repository or of the plugin on WordPress.org. The interface source here is generated from the full source with the Pro parts removed, so it contains only what the free plugin does.
+PixelOtter Pro is a separate paid edition sold on https://unifypixels.com/. Its code is not part of this repository or of the plugin on WordPress.org. The interface source here is generated from the full source with the Pro parts removed, so it contains only what the free plugin does.
 
 ## License
 

@@ -4,7 +4,7 @@ Tags: media, media library, folders, organize, attachments
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.30.15
+Stable tag: 0.30.16
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,7 +29,7 @@ PixelOtter does not contact any server, does not track anything and has no ads.
 
 = PixelOtter Pro =
 
-An optional paid edition, sold separately on [pixelotter.org](https://pixelotter.org/), adds tools such as duplicate detection and merging, unused media, bulk alternative text, optimizing or converting images already in the library, and folder download links. It is a separate plugin: nothing in this free plugin is locked or limited, and it never asks you to buy anything.
+An optional paid edition, sold separately by UNIFYPIXELS, adds tools such as duplicate detection and merging, unused media, bulk alternative text, optimizing or converting images already in the library, and folder download links. It is a separate plugin: nothing in this free plugin is locked or limited, and it never asks you to buy anything.
 
 == Installation ==
 
@@ -64,6 +64,9 @@ The interface is built from a readable, unminified bundle (`build/manager.js`) c
 5. Browse your files in a large viewer without leaving the folder.
 
 == Changelog ==
+
+= 0.30.16 =
+* Redrawn otter icon in the admin menu.
 
 = 0.30.15 =
 * New otter icon in the admin menu.

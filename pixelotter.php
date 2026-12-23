@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       PixelOtter – Media Folders
  * Description:       Media library manager with folders. Stable URLs, big libraries, its own interface.
- * Version:           0.30.15
+ * Version:           0.30.16
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            UNIFYPIXELS
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PIXELPUP_VERSION', '0.30.15' );
+define( 'PIXELPUP_VERSION', '0.30.16' );
 define( 'PIXELPUP_FILE', __FILE__ );
 define( 'PIXELPUP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PIXELPUP_URL', plugin_dir_url( __FILE__ ) );
