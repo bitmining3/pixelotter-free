@@ -1,8 +1,8 @@
 <?php
 /**
- * Admin screen "Media > Pixelpup".
+ * Admin screen "Media > PixelOtter".
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -29,8 +29,8 @@ class Pixelpup_Admin {
 	public static function menu() {
 		$cap = Pixelpup_REST::capability();
 		add_menu_page(
-			__( 'Media manager', 'pixelpup' ),
-			__( 'Pixelpup', 'pixelpup' ),
+			__( 'Media manager', 'pixelotter' ),
+			__( 'PixelOtter', 'pixelotter' ),
 			$cap,
 			self::SLUG,
 			array( __CLASS__, 'render' ),
@@ -38,11 +38,11 @@ class Pixelpup_Admin {
 			10.5
 		);
 		// Same screen, for those who look under Media.
-		add_submenu_page( 'upload.php', __( 'Media manager', 'pixelpup' ), __( 'Pixelpup', 'pixelpup' ), $cap, 'admin.php?page=' . self::SLUG );
+		add_submenu_page( 'upload.php', __( 'Media manager', 'pixelotter' ), __( 'PixelOtter', 'pixelotter' ), $cap, 'admin.php?page=' . self::SLUG );
 	}
 
 	/**
-	 * The menu icon: the Pixelpup mascot in its own orange, drawn by CSS from an inline SVG (nothing to download), added with wp_add_inline_style().
+	 * The menu icon: the PixelOtter mascot in its own orange, drawn by CSS from an inline SVG (nothing to download), added with wp_add_inline_style().
 	 * WordPress repaints a regular menu icon in the menu colour, and the mascot keeps its own.
 	 */
 	public static function menu_icon_css() {
@@ -59,11 +59,11 @@ class Pixelpup_Admin {
 	 */
 	public static function render() {
 		echo '<div id="pixelpup-root" class="pixelpup-root"></div>';
-		echo '<noscript>' . esc_html__( 'Pixelpup needs JavaScript to work.', 'pixelpup' ) . '</noscript>';
+		echo '<noscript>' . esc_html__( 'PixelOtter needs JavaScript to work.', 'pixelotter' ) . '</noscript>';
 	}
 
 	/**
-	 * Loads assets on the Pixelpup page only.
+	 * Loads assets on the PixelOtter page only.
 	 *
 	 * @param string $hook Admin page hook.
 	 */

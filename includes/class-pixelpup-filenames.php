@@ -8,7 +8,7 @@
  * them, keeping the extension and a short fingerprint so they stay unique. The title shown
  * in the library keeps the original name.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;

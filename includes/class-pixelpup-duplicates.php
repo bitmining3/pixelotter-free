@@ -7,7 +7,7 @@
  * which ones already exist, so identical files are not uploaded twice.
  * Nothing is ever deleted here.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;

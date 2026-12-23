@@ -1,11 +1,11 @@
 <?php
 /**
- * Settings page "Pixelpup > Settings" and the language choice of each user.
+ * Settings page "PixelOtter > Settings" and the language choice of each user.
  *
  * The language is a personal choice (like the language of the WordPress profile): two administrators can use
- * Pixelpup in two languages. "Automatic" follows WordPress.
+ * PixelOtter in two languages. "Automatic" follows WordPress.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -29,7 +29,7 @@ class Pixelpup_Settings {
 	}
 
 	/**
-	 * Native names of the languages Pixelpup can ship with. Only those whose files are present are offered.
+	 * Native names of the languages PixelOtter can ship with. Only those whose files are present are offered.
 	 *
 	 * @return array locale => name.
 	 */
@@ -55,7 +55,7 @@ class Pixelpup_Settings {
 	public static function available() {
 		$out = array( 'en_US' => 'English' );
 		foreach ( self::names() as $locale => $name ) {
-			if ( 'en_US' !== $locale && is_readable( PIXELPUP_DIR . 'languages/pixelpup-' . $locale . '.mo' ) ) {
+			if ( 'en_US' !== $locale && is_readable( PIXELPUP_DIR . 'languages/pixelotter-' . $locale . '.mo' ) ) {
 				$out[ $locale ] = $name;
 			}
 		}
@@ -77,12 +77,12 @@ class Pixelpup_Settings {
 	}
 
 	/**
-	 * Settings entry under the Pixelpup menu. The first entry is renamed so the menu reads "Manager" and "Settings".
+	 * Settings entry under the PixelOtter menu. The first entry is renamed so the menu reads "Manager" and "Settings".
 	 */
 	public static function menu() {
 		$cap = Pixelpup_REST::capability();
-		add_submenu_page( Pixelpup_Admin::SLUG, __( 'Media manager', 'pixelpup' ), __( 'Manager', 'pixelpup' ), $cap, Pixelpup_Admin::SLUG, array( 'Pixelpup_Admin', 'render' ) );
-		add_submenu_page( Pixelpup_Admin::SLUG, __( 'Pixelpup settings', 'pixelpup' ), __( 'Settings', 'pixelpup' ), $cap, self::PAGE, array( __CLASS__, 'render' ) );
+		add_submenu_page( Pixelpup_Admin::SLUG, __( 'Media manager', 'pixelotter' ), __( 'Manager', 'pixelotter' ), $cap, Pixelpup_Admin::SLUG, array( 'Pixelpup_Admin', 'render' ) );
+		add_submenu_page( Pixelpup_Admin::SLUG, __( 'PixelOtter settings', 'pixelotter' ), __( 'Settings', 'pixelotter' ), $cap, self::PAGE, array( __CLASS__, 'render' ) );
 	}
 
 	/**
@@ -93,42 +93,42 @@ class Pixelpup_Settings {
 			return;
 		}
 		$mine = self::user_locale( get_current_user_id() );
-		echo '<div class="wrap"><h1>' . esc_html__( 'Pixelpup settings', 'pixelpup' ) . '</h1>';
+		echo '<div class="wrap"><h1>' . esc_html__( 'PixelOtter settings', 'pixelotter' ) . '</h1>';
 		if ( isset( $_GET['saved'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification
-			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Settings saved.', 'pixelpup' ) . '</p></div>';
+			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Settings saved.', 'pixelotter' ) . '</p></div>';
 		}
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
 		echo '<input type="hidden" name="action" value="' . esc_attr( self::ACTION ) . '" />';
 		wp_nonce_field( self::ACTION );
 		echo '<table class="form-table" role="presentation"><tbody>';
 
-		echo '<tr><th scope="row"><label for="pixelpup_locale">' . esc_html__( 'Language', 'pixelpup' ) . '</label></th><td>';
+		echo '<tr><th scope="row"><label for="pixelpup_locale">' . esc_html__( 'Language', 'pixelotter' ) . '</label></th><td>';
 		echo '<select name="pixelpup_locale" id="pixelpup_locale">';
-		echo '<option value=""' . selected( $mine, '', false ) . '>' . esc_html__( 'Automatic (WordPress language)', 'pixelpup' ) . '</option>';
+		echo '<option value=""' . selected( $mine, '', false ) . '>' . esc_html__( 'Automatic (WordPress language)', 'pixelotter' ) . '</option>';
 		foreach ( self::available() as $locale => $name ) {
 			echo '<option value="' . esc_attr( $locale ) . '"' . selected( $mine, $locale, false ) . '>' . esc_html( $name ) . '</option>';
 		}
 		echo '</select>';
-		echo '<p class="description">' . esc_html__( 'The language of Pixelpup for you. Other users keep their own choice.', 'pixelpup' ) . '</p></td></tr>';
+		echo '<p class="description">' . esc_html__( 'The language of PixelOtter for you. Other users keep their own choice.', 'pixelotter' ) . '</p></td></tr>';
 
 		if ( current_user_can( 'manage_options' ) ) {
-			echo '<tr><th scope="row">' . esc_html__( 'Uninstall', 'pixelpup' ) . '</th><td><fieldset><label for="pixelpup_delete_data">';
+			echo '<tr><th scope="row">' . esc_html__( 'Uninstall', 'pixelotter' ) . '</th><td><fieldset><label for="pixelpup_delete_data">';
 			echo '<input type="checkbox" name="pixelpup_delete_data" id="pixelpup_delete_data" value="1"' . checked( (int) get_option( self::OPT_DELETE, 0 ), 1, false ) . ' /> ';
-			echo esc_html__( 'Delete Pixelpup data when the plugin is deleted', 'pixelpup' ) . '</label>';
-			echo '<p class="description">' . esc_html__( 'Removes the folders, the shared links and the results of the unused media scan. Your media files are never deleted.', 'pixelpup' ) . '</p></fieldset></td></tr>';
+			echo esc_html__( 'Delete PixelOtter data when the plugin is deleted', 'pixelotter' ) . '</label>';
+			echo '<p class="description">' . esc_html__( 'Removes the folders, the shared links and the results of the unused media scan. Your media files are never deleted.', 'pixelotter' ) . '</p></fieldset></td></tr>';
 		}
 
-		echo '<tr><th scope="row">' . esc_html__( 'About', 'pixelpup' ) . '</th><td>';
+		echo '<tr><th scope="row">' . esc_html__( 'About', 'pixelotter' ) . '</th><td>';
 		echo esc_html(
 			sprintf(
 				/* translators: 1: plugin version, 2: edition name (Pro or Free) */
-				__( 'Pixelpup %1$s, %2$s edition', 'pixelpup' ),
+				__( 'PixelOtter %1$s, %2$s edition', 'pixelotter' ),
 				PIXELPUP_VERSION,
-				'pro' === PIXELPUP_EDITION ? __( 'Pro', 'pixelpup' ) : __( 'Free', 'pixelpup' )
+				'pro' === PIXELPUP_EDITION ? __( 'Pro', 'pixelotter' ) : __( 'Free', 'pixelotter' )
 			)
 		);
 		echo '</td></tr></tbody></table>';
-		submit_button( __( 'Save changes', 'pixelpup' ) );
+		submit_button( __( 'Save changes', 'pixelotter' ) );
 		echo '</form></div>';
 	}
 
@@ -138,7 +138,7 @@ class Pixelpup_Settings {
 	public static function save() {
 		check_admin_referer( self::ACTION );
 		if ( ! current_user_can( Pixelpup_REST::capability() ) ) {
-			wp_die( esc_html__( 'You cannot change these settings.', 'pixelpup' ), '', array( 'response' => 403 ) );
+			wp_die( esc_html__( 'You cannot change these settings.', 'pixelotter' ), '', array( 'response' => 403 ) );
 		}
 		$locale = isset( $_POST['pixelpup_locale'] ) ? sanitize_text_field( wp_unslash( $_POST['pixelpup_locale'] ) ) : '';
 		if ( '' !== $locale && isset( self::available()[ $locale ] ) ) {

@@ -5,7 +5,7 @@
  * Reads the size of the file really served, not the one received: WordPress may scale a big photo down right after
  * the upload. Folder totals and the size of a shared ZIP therefore agree with the disk.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;

@@ -3,10 +3,10 @@
  * Deferred thumbnails.
  *
  * WordPress builds every image size while the file is uploaded, which is what makes big uploads slow on
- * shared hosting. For uploads made from the Pixelpup screen, the file is saved at once and the sizes are
+ * shared hosting. For uploads made from the PixelOtter screen, the file is saved at once and the sizes are
  * built afterwards, a few images at a time (by the open screen, with WP-Cron as a safety net).
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;

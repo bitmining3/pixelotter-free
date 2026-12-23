@@ -2,7 +2,7 @@
 /**
  * Alternative text of images: count of the images that have none.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;

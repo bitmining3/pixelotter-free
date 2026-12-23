@@ -3,10 +3,10 @@
  * Folders inside the WordPress media window ("Choose a media").
  *
  * Page builders (Elementor, Beaver Builder, Gutenberg, Divi...) all open the standard WordPress media
- * window. Adding the folder tree to it makes Pixelpup useful in each of them without any
+ * window. Adding the folder tree to it makes PixelOtter useful in each of them without any
  * builder-specific code. The same tree shows in the native Media Library grid.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;

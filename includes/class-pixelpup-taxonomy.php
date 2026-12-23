@@ -2,7 +2,7 @@
 /**
  * Folder taxonomy.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -35,8 +35,8 @@ class Pixelpup_Taxonomy {
 			'attachment',
 			array(
 				'labels'                => array(
-					'name'          => __( 'Folders', 'pixelpup' ),
-					'singular_name' => __( 'Folder', 'pixelpup' ),
+					'name'          => __( 'Folders', 'pixelotter' ),
+					'singular_name' => __( 'Folder', 'pixelotter' ),
 				),
 				'hierarchical'          => true,
 				'public'                => false,

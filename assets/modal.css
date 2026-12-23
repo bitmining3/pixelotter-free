@@ -1,4 +1,4 @@
-/* Pixelpup folder tree in the WordPress media window. Logical properties: works in right-to-left languages. */
+/* PixelOtter folder tree in the WordPress media window. Logical properties: works in right-to-left languages. */
 /* WordPress positions these four boxes with left/right (right/left in RTL): shift the start side to make room for the tree. */
 .media-modal .attachments-browser.pp-m-has-tree .media-toolbar,
 .media-modal .attachments-browser.pp-m-has-tree.has-load-more .attachments-wrapper,

@@ -2,35 +2,33 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Pixelpup 0.30.6\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pixelpup\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: 日本語\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-15T16:41:32+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: 日本語\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.11.0\n"
-"X-Domain: pixelpup\n"
+"POT-Creation-Date: 2026-12-23T12:05:37+00:00\n"
+"Project-Id-Version: PixelOtter – Media Folders 0.30.13\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pixelotter\n"
+"X-Domain: pixelotter\n"
+"X-Generator: WP-CLI 3.0.1\n"
 "Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. Plugin Name of the plugin
-#: pixelpup.php
-#: includes/class-pixelpup-admin.php:33
-#: includes/class-pixelpup-admin.php:41
-msgid "Pixelpup"
+#: pixelotter.php:3
+msgid "PixelOtter – Media Folders"
 msgstr ""
 
 #. Description of the plugin
-#: pixelpup.php
+#: pixelotter.php:4
 #: includes/pro/class-pixelpup-updater.php:251
 msgid "Media library manager with folders. Stable URLs, big libraries, its own interface."
 msgstr "フォルダ付きのメディアライブラリ管理ツール。安定したURL、大規模ライブラリ対応、専用の画面。"
 
 #. Author of the plugin
-#: pixelpup.php
+#: pixelotter.php:8
 msgid "UNIFYPIXELS"
 msgstr ""
 
@@ -40,13 +38,18 @@ msgstr ""
 msgid "Media manager"
 msgstr "メディア管理"
 
-#: includes/class-pixelpup-admin.php:60
-msgid "Pixelpup needs JavaScript to work."
-msgstr "Pixelpup を動かすには JavaScript が必要です。"
+#: includes/class-pixelpup-admin.php:33
+#: includes/class-pixelpup-admin.php:41
+msgid "PixelOtter"
+msgstr ""
+
+#: includes/class-pixelpup-admin.php:62
+msgid "PixelOtter needs JavaScript to work."
+msgstr "PixelOtter を動かすには JavaScript が必要です。"
 
 #: includes/class-pixelpup-lifecycle.php:37
-msgid "Open Pixelpup"
-msgstr "Pixelpup を開く"
+msgid "Open PixelOtter"
+msgstr "PixelOtter を開く"
 
 #: includes/class-pixelpup-lifecycle.php:38
 #: includes/class-pixelpup-settings.php:85
@@ -65,8 +68,8 @@ msgstr "並べ替えるものがありません。"
 #: includes/class-pixelpup-rest.php:297
 #: includes/class-pixelpup-rest.php:321
 #: includes/class-pixelpup-rest.php:367
-#: includes/class-pixelpup-rest.php:600
-#: includes/class-pixelpup-rest.php:702
+#: includes/class-pixelpup-rest.php:620
+#: includes/class-pixelpup-rest.php:722
 #: includes/pro/class-pixelpup-shares.php:169
 msgid "Folder not found."
 msgstr "フォルダが見つかりません。"
@@ -79,23 +82,23 @@ msgstr "並べ替えできるのは同じ階層のフォルダだけです。"
 msgid "A folder cannot be moved inside itself."
 msgstr "フォルダを自分自身の中に移動することはできません。"
 
-#: includes/class-pixelpup-rest.php:559
+#: includes/class-pixelpup-rest.php:579
 msgid "Media not found."
 msgstr "メディアが見つかりません。"
 
-#: includes/class-pixelpup-rest.php:562
+#: includes/class-pixelpup-rest.php:582
 msgid "You are not allowed to edit this media."
 msgstr "このメディアを編集する権限がありません。"
 
-#: includes/class-pixelpup-rest.php:624
+#: includes/class-pixelpup-rest.php:644
 msgid "You cannot move a whole selection of the library."
 msgstr "ライブラリの選択範囲全体を移動することはできません。"
 
-#: includes/class-pixelpup-rest.php:641
+#: includes/class-pixelpup-rest.php:661
 msgid "Nothing to move."
 msgstr "移動するものがありません。"
 
-#: includes/class-pixelpup-rest.php:707
+#: includes/class-pixelpup-rest.php:727
 msgid "Nothing to delete."
 msgstr "削除するものがありません。"
 
@@ -105,8 +108,8 @@ msgstr "管理"
 
 #: includes/class-pixelpup-settings.php:85
 #: includes/class-pixelpup-settings.php:96
-msgid "Pixelpup settings"
-msgstr "Pixelpup の設定"
+msgid "PixelOtter settings"
+msgstr "PixelOtter の設定"
 
 #: includes/class-pixelpup-settings.php:98
 msgid "Settings saved."
@@ -121,16 +124,16 @@ msgid "Automatic (WordPress language)"
 msgstr "自動（WordPress の言語）"
 
 #: includes/class-pixelpup-settings.php:112
-msgid "The language of Pixelpup for you. Other users keep their own choice."
-msgstr "あなたが使う Pixelpup の言語です。ほかのユーザーはそれぞれの設定のままです。"
+msgid "The language of PixelOtter for you. Other users keep their own choice."
+msgstr "あなたが使う PixelOtter の言語です。ほかのユーザーはそれぞれの設定のままです。"
 
 #: includes/class-pixelpup-settings.php:115
 msgid "Uninstall"
 msgstr "アンインストール"
 
 #: includes/class-pixelpup-settings.php:117
-msgid "Delete Pixelpup data when the plugin is deleted"
-msgstr "プラグインを削除するときに Pixelpup のデータも削除する"
+msgid "Delete PixelOtter data when the plugin is deleted"
+msgstr "プラグインを削除するときに PixelOtter のデータも削除する"
 
 #: includes/class-pixelpup-settings.php:118
 msgid "Removes the folders, the shared links and the results of the unused media scan. Your media files are never deleted."
@@ -142,18 +145,21 @@ msgstr "概要"
 
 #. translators: 1: plugin version, 2: edition name (Pro or Free)
 #: includes/class-pixelpup-settings.php:125
-msgid "Pixelpup %1$s, %2$s edition"
-msgstr "Pixelpup %1$s（%2$s 版）"
+#, php-format
+msgid "PixelOtter %1$s, %2$s edition"
+msgstr "PixelOtter %1$s（%2$s 版）"
 
 #: includes/class-pixelpup-settings.php:127
 #: assets/modal.js:66
-#: build/manager.js:1504
+#: build/manager-free.js:691
+#: build/manager.js:1507
 msgid "Pro"
 msgstr "Pro"
 
 #: includes/class-pixelpup-settings.php:127
 #: assets/modal.js:66
-#: build/manager.js:1504
+#: build/manager-free.js:691
+#: build/manager.js:1507
 msgid "Free"
 msgstr "無料"
 
@@ -168,12 +174,16 @@ msgstr "これらの設定を変更する権限がありません。"
 
 #: includes/class-pixelpup-taxonomy.php:38
 #: assets/modal.js:87
+#: build/manager-free.js:198
+#: build/manager-free.js:708
 #: build/manager.js:283
-#: build/manager.js:1523
+#: build/manager.js:1526
 msgid "Folders"
 msgstr "フォルダ"
 
 #: includes/class-pixelpup-taxonomy.php:39
+#: build/manager-free.js:391
+#: build/manager-free.js:395
 #: build/manager.js:720
 #: build/manager.js:725
 msgid "Folder"
@@ -198,16 +208,19 @@ msgstr "ライセンスサーバーから、検証できない応答が返され
 
 #. translators: %s: technical reason, e.g. "cURL error 6: Could not resolve host"
 #: includes/pro/class-pixelpup-license.php:236
+#, php-format
 msgid "The licence server cannot be reached right now (%s)."
 msgstr "現在、ライセンスサーバーに接続できません（%s）。"
 
 #. translators: %d: HTTP status code
 #: includes/pro/class-pixelpup-license.php:244
+#, php-format
 msgid "The licence server had a problem (error %d). Try again in a few minutes."
 msgstr "ライセンスサーバーで問題が発生しました（エラー %d）。数分後にもう一度お試しください。"
 
 #. translators: %d: HTTP status code, 0 when none
 #: includes/pro/class-pixelpup-license.php:248
+#, php-format
 msgid "The licence server sent an unexpected answer (HTTP %d). A firewall or security rule may be blocking this site."
 msgstr "ライセンスサーバーから予期しない応答がありました（HTTP %d）。ファイアウォールまたはセキュリティルールがこのサイトをブロックしている可能性があります。"
 
@@ -217,6 +230,7 @@ msgstr "ライセンスキーではないようです。PXPUP で始まり、5�
 
 #. translators: 1: sites in use, 2: sites allowed
 #: includes/pro/class-pixelpup-license.php:437
+#, php-format
 msgid "This licence is already used on %1$d sites out of %2$d."
 msgstr "このライセンスは、%2$d サイト中 %1$d サイトですでに使用されています。"
 
@@ -243,288 +257,299 @@ msgid "The licence server cannot be reached, so the slot was not freed. Try agai
 msgstr "ライセンスサーバーに接続できないため、枠は解放されませんでした。数分後にもう一度お試しください。"
 
 #: includes/pro/class-pixelpup-license.php:632
-msgid "Activate your Pixelpup Pro licence to use this feature."
-msgstr "この機能を使うには、Pixelpup Pro のライセンスを有効化してください。"
+msgid "Activate your PixelOtter Pro licence to use this feature."
+msgstr "この機能を使うには、PixelOtter Pro のライセンスを有効化してください。"
 
 #: includes/pro/class-pixelpup-license.php:634
-msgid "Your Pixelpup Pro licence is no longer valid (refunded or cancelled), so this feature is locked. Your folders and everything already done stay in place."
-msgstr "Pixelpup Pro のライセンスは無効です（返金またはキャンセル済み）。そのため、この機能はロックされています。フォルダやこれまでの作業内容はそのまま残ります。"
+msgid "Your PixelOtter Pro licence is no longer valid (refunded or cancelled), so this feature is locked. Your folders and everything already done stay in place."
+msgstr "PixelOtter Pro のライセンスは無効です（返金またはキャンセル済み）。そのため、この機能はロックされています。フォルダやこれまでの作業内容はそのまま残ります。"
 
 #: includes/pro/class-pixelpup-license.php:635
-msgid "Your Pixelpup Pro licence has expired, so this feature is locked. Renew the licence to use it again. Your folders and everything already done stay in place."
-msgstr "Pixelpup Pro のライセンスの有効期限が切れているため、この機能は利用できません。再び使うにはライセンスを更新してください。フォルダやこれまでの作業内容はそのまま残ります。"
+msgid "Your PixelOtter Pro licence has expired, so this feature is locked. Renew the licence to use it again. Your folders and everything already done stay in place."
+msgstr "PixelOtter Pro のライセンスの有効期限が切れているため、この機能は利用できません。再び使うにはライセンスを更新してください。フォルダやこれまでの作業内容はそのまま残ります。"
 
 #: includes/pro/class-pixelpup-license.php:670
-msgid "Pixelpup licence"
-msgstr "Pixelpup ライセンス"
+msgid "PixelOtter licence"
+msgstr "PixelOtter ライセンス"
 
 #: includes/pro/class-pixelpup-license.php:670
-#: includes/pro/class-pixelpup-license.php:880
+#: includes/pro/class-pixelpup-license.php:883
 msgid "Licence"
 msgstr "ライセンス"
 
 #. translators: 1: expiry date, 2: last day of the grace period
 #: includes/pro/class-pixelpup-license.php:691
-msgid "Your Pixelpup Pro licence expired on %1$s. Pro stays active until %2$s; after that, new Pro actions are locked. Your folders stay in place."
-msgstr "Pixelpup Pro のライセンスは %1$s に期限が切れました。Pro は %2$s まで有効です。それ以降は新しい Pro の操作がロックされます。フォルダはそのまま残ります。"
+#, php-format
+msgid "Your PixelOtter Pro licence expired on %1$s. Pro stays active until %2$s; after that, new Pro actions are locked. Your folders stay in place."
+msgstr "PixelOtter Pro のライセンスは %1$s に期限が切れました。Pro は %2$s まで有効です。それ以降は新しい Pro の操作がロックされます。フォルダはそのまま残ります。"
 
 #: includes/pro/class-pixelpup-license.php:697
-msgid "Pixelpup Pro is locked because the licence has expired. Your folders and everything already done stay in place."
-msgstr "ライセンスの有効期限が切れたため、Pixelpup Pro はロックされています。フォルダやこれまでの作業内容はそのまま残ります。"
+msgid "PixelOtter Pro is locked because the licence has expired. Your folders and everything already done stay in place."
+msgstr "ライセンスの有効期限が切れたため、PixelOtter Pro はロックされています。フォルダやこれまでの作業内容はそのまま残ります。"
 
 #: includes/pro/class-pixelpup-license.php:702
 msgid "Open the licence screen"
 msgstr "ライセンス画面を開く"
 
-#: includes/pro/class-pixelpup-license.php:759
-#: includes/pro/class-pixelpup-license.php:773
-#: includes/pro/class-pixelpup-license.php:807
+#: includes/pro/class-pixelpup-license.php:762
+#: includes/pro/class-pixelpup-license.php:776
+#: includes/pro/class-pixelpup-license.php:810
 #: includes/pro/class-pixelpup-updater.php:354
 msgid "You are not allowed to do this."
 msgstr "この操作を行う権限がありません。"
 
-#: includes/pro/class-pixelpup-license.php:883
+#: includes/pro/class-pixelpup-license.php:886
 msgid "Development build"
 msgstr "開発版"
 
-#: includes/pro/class-pixelpup-license.php:883
+#: includes/pro/class-pixelpup-license.php:886
 msgid "The licence is not applied yet: every Pro feature stays available. It will be applied once the licence server is in service."
 msgstr "ライセンスはまだ適用されていません。すべての Pro 機能が引き続き利用できます。ライセンスサーバーの稼働後に適用されます。"
 
-#: includes/pro/class-pixelpup-license.php:887
+#: includes/pro/class-pixelpup-license.php:890
 msgid "Licence activated on this site."
 msgstr "このサイトでライセンスを有効化しました。"
 
-#: includes/pro/class-pixelpup-license.php:888
+#: includes/pro/class-pixelpup-license.php:891
 msgid "Licence deactivated on this site. The slot is free again."
 msgstr "このサイトでライセンスを無効化しました。枠が再び空きました。"
 
-#: includes/pro/class-pixelpup-license.php:889
+#: includes/pro/class-pixelpup-license.php:892
 msgid "Licence checked."
 msgstr "ライセンスを確認しました。"
 
-#: includes/pro/class-pixelpup-license.php:902
+#: includes/pro/class-pixelpup-license.php:905
 msgid "Your trial ends today"
 msgstr "トライアルは本日終了します"
 
 #. translators: %d: days left
-#: includes/pro/class-pixelpup-license.php:902
+#: includes/pro/class-pixelpup-license.php:905
+#, php-format
 msgid "Your trial ends in %d day"
 msgid_plural "Your trial ends in %d days"
 msgstr[0] "トライアルはあと %d 日で終了します"
 
 #. translators: %d: days left
-#: includes/pro/class-pixelpup-license.php:903
+#: includes/pro/class-pixelpup-license.php:906
 msgid "After that, new Pro actions are locked. Your folders and everything already done stay in place."
 msgstr "それ以降は新しい Pro の操作がロックされます。フォルダやこれまでの作業内容はそのまま残ります。"
 
 #. translators: 1: days left, 2: end date
-#: includes/pro/class-pixelpup-license.php:904
-#: includes/pro/class-pixelpup-license.php:933
-#: includes/pro/class-pixelpup-license.php:967
-msgid "Buy Pixelpup Pro"
-msgstr "Pixelpup Pro を購入"
+#: includes/pro/class-pixelpup-license.php:907
+#: includes/pro/class-pixelpup-license.php:936
+#: includes/pro/class-pixelpup-license.php:970
+msgid "Buy PixelOtter Pro"
+msgstr "PixelOtter Pro を購入"
 
 #. translators: %s: date
-#: includes/pro/class-pixelpup-license.php:909
+#: includes/pro/class-pixelpup-license.php:912
+#, php-format
 msgid "Your licence expired on %s"
 msgstr "ライセンスは %s に期限が切れました"
 
 #. translators: 1: days left, 2: last day
-#: includes/pro/class-pixelpup-license.php:913
-msgid "Pixelpup Pro stays active for %1$d more day, until %2$s. After that date, new Pro actions are locked. Your folders and everything already done stay in place."
-msgid_plural "Pixelpup Pro stays active for %1$d more days, until %2$s. After that date, new Pro actions are locked. Your folders and everything already done stay in place."
-msgstr[0] "Pixelpup Pro はあと %1$d 日、%2$s まで有効です。それ以降は新しい Pro の操作がロックされます。フォルダやこれまでの作業内容はそのまま残ります。"
+#: includes/pro/class-pixelpup-license.php:916
+#, php-format
+msgid "PixelOtter Pro stays active for %1$d more day, until %2$s. After that date, new Pro actions are locked. Your folders and everything already done stay in place."
+msgid_plural "PixelOtter Pro stays active for %1$d more days, until %2$s. After that date, new Pro actions are locked. Your folders and everything already done stay in place."
+msgstr[0] "PixelOtter Pro はあと %1$d 日、%2$s まで有効です。それ以降は新しい Pro の操作がロックされます。フォルダやこれまでの作業内容はそのまま残ります。"
 
-#: includes/pro/class-pixelpup-license.php:918
-#: includes/pro/class-pixelpup-license.php:935
+#: includes/pro/class-pixelpup-license.php:921
+#: includes/pro/class-pixelpup-license.php:938
 msgid "Renew the licence"
 msgstr "ライセンスを更新"
 
 #. translators: %s: date
-#: includes/pro/class-pixelpup-license.php:924
+#: includes/pro/class-pixelpup-license.php:927
+#, php-format
 msgid "Your trial ended on %s"
 msgstr "トライアルは %s に終了しました"
 
 #. translators: %s: date
-#: includes/pro/class-pixelpup-license.php:924
+#: includes/pro/class-pixelpup-license.php:927
 msgid "This licence is no longer valid"
 msgstr "このライセンスは無効です"
 
 #. translators: %s: date
-#: includes/pro/class-pixelpup-license.php:924
-msgid "Pixelpup Pro has been locked since %s"
-msgstr "Pixelpup Pro は %s からロックされています"
+#: includes/pro/class-pixelpup-license.php:927
+#, php-format
+msgid "PixelOtter Pro has been locked since %s"
+msgstr "PixelOtter Pro は %s からロックされています"
 
 #. translators: %s: date
-#: includes/pro/class-pixelpup-license.php:924
-msgid "Pixelpup Pro is locked"
-msgstr "Pixelpup Pro はロックされています"
+#: includes/pro/class-pixelpup-license.php:927
+msgid "PixelOtter Pro is locked"
+msgstr "PixelOtter Pro はロックされています"
 
-#: includes/pro/class-pixelpup-license.php:926
+#: includes/pro/class-pixelpup-license.php:929
 msgid "It was refunded or cancelled, so Pro is locked. If you think this is a mistake, write to us and we will sort it out."
 msgstr "返金またはキャンセルされたため、Pro はロックされています。間違いだと思われる場合は、ご連絡ください。対応いたします。"
 
-#: includes/pro/class-pixelpup-license.php:928
-#: includes/pro/class-pixelpup-license.php:947
+#: includes/pro/class-pixelpup-license.php:931
+#: includes/pro/class-pixelpup-license.php:950
 msgid "Locked"
 msgstr "ロック中"
 
-#: includes/pro/class-pixelpup-license.php:928
+#: includes/pro/class-pixelpup-license.php:931
 msgid "Optimize and convert new images"
 msgstr "新しい画像の最適化と変換"
 
-#: includes/pro/class-pixelpup-license.php:928
+#: includes/pro/class-pixelpup-license.php:931
 msgid "Duplicates, unused media, alt text in bulk, new share links"
 msgstr "重複、未使用メディア、代替テキストの一括入力、新しい共有リンク"
 
-#: includes/pro/class-pixelpup-license.php:928
+#: includes/pro/class-pixelpup-license.php:931
 msgid "Plugin updates"
 msgstr "プラグインの更新"
 
-#: includes/pro/class-pixelpup-license.php:929
+#: includes/pro/class-pixelpup-license.php:932
 msgid "Still active"
 msgstr "引き続き利用できるもの"
 
-#: includes/pro/class-pixelpup-license.php:929
+#: includes/pro/class-pixelpup-license.php:932
 msgid "Your folders and their organization"
 msgstr "フォルダとその整理"
 
-#: includes/pro/class-pixelpup-license.php:929
+#: includes/pro/class-pixelpup-license.php:932
 msgid "Images already converted and their redirects"
 msgstr "変換済みの画像とそのリダイレクト"
 
-#: includes/pro/class-pixelpup-license.php:929
+#: includes/pro/class-pixelpup-license.php:932
 msgid "Restoring the original of an image"
 msgstr "画像の元の状態への復元"
 
-#: includes/pro/class-pixelpup-license.php:929
+#: includes/pro/class-pixelpup-license.php:932
 msgid "Share links already created"
 msgstr "作成済みの共有リンク"
 
-#: includes/pro/class-pixelpup-license.php:931
+#: includes/pro/class-pixelpup-license.php:934
 msgid "Contact us"
 msgstr "お問い合わせ"
 
-#: includes/pro/class-pixelpup-license.php:941
+#: includes/pro/class-pixelpup-license.php:944
 msgid "The licence cannot be verified right now"
 msgstr "現在、ライセンスを確認できません"
 
-#: includes/pro/class-pixelpup-license.php:941
-msgid "Pixelpup Pro stays as it is. A new attempt is made automatically in 24 hours. Nothing to do on your side."
-msgstr "Pixelpup Pro はそのまま動作します。24時間後に自動で再試行します。こちらで行うことはありません。"
+#: includes/pro/class-pixelpup-license.php:944
+msgid "PixelOtter Pro stays as it is. A new attempt is made automatically in 24 hours. Nothing to do on your side."
+msgstr "PixelOtter Pro はそのまま動作します。24時間後に自動で再試行します。こちらで行うことはありません。"
 
-#: includes/pro/class-pixelpup-license.php:945
+#: includes/pro/class-pixelpup-license.php:948
 msgid "Active"
 msgstr "有効"
 
-#: includes/pro/class-pixelpup-license.php:946
+#: includes/pro/class-pixelpup-license.php:949
 msgid "Expired, grace period"
 msgstr "期限切れ（猶予期間中）"
 
-#: includes/pro/class-pixelpup-license.php:951
+#: includes/pro/class-pixelpup-license.php:954
 msgid "Trial"
 msgstr "トライアル"
 
 #. translators: %d: number of sites
-#: includes/pro/class-pixelpup-license.php:956
-msgid "Pixelpup Pro, %d site"
-msgid_plural "Pixelpup Pro, %d sites"
-msgstr[0] "Pixelpup Pro、%d サイト"
+#: includes/pro/class-pixelpup-license.php:959
+#, php-format
+msgid "PixelOtter Pro, %d site"
+msgid_plural "PixelOtter Pro, %d sites"
+msgstr[0] "PixelOtter Pro、%d サイト"
 
-#: includes/pro/class-pixelpup-license.php:960
+#: includes/pro/class-pixelpup-license.php:963
 msgid "Key"
 msgstr "キー"
 
-#: includes/pro/class-pixelpup-license.php:961
+#: includes/pro/class-pixelpup-license.php:964
 msgid "This site"
 msgstr "このサイト"
 
-#: includes/pro/class-pixelpup-license.php:963
+#: includes/pro/class-pixelpup-license.php:966
 msgid "Sites used"
 msgstr "使用中のサイト"
 
 #. translators: 1: used, 2: allowed
-#: includes/pro/class-pixelpup-license.php:963
+#: includes/pro/class-pixelpup-license.php:966
+#, php-format
 msgid "%1$d of %2$d"
 msgstr "%1$d / %2$d"
 
-#: includes/pro/class-pixelpup-license.php:965
+#: includes/pro/class-pixelpup-license.php:968
 msgid "Free trial"
 msgstr "無料トライアル"
 
 #. translators: 1: days left, 2: end date
-#: includes/pro/class-pixelpup-license.php:966
+#: includes/pro/class-pixelpup-license.php:969
+#, php-format
 msgid "%1$d day left, until %2$s"
 msgid_plural "%1$d days left, until %2$s"
 msgstr[0] "あと %1$d 日、%2$s まで"
 
-#: includes/pro/class-pixelpup-license.php:969
+#: includes/pro/class-pixelpup-license.php:974
 #: includes/pro/class-pixelpup-updater.php:369
 msgid "Updates"
 msgstr "更新"
 
-#: includes/pro/class-pixelpup-license.php:969
+#: includes/pro/class-pixelpup-license.php:974
 msgid "Expired on"
 msgstr "期限切れ日"
 
 #. translators: %s: date
-#: includes/pro/class-pixelpup-license.php:970
+#: includes/pro/class-pixelpup-license.php:975
+#, php-format
 msgid "Included until %s"
 msgstr "%s まで利用可能"
 
-#: includes/pro/class-pixelpup-license.php:974
+#: includes/pro/class-pixelpup-license.php:981
 msgid "Deactivate on this site"
 msgstr "このサイトで無効化"
 
-#: includes/pro/class-pixelpup-license.php:975
+#: includes/pro/class-pixelpup-license.php:982
 #: includes/pro/class-pixelpup-updater.php:408
 msgid "Check now"
 msgstr "今すぐ確認"
 
-#: includes/pro/class-pixelpup-license.php:976
-#: includes/pro/class-pixelpup-license.php:1022
+#: includes/pro/class-pixelpup-license.php:983
+#: includes/pro/class-pixelpup-license.php:1029
 msgid "Manage my sites and billing"
 msgstr "サイトと請求を管理"
 
-#: includes/pro/class-pixelpup-license.php:977
+#: includes/pro/class-pixelpup-license.php:984
 msgid "Deactivating frees a slot: you can activate the licence on another site. Pro features of this site get locked."
 msgstr "無効化すると枠が1つ空き、別のサイトでライセンスを有効化できます。このサイトの Pro 機能はロックされます。"
 
-#: includes/pro/class-pixelpup-license.php:993
+#: includes/pro/class-pixelpup-license.php:1000
 msgid "Free a slot by deactivating the licence on one of these sites, then try again. Or switch to a plan with more sites."
 msgstr "これらのサイトのいずれかでライセンスを無効化して枠を空けてから、もう一度お試しください。または、サイト数の多いプランに切り替えてください。"
 
 #. translators: %s: time since
-#: includes/pro/class-pixelpup-license.php:995
+#: includes/pro/class-pixelpup-license.php:1002
+#, php-format
 msgid "active for %s"
 msgstr "%s から有効"
 
-#: includes/pro/class-pixelpup-license.php:998
+#: includes/pro/class-pixelpup-license.php:1005
 msgid "Deactivate"
 msgstr "無効化"
 
-#: includes/pro/class-pixelpup-license.php:1008
+#: includes/pro/class-pixelpup-license.php:1015
 msgid "Try the activation again"
 msgstr "有効化を再試行"
 
-#: includes/pro/class-pixelpup-license.php:1009
+#: includes/pro/class-pixelpup-license.php:1016
 msgid "Switch to a plan with more sites"
 msgstr "サイト数の多いプランに切り替える"
 
-#: includes/pro/class-pixelpup-license.php:1012
-msgid "Activate Pixelpup Pro"
-msgstr "Pixelpup Pro を有効化"
+#: includes/pro/class-pixelpup-license.php:1019
+msgid "Activate PixelOtter Pro"
+msgstr "PixelOtter Pro を有効化"
 
-#: includes/pro/class-pixelpup-license.php:1016
+#: includes/pro/class-pixelpup-license.php:1023
 msgid "Licence key"
 msgstr "ライセンスキー"
 
-#: includes/pro/class-pixelpup-license.php:1018
+#: includes/pro/class-pixelpup-license.php:1025
 msgid "Activate the licence"
 msgstr "ライセンスを有効化"
 
-#: includes/pro/class-pixelpup-license.php:1022
+#: includes/pro/class-pixelpup-license.php:1029
 msgid "The key is in the purchase e-mail."
 msgstr "キーは購入時のメールに記載されています。"
 
@@ -583,12 +608,12 @@ msgid "The original is no longer available."
 msgstr "元の画像はもう利用できません。"
 
 #: includes/pro/class-pixelpup-share-page.php:286
-#: build/manager.js:1736
-msgid "Shared with Pixelpup"
-msgstr "Pixelpup で共有"
+#: build/manager.js:1739
+msgid "Shared with PixelOtter"
+msgstr "PixelOtter で共有"
 
 #: includes/pro/class-pixelpup-shares.php:295
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "This folder has no file to share."
 msgstr "このフォルダには共有するファイルがありません。"
 
@@ -599,7 +624,8 @@ msgstr "このフォルダはファイル数が多すぎて1つのZIPにでき�
 #. translators: %s: biggest size allowed, like "2 GB"
 #. translators: %s: biggest size, like "2 GB"
 #: includes/pro/class-pixelpup-shares.php:305
-#: build/manager.js:1871
+#: build/manager.js:1874
+#, js-format,php-format
 msgid "This folder is bigger than the %s a link can share. Share a sub-folder instead."
 msgstr "このフォルダは、リンクで共有できる %s を超えています。代わりにサブフォルダを共有してください。"
 
@@ -637,28 +663,30 @@ msgstr "パスワードが正しくありません。"
 
 #. translators: %s: date and time
 #: includes/pro/class-pixelpup-shares.php:649
+#, php-format
 msgid "Available until %s"
 msgstr "%s まで利用可能"
 
 #: includes/pro/class-pixelpup-shares.php:652
-#: build/manager.js:1736
-#: build/manager.js:1806
+#: build/manager.js:1739
+#: build/manager.js:1809
 msgid "No expiry date"
 msgstr "有効期限なし"
 
 #. translators: 1: number of files, 2: size like "12 MB"
 #: includes/pro/class-pixelpup-shares.php:657
+#, php-format
 msgid "%1$s file · %2$s"
 msgid_plural "%1$s files · %2$s"
 msgstr[0] "%1$s 個のファイル · %2$s"
 
 #: includes/pro/class-pixelpup-shares.php:664
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "Password"
 msgstr "パスワード"
 
 #: includes/pro/class-pixelpup-shares.php:669
-#: build/manager.js:1736
+#: build/manager.js:1739
 msgid "Download (.zip)"
 msgstr "ダウンロード（.zip）"
 
@@ -689,8 +717,8 @@ msgid "F j, Y, g:i a"
 msgstr "Y年n月j日 H:i"
 
 #: includes/pro/class-pixelpup-updater.php:271
-msgid "Updates need a valid licence. Open Pixelpup > Licence."
-msgstr "更新には有効なライセンスが必要です。Pixelpup > ライセンス を開いてください。"
+msgid "Updates need a valid licence. Open PixelOtter > Licence."
+msgstr "更新には有効なライセンスが必要です。PixelOtter > ライセンス を開いてください。"
 
 #: includes/pro/class-pixelpup-updater.php:276
 msgid "No update is available for this licence right now."
@@ -705,8 +733,8 @@ msgid "The downloaded update does not match its signature, so it was not install
 msgstr "ダウンロードした更新が署名と一致しないため、インストールしませんでした。"
 
 #: includes/pro/class-pixelpup-updater.php:317
-msgid "The downloaded update is not a valid Pixelpup Pro package, so it was not installed."
-msgstr "ダウンロードした更新は有効な Pixelpup Pro パッケージではないため、インストールしませんでした。"
+msgid "The downloaded update is not a valid PixelOtter Pro package, so it was not installed."
+msgstr "ダウンロードした更新は有効な PixelOtter Pro パッケージではないため、インストールしませんでした。"
 
 #: includes/pro/class-pixelpup-updater.php:371
 msgid "Updates are locked until the licence is active."
@@ -714,26 +742,31 @@ msgstr "ライセンスが有効になるまで、更新はロックされてい
 
 #. translators: 1: installed version, 2: new version
 #: includes/pro/class-pixelpup-updater.php:379
+#, php-format
 msgid "Installed version: %1$s. Version %2$s is available."
 msgstr "インストール済みのバージョン: %1$s。バージョン %2$s が利用可能です。"
 
 #. translators: %s: installed version
 #: includes/pro/class-pixelpup-updater.php:387
+#, php-format
 msgid "Installed version: %s. A new version is announced, but its release signature is not valid, so it will not be installed. Contact support."
 msgstr "インストール済みのバージョン: %s。新しいバージョンが告知されていますが、リリース署名が有効ではないためインストールされません。サポートにお問い合わせください。"
 
 #. translators: %s: installed version
 #: includes/pro/class-pixelpup-updater.php:394
+#, php-format
 msgid "Installed version: %s. The update server cannot be reached right now."
 msgstr "インストール済みのバージョン: %s。現在、更新サーバーに接続できません。"
 
 #. translators: %s: installed version
 #: includes/pro/class-pixelpup-updater.php:400
+#, php-format
 msgid "Installed version: %s. You have the latest version."
 msgstr "インストール済みのバージョン: %s。最新バージョンです。"
 
 #. translators: %s: time since
 #: includes/pro/class-pixelpup-updater.php:410
+#, php-format
 msgid "Last check: %s ago"
 msgstr "最終確認: %s 前"
 
@@ -756,9 +789,10 @@ msgid "Expand"
 msgstr "展開する"
 
 #: assets/modal.js:92
+#: build/manager-free.js:750
 #: build/manager.js:608
-#: build/manager.js:1578
-#: build/manager.js:1749
+#: build/manager.js:1581
+#: build/manager.js:1752
 msgid "Loading…"
 msgstr "読み込み中…"
 
@@ -767,23 +801,31 @@ msgid "Could not load the folders."
 msgstr "フォルダを読み込めませんでした。"
 
 #: assets/modal.js:119
+#: build/manager-free.js:198
+#: build/manager-free.js:459
 #: build/manager.js:283
-#: build/manager.js:904
+#: build/manager.js:907
 msgid "All media"
 msgstr "すべてのメディア"
 
 #: assets/modal.js:120
+#: build/manager-free.js:198
+#: build/manager-free.js:391
+#: build/manager-free.js:395
+#: build/manager-free.js:459
+#: build/manager-free.js:831
 #: build/manager.js:283
 #: build/manager.js:600
 #: build/manager.js:720
 #: build/manager.js:725
-#: build/manager.js:904
-#: build/manager.js:1965
+#: build/manager.js:907
+#: build/manager.js:1968
 msgid "Unfiled"
 msgstr "未分類"
 
 #. translators: %s: folder name
 #: assets/modal.js:138
+#, js-format
 msgid "Files you drop in this window go into “%s”."
 msgstr "このウィンドウにドロップしたファイルは「%s」に入ります。"
 
@@ -792,84 +834,990 @@ msgid "Files you drop in this window stay unfiled. Open a folder first to file t
 msgstr "このウィンドウにドロップしたファイルは未分類のままです。先にフォルダを開くと、そこに入れられます。"
 
 #. translators: %s: HTTP status code, like 504
+#: build/manager-free.js:29
 #: build/manager.js:44
+#, js-format
 msgid "HTTP %s"
 msgstr "HTTP %s"
 
+#: build/manager-free.js:32
 #: build/manager.js:47
 msgid "The server refused the file."
 msgstr "サーバーがファイルを受け付けませんでした。"
 
+#: build/manager-free.js:34
 #: build/manager.js:50
 msgid "No answer from the server (connection interrupted)."
 msgstr "サーバーから応答がありません（接続が中断されました）。"
 
+#: build/manager-free.js:34
 #: build/manager.js:51
 msgid "No answer from the server (timed out)."
 msgstr "サーバーから応答がありません（タイムアウト）。"
 
 #. translators: 1: hours, 2: minutes
+#: build/manager-free.js:44
 #: build/manager.js:75
+#, js-format
 msgid "%1$s h %2$s min"
 msgstr "%1$s 時間 %2$s 分"
 
 #. translators: 1: minutes, 2: seconds
+#: build/manager-free.js:49
 #: build/manager.js:83
+#, js-format
 msgid "%1$s min %2$s s"
 msgstr "%1$s 分 %2$s 秒"
 
 #. translators: %s: seconds
+#: build/manager-free.js:54
 #: build/manager.js:90
+#, js-format
 msgid "%s s"
 msgstr "%s 秒"
 
 #. translators: %s: size in gigabytes
+#: build/manager-free.js:62
 #: build/manager.js:99
+#, js-format
 msgid "%s GB"
 msgstr "%s GB"
 
 #. translators: %s: size in megabytes
+#: build/manager-free.js:66
 #: build/manager.js:106
+#, js-format
 msgid "%s MB"
 msgstr "%s MB"
 
 #. translators: %s: size in kilobytes
+#: build/manager-free.js:70
 #: build/manager.js:113
+#, js-format
 msgid "%s KB"
 msgstr "%s KB"
 
 #. translators: %s: size in bytes
+#: build/manager-free.js:74
 #: build/manager.js:119
+#, js-format
 msgid "%s B"
 msgstr "%s B"
 
 #. translators: %s: remaining time, like "2 min 10 s"
+#: build/manager-free.js:84
 #: build/manager.js:133
+#, js-format
 msgid "about %s left"
 msgstr "残り約 %s"
 
+#: build/manager-free.js:86
 #: build/manager.js:135
 msgid "Estimate only: it varies with your connection and your hosting."
 msgstr "あくまで目安です。接続環境やホスティングによって変わります。"
 
+#: build/manager-free.js:312
+#: build/manager.js:496
+msgid "Zoom"
+msgstr "ズーム"
+
+#: build/manager-free.js:312
+#: build/manager.js:496
+msgid "Zoom out"
+msgstr "縮小"
+
+#: build/manager-free.js:312
+#: build/manager.js:496
+msgid "Fit"
+msgstr "全体表示"
+
+#: build/manager-free.js:312
+#: build/manager.js:496
+msgid "Zoom in"
+msgstr "拡大"
+
+#: build/manager-free.js:312
+#: build/manager.js:496
+msgid "Scroll to zoom, drag to move"
+msgstr "スクロールでズーム、ドラッグで移動"
+
+#: build/manager-free.js:312
+#: build/manager-free.js:324
+#: build/manager.js:496
+#: build/manager.js:508
+msgid "Original"
+msgstr "元の画像"
+
+#: build/manager-free.js:312
+#: build/manager-free.js:324
+#: build/manager.js:496
+#: build/manager.js:508
+msgid "Optimized"
+msgstr "最適化後"
+
+#: build/manager-free.js:312
+#: build/manager.js:496
+msgid "Calculating…"
+msgstr "計算中…"
+
+#: build/manager-free.js:312
+#: build/manager.js:496
+msgid "Compare the original and the optimized image"
+msgstr "元の画像と最適化後の画像を比較"
+
+#: build/manager-free.js:312
+#: build/manager.js:496
+msgid "Previous image"
+msgstr "前の画像"
+
+#. translators: 1: image number, 2: number of images
+#: build/manager-free.js:314
+#: build/manager.js:498
+#, js-format
+msgid "Image %1$s of %2$s"
+msgstr "画像 %1$s / %2$s"
+
+#: build/manager-free.js:317
+#: build/manager.js:501
+msgid "Next image"
+msgstr "次の画像"
+
+#: build/manager-free.js:317
+#: build/manager.js:501
+msgid "Format"
+msgstr "形式"
+
+#: build/manager-free.js:317
+#: build/manager.js:501
+msgid "AVIF (the smallest files, slower)"
+msgstr "AVIF（最小のファイル、やや低速）"
+
+#: build/manager-free.js:317
+#: build/manager.js:501
+msgid "AVIF is not available: your server cannot process AVIF images (it needs PHP 8.1 or later with GD or Imagick built with AVIF support). Ask your host."
+msgstr "AVIF は利用できません。お使いのサーバーは AVIF 画像を処理できません（AVIF 対応の GD または Imagick を備えた PHP 8.1 以降が必要です）。ホスティング会社にお問い合わせください。"
+
+#: build/manager-free.js:317
+#: build/manager.js:501
+msgid "WebP (smaller files)"
+msgstr "WebP（ファイルが小さくなります）"
+
+#: build/manager-free.js:317
+#: build/manager.js:501
+msgid "Keep the format"
+msgstr "形式を維持"
+
+#: build/manager-free.js:317
+#: build/manager.js:501
+msgid "Quality"
+msgstr "品質"
+
+#: build/manager-free.js:320
+#: build/manager.js:504
+msgid "Largest side"
+msgstr "長辺"
+
+#. translators: %s: pixels
+#: build/manager-free.js:322
+#: build/manager.js:506
+#, js-format
+msgid "%s px"
+msgstr "%s px"
+
+#: build/manager-free.js:324
+#: build/manager.js:508
+msgid "Original size"
+msgstr "元のサイズ"
+
+#. translators: 1: number of images, 2: estimated space saved
+#: build/manager-free.js:326
+#: build/manager.js:510
+#, js-format
+msgid "Estimated for the %1$s images: about %2$s saved."
+msgstr "%1$s 枚の画像の見積もり: 約 %2$s 削減。"
+
+#: build/manager-free.js:329
+#: build/manager.js:513
+msgid "The format changes, so the file address changes too. PixelOtter updates the pages that use it."
+msgstr "形式が変わるため、ファイルのアドレスも変わります。PixelOtter が、それを使っているページを更新します。"
+
+#: build/manager-free.js:329
+#: build/manager-free.js:789
+#: build/manager-free.js:796
+#: build/manager-free.js:837
+#: build/manager-free.js:843
+#: build/manager.js:513
+#: build/manager.js:614
+#: build/manager.js:1660
+#: build/manager.js:1668
+#: build/manager.js:1680
+#: build/manager.js:1788
+#: build/manager.js:1899
+#: build/manager.js:1945
+#: build/manager.js:1948
+#: build/manager.js:1975
+#: build/manager.js:1990
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: build/manager-free.js:329
+#: build/manager.js:513
+msgid "Upload without optimizing"
+msgstr "最適化せずにアップロード"
+
+#: build/manager-free.js:329
+#: build/manager.js:513
+msgid "Continue"
+msgstr "続ける"
+
+#: build/manager-free.js:329
+#: build/manager.js:496
+#: build/manager.js:513
+msgid "Optimize this image"
+msgstr "この画像を最適化"
+
+#. translators: %s: number of files
+#: build/manager-free.js:331
+#: build/manager.js:515
+#, js-format
+msgid "Optimize and upload %s file"
+msgid_plural "Optimize and upload %s files"
+msgstr[0] "%s 個のファイルを最適化してアップロード"
+
+#. translators: %s: media title
+#: build/manager-free.js:349
+#: build/manager.js:632
+#, js-format
+msgid "Select %s"
+msgstr "%s を選択"
+
+#. translators: %s: media title
+#: build/manager-free.js:354
+#: build/manager.js:637
+#, js-format
+msgid "Details of %s"
+msgstr "%s の詳細"
+
+#: build/manager-free.js:369
+#: build/manager-free.js:371
+#: build/manager.js:670
+#: build/manager.js:676
+msgid "You have unsaved changes. Leave without saving?"
+msgstr "保存されていない変更があります。保存せずに移動しますか？"
+
+#: build/manager-free.js:384
+#: build/manager-free.js:395
+#: build/manager.js:710
+#: build/manager.js:725
+msgid "Media details"
+msgstr "メディアの詳細"
+
+#. translators: 1: position, 2: total
+#. translators: 1: media done, 2: media total
+#: build/manager-free.js:386
+#: build/manager-free.js:487
+#: build/manager-free.js:495
+#: build/manager-free.js:515
+#: build/manager-free.js:530
+#: build/manager-free.js:531
+#: build/manager-free.js:536
+#: build/manager-free.js:566
+#: build/manager-free.js:569
+#: build/manager-free.js:580
+#: build/manager.js:712
+#: build/manager.js:941
+#: build/manager.js:1056
+#: build/manager.js:1066
+#: build/manager.js:1100
+#: build/manager.js:1212
+#: build/manager.js:1215
+#: build/manager.js:1229
+#: build/manager.js:1282
+#: build/manager.js:1286
+#: build/manager.js:1313
+#, js-format
+msgid "%1$s of %2$s"
+msgstr "%1$s / %2$s"
+
+#: build/manager-free.js:389
+#: build/manager.js:715
+msgid "Previous media"
+msgstr "前のメディア"
+
+#: build/manager-free.js:389
+#: build/manager.js:715
+msgid "Next media"
+msgstr "次のメディア"
+
+#: build/manager-free.js:389
+#: build/manager-free.js:395
+#: build/manager.js:715
+#: build/manager.js:725
+#: build/manager.js:1876
+msgid "Close"
+msgstr "閉じる"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "Uploaded on"
+msgstr "アップロード日"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "Uploaded by"
+msgstr "アップロードした人"
+
+#: build/manager-free.js:391
+#: build/manager-free.js:395
+#: build/manager-free.js:699
+#: build/manager.js:720
+#: build/manager.js:725
+#: build/manager.js:1515
+msgid "Type"
+msgstr "種類"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "File size"
+msgstr "ファイルサイズ"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "Dimensions"
+msgstr "サイズ"
+
+#: build/manager-free.js:391
+#: build/manager-free.js:730
+#: build/manager.js:720
+#: build/manager.js:1559
+#: build/manager.js:1899
+msgid "Alternative text"
+msgstr "代替テキスト"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "Describe the image for people who cannot see it. Leave empty if it is purely decorative."
+msgstr "画像を見ることができない人のために画像を説明します。純粋に装飾目的の場合は空欄のままにしてください。"
+
+#: build/manager-free.js:391
+#: build/manager-free.js:395
+#: build/manager.js:720
+#: build/manager.js:725
+msgid "Title"
+msgstr "タイトル"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "Caption"
+msgstr "キャプション"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "Description"
+msgstr "説明"
+
+#: build/manager-free.js:391
+#: build/manager-free.js:395
+#: build/manager.js:720
+#: build/manager.js:725
+msgid "File address"
+msgstr "ファイルのアドレス"
+
+#: build/manager-free.js:391
+#: build/manager-free.js:395
+#: build/manager.js:720
+#: build/manager.js:725
+msgid "The file address never changes when you move a media to another folder."
+msgstr "メディアを別のフォルダに移動しても、ファイルのアドレスは変わりません。"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "Saved"
+msgstr "保存しました"
+
+#: build/manager-free.js:391
+#: build/manager-free.js:400
+#: build/manager-free.js:748
+#: build/manager.js:720
+#: build/manager.js:730
+#: build/manager.js:1578
+msgid "Move to…"
+msgstr "移動先…"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "More options in WordPress"
+msgstr "WordPress のその他のオプション"
+
+#: build/manager-free.js:391
+#: build/manager.js:720
+msgid "Open the file"
+msgstr "ファイルを開く"
+
+#: build/manager-free.js:391
+#: build/manager-free.js:750
+#: build/manager.js:720
+#: build/manager.js:1581
+msgid "Delete"
+msgstr "削除"
+
+#. translators: 1: space saved, like "1.2 MB", 2: percentage
+#: build/manager-free.js:397
+#: build/manager.js:727
+#, js-format
+msgid "Optimized: %1$s saved (−%2$s %%). The original is kept."
+msgstr "最適化しました: %1$s 削減（−%2$s %%）。元の画像は保存されています。"
+
+#: build/manager-free.js:400
+#: build/manager.js:730
+msgid "Enlarge and edit"
+msgstr "拡大して編集"
+
+#: build/manager-free.js:459
 #: build/manager.js:283
 #: build/manager.js:585
-#: build/manager.js:904
+#: build/manager.js:907
 msgid "Duplicates"
 msgstr "重複"
 
+#: build/manager-free.js:459
 #: build/manager.js:283
-#: build/manager.js:904
+#: build/manager.js:907
 msgid "Unused media"
 msgstr "未使用のメディア"
 
+#: build/manager-free.js:478
+#: build/manager.js:1042
+msgid "Undoing the move"
+msgstr "移動を取り消し中"
+
+#. translators: %s: number of media
+#: build/manager-free.js:480
+#: build/manager.js:1045
+#, js-format
+msgid "%s media put back."
+msgid_plural "%s media put back."
+msgstr[0] "%s 件のメディアを元に戻しました。"
+
+#: build/manager-free.js:482
+#: build/manager.js:1047
+msgid "Nothing to undo."
+msgstr "取り消すものがありません。"
+
+#: build/manager-free.js:485
+#: build/manager-free.js:495
+#: build/manager-free.js:530
+#: build/manager-free.js:531
+#: build/manager.js:1054
+#: build/manager.js:1066
+#: build/manager.js:1212
+#: build/manager.js:1215
+msgid "Moving media"
+msgstr "メディアを移動中"
+
+#. translators: %s: number of media
+#: build/manager-free.js:500
+#: build/manager-free.js:533
+#: build/manager.js:1073
+#: build/manager.js:1220
+#, js-format
+msgid "%s media moved."
+msgid_plural "%s media moved."
+msgstr[0] "%s 件のメディアを移動しました。"
+
+#: build/manager-free.js:511
+#: build/manager.js:1089
+msgid "Every media is already in a folder."
+msgstr "すべてのメディアがすでにフォルダに入っています。"
+
+#: build/manager-free.js:515
+#: build/manager.js:1099
+msgid "Arranging media"
+msgstr "メディアを整理中"
+
+#. translators: %s: number of media
+#: build/manager-free.js:523
+#: build/manager.js:1112
+#, js-format
+msgid "%s media arranged."
+msgid_plural "%s media arranged."
+msgstr[0] "%s 件のメディアを整理しました。"
+
+#: build/manager-free.js:529
+#: build/manager.js:1208
+msgid "These media are already unfiled."
+msgstr "これらのメディアはすでに未分類です。"
+
+#: build/manager-free.js:536
+#: build/manager.js:1228
+msgid "Deleting media"
+msgstr "メディアを削除中"
+
+#. translators: %s: number of media
+#: build/manager-free.js:552
+#: build/manager.js:1254
+#, js-format
+msgid "%s media deleted."
+msgid_plural "%s media deleted."
+msgstr[0] "%s 件のメディアを削除しました。"
+
+#. translators: %s: number of media
+#: build/manager-free.js:556
+#: build/manager.js:576
+#: build/manager.js:1258
+#, js-format
+msgid "%s could not be deleted (not allowed)."
+msgstr "%s を削除できませんでした（権限がありません）。"
+
+#: build/manager-free.js:566
+#: build/manager-free.js:569
+#: build/manager.js:1175
+#: build/manager.js:1282
+#: build/manager.js:1286
+msgid "Checking files"
+msgstr "ファイルを確認中"
+
+#: build/manager-free.js:580
+#: build/manager.js:1313
+msgid "Uploading media"
+msgstr "メディアをアップロード中"
+
+#. translators: %s: number of files
+#: build/manager-free.js:631
+#: build/manager.js:1391
+#, js-format
+msgid "%s file uploaded."
+msgid_plural "%s files uploaded."
+msgstr[0] "%s 個のファイルをアップロードしました。"
+
+#. translators: 1: number of files, 2: file names
+#: build/manager-free.js:635
+#: build/manager.js:1398
+#, js-format
+msgid "%1$s file skipped, already in the library: %2$s."
+msgid_plural "%1$s files skipped, already in the library: %2$s."
+msgstr[0] "ライブラリにすでにあるため %1$s 個のファイルをスキップしました: %2$s。"
+
+#. translators: %s: space saved, like "12.4 MB"
+#: build/manager-free.js:640
+#: build/manager.js:1406
+#, js-format
+msgid "Optimization saved %s."
+msgstr "最適化で %s を削減しました。"
+
+#. translators: %s: number of files
+#: build/manager-free.js:644
+#: build/manager.js:1413
+#, js-format
+msgid "%s file failed."
+msgid_plural "%s files failed."
+msgstr[0] "%s 個のファイルが失敗しました。"
+
+#: build/manager-free.js:691
+#: build/manager.js:1507
+msgid "Trial ended"
+msgstr "トライアル終了"
+
+#: build/manager-free.js:691
+#: build/manager.js:1507
+msgid "Trial: last day"
+msgstr "トライアル: 最終日"
+
+#. translators: %d: days left
+#: build/manager-free.js:693
+#: build/manager.js:1509
+#, js-format
+msgid "Trial: %d day left"
+msgid_plural "Trial: %d days left"
+msgstr[0] "トライアル: あと %d 日"
+
+#. translators: %s: plugin version
+#: build/manager-free.js:697
+#: build/manager.js:1513
+#, js-format
+msgid "Version %s"
+msgstr "バージョン %s"
+
+#: build/manager-free.js:699
+#: build/manager.js:1515
+msgid "Search media"
+msgstr "メディアを検索"
+
+#: build/manager-free.js:699
+#: build/manager.js:1515
+msgid "Type: all"
+msgstr "種類: すべて"
+
+#: build/manager-free.js:699
+#: build/manager-free.js:799
+#: build/manager.js:1515
+#: build/manager.js:1914
+msgid "Images"
+msgstr "画像"
+
+#: build/manager-free.js:699
+#: build/manager-free.js:801
+#: build/manager.js:1515
+#: build/manager.js:1916
+msgid "Videos"
+msgstr "動画"
+
+#: build/manager-free.js:699
+#: build/manager-free.js:802
+#: build/manager.js:1515
+#: build/manager.js:1917
+msgid "Audio"
+msgstr "音声"
+
+#: build/manager-free.js:699
+#: build/manager-free.js:800
+#: build/manager.js:1515
+#: build/manager.js:1915
+msgid "Documents"
+msgstr "ドキュメント"
+
+#: build/manager-free.js:699
+#: build/manager.js:1515
+msgid "Arrange by type…"
+msgstr "種類別に整理…"
+
+#: build/manager-free.js:699
+#: build/manager.js:1515
+msgid "Show only the images that have no alternative text"
+msgstr "代替テキストのない画像だけを表示"
+
+#: build/manager-free.js:699
+#: build/manager.js:1515
+msgid "No alternative text"
+msgstr "代替テキストなし"
+
+#: build/manager-free.js:699
+#: build/manager.js:1515
+msgid "Display mode"
+msgstr "表示モード"
+
+#: build/manager-free.js:699
+#: build/manager.js:1515
+msgid "Grid view"
+msgstr "グリッド表示"
+
+#: build/manager-free.js:699
+#: build/manager.js:1515
+msgid "List view"
+msgstr "リスト表示"
+
+#: build/manager-free.js:701
+#: build/manager.js:1518
+msgid "Add media"
+msgstr "メディアを追加"
+
+#: build/manager-free.js:701
+#: build/manager.js:1518
+msgid "Show the files that failed"
+msgstr "失敗したファイルを表示"
+
+#: build/manager-free.js:701
+#: build/manager.js:1518
+msgid "Error"
+msgstr "エラー"
+
+#: build/manager-free.js:701
+#: build/manager.js:1518
+msgid "Undo"
+msgstr "元に戻す"
+
+#: build/manager-free.js:704
+#: build/manager.js:1522
+msgid "Retry the files that failed"
+msgstr "失敗したファイルを再試行"
+
+#: build/manager-free.js:704
+#: build/manager.js:1522
+msgid "Dismiss"
+msgstr "閉じる"
+
+#: build/manager-free.js:704
+#: build/manager.js:1522
+msgid "Creating thumbnails"
+msgstr "サムネイルを作成中"
+
+#. translators: %s: number of images
+#: build/manager-free.js:706
+#: build/manager.js:1524
+#, js-format
+msgid "%s image left"
+msgid_plural "%s images left"
+msgstr[0] "残り %s 枚の画像"
+
+#: build/manager-free.js:708
+#: build/manager.js:1526
+msgid "New"
+msgstr "新規"
+
+#: build/manager-free.js:708
+#: build/manager.js:1526
+msgid "Drag media onto a folder to file them. File addresses never change."
+msgstr "メディアをフォルダにドラッグして整理します。ファイルのアドレスは変わりません。"
+
+#: build/manager-free.js:708
+#: build/manager.js:1526
+msgid "Path"
+msgstr "パス"
+
+#. translators: %s: number of media
+#: build/manager-free.js:710
+#: build/manager-free.js:726
+#: build/manager.js:1528
+#: build/manager.js:1544
+#, js-format
+msgid "%s media"
+msgid_plural "%s media"
+msgstr[0] "%s 件のメディア"
+
+#: build/manager-free.js:712
+#: build/manager.js:1530
+msgid "Size of the media files, sub-folders included. Thumbnails are not counted."
+msgstr "サブフォルダを含むメディアファイルのサイズです。サムネイルは含まれません。"
+
+#. translators: %s: total size of the folder, like "675.7 MB"
+#: build/manager-free.js:714
+#: build/manager.js:1532
+#, js-format
+msgid "Total size: %s"
+msgstr "合計サイズ: %s"
+
+#: build/manager-free.js:715
+#: build/manager.js:1533
+msgid "calculating…"
+msgstr "計算中…"
+
+#. translators: %s: number of media directly in the folder
+#: build/manager-free.js:718
+#: build/manager.js:1536
+#, js-format
+msgid "including %s directly in this folder"
+msgstr "うち %s 件はこのフォルダ直下"
+
+#: build/manager-free.js:720
+#: build/manager.js:1538
+msgid "Rename"
+msgstr "名前を変更"
+
+#: build/manager-free.js:720
+#: build/manager-free.js:796
+#: build/manager.js:1538
+#: build/manager.js:1680
+msgid "Delete folder"
+msgstr "フォルダを削除"
+
+#. translators: %s: number of sub-folders
+#: build/manager-free.js:722
+#: build/manager.js:1540
+#, js-format
+msgid "Sub-folder (%s)"
+msgid_plural "Sub-folders (%s)"
+msgstr[0] "サブフォルダ (%s)"
+
+#: build/manager-free.js:730
+#: build/manager.js:1559
+msgid "Select all"
+msgstr "すべて選択"
+
+#: build/manager-free.js:730
+#: build/manager.js:1559
+msgid "Include media from sub-folders"
+msgstr "サブフォルダのメディアを含める"
+
+#. translators: %s: number of images
+#: build/manager-free.js:732
+#: build/manager.js:1561
+#, js-format
+msgid "%s image has no alternative text here"
+msgid_plural "%s images have no alternative text here"
+msgstr[0] "代替テキストのない画像が %s 枚あります"
+
+#: build/manager-free.js:734
+#: build/manager.js:1563
+msgid "Selection"
+msgstr "選択"
+
+#. translators: %s: number of media
+#: build/manager-free.js:736
+#: build/manager.js:1565
+#, js-format
+msgid "All %s media of the folder are selected"
+msgstr "このフォルダの %s 件のメディアをすべて選択しています"
+
+#. translators: %s: number of selected media
+#: build/manager-free.js:740
+#: build/manager.js:1569
+#, js-format
+msgid "%s selected"
+msgid_plural "%s selected"
+msgstr[0] "%s 件を選択中"
+
+#. translators: %s: number of media in the folder
+#: build/manager-free.js:746
+#: build/manager.js:1576
+#, js-format
+msgid "Select all %s media of the folder"
+msgstr "このフォルダの %s 件のメディアをすべて選択"
+
+#: build/manager-free.js:750
+#: build/manager.js:1581
+msgid "Clear selection"
+msgstr "選択を解除"
+
+#: build/manager-free.js:750
+#: build/manager.js:1581
+msgid "No media here yet. Add media or drag some from another folder."
+msgstr "ここにはまだメディアがありません。メディアを追加するか、別のフォルダからドラッグしてください。"
+
+#. translators: %s: number of media to load
+#: build/manager-free.js:752
+#: build/manager.js:1583
+#, js-format
+msgid "Show the next %s"
+msgstr "次の %s 件を表示"
+
+#: build/manager-free.js:785
+#: build/manager.js:1664
+msgid "Delete these media permanently?"
+msgstr "これらのメディアを完全に削除しますか？"
+
+#. translators: %s: number of media
+#: build/manager-free.js:787
+#: build/manager.js:1666
+#, js-format
+msgid "%s media will be deleted for good, with its file and all its sizes. This cannot be undone, and anywhere it is used on your site it will no longer display."
+msgid_plural "%s media will be deleted for good, with their files and all their sizes. This cannot be undone, and anywhere they are used on your site they will no longer display."
+msgstr[0] "%s 件のメディアを、ファイルとすべてのサイズ違いも含めて完全に削除します。この操作は元に戻せません。サイト内で使用されている場所では表示されなくなります。"
+
+#: build/manager-free.js:792
+#: build/manager.js:1676
+msgid "Delete permanently"
+msgstr "完全に削除"
+
+#: build/manager-free.js:792
+#: build/manager.js:1676
+msgid "Delete this folder?"
+msgstr "このフォルダを削除しますか？"
+
+#. translators: %s: folder name
+#: build/manager-free.js:794
+#: build/manager.js:1678
+#, js-format
+msgid "The folder “%s” will be deleted. Its media are not deleted: they go back to “Unfiled”, and its sub-folders move up one level."
+msgstr "フォルダ「%s」を削除します。中のメディアは削除されず「未分類」に戻り、サブフォルダは1階層上に移動します。"
+
+#. translators: %s: number of media
+#: build/manager-free.js:811
+#: build/manager.js:1935
+#, js-format
+msgid "Your site already has %s media that is not in a folder. Would you like PixelOtter to arrange it by type? You can then reorganize everything as you wish."
+msgid_plural "Your site already has %s media that are not in a folder. Would you like PixelOtter to arrange them by type? You can then reorganize everything as you wish."
+msgstr[0] "サイトには、フォルダに入っていないメディアがすでに %s 件あります。PixelOtter に種類別に整理させますか？ その後は自由に並べ替えられます。"
+
+#. translators: %s: number of files
+#: build/manager-free.js:815
+#: build/manager.js:1939
+#, js-format
+msgid "%s file"
+msgid_plural "%s files"
+msgstr[0] "%s 個のファイル"
+
+#. translators: %s: folder name
+#: build/manager-free.js:819
+#: build/manager.js:1943
+#, js-format
+msgid "into the folder “%s”"
+msgstr "フォルダ「%s」へ"
+
+#: build/manager-free.js:821
+#: build/manager.js:1945
+msgid "Nothing changes on the disk and no address moves: your pages stay intact. You can undo the arrangement with one click right after."
+msgstr "ディスク上では何も変わらず、アドレスも動きません。ページはそのままです。整理した直後なら、ワンクリックで元に戻せます。"
+
+#: build/manager-free.js:821
+#: build/manager.js:1945
+msgid "Arrange my media"
+msgstr "メディアを整理する"
+
+#. translators: %s: number of media
+#: build/manager-free.js:829
+#: build/manager.js:1966
+#, js-format
+msgid "Move %s media to…"
+msgid_plural "Move %s media to…"
+msgstr[0] "%s 件のメディアを移動…"
+
+#: build/manager-free.js:831
+#: build/manager.js:1968
+msgid "Name of the new folder"
+msgstr "新しいフォルダの名前"
+
+#. translators: %s: folder name
+#: build/manager-free.js:833
+#: build/manager.js:1970
+#, js-format
+msgid "It will be created inside “%s”. Pick another folder above to change that."
+msgstr "「%s」の中に作成されます。変更するには、上で別のフォルダを選んでください。"
+
+#: build/manager-free.js:835
+#: build/manager.js:1972
+msgid "It will be created at the top level. Pick a folder above to create it inside."
+msgstr "最上位に作成されます。中に作成するには、上でフォルダを選んでください。"
+
+#: build/manager-free.js:835
+#: build/manager.js:1968
+#: build/manager.js:1990
+msgid "New folder"
+msgstr "新しいフォルダ"
+
+#: build/manager-free.js:835
+#: build/manager.js:1972
+msgid "File addresses do not change."
+msgstr "ファイルのアドレスは変わりません。"
+
+#: build/manager-free.js:837
+#: build/manager.js:1975
+msgid "Choose an existing folder"
+msgstr "既存のフォルダを選択"
+
+#: build/manager-free.js:843
+#: build/manager.js:1990
+msgid "Name"
+msgstr "名前"
+
+#: build/manager-free.js:843
+#: build/manager.js:1990
+msgid "Color"
+msgstr "色"
+
+#: build/manager-free.js:843
+#: build/manager.js:1990
+msgid "Custom color"
+msgstr "カスタムカラー"
+
+#: build/manager-free.js:843
+#: build/manager.js:1990
+msgid "Inside"
+msgstr "親フォルダ"
+
+#: build/manager-free.js:843
+#: build/manager.js:1990
+msgid "Top level"
+msgstr "最上位"
+
 #. translators: %s: new format, like "WebP"
 #: build/manager.js:363
+#, js-format
 msgid "Convert to %s?"
 msgstr "%s に変換しますか？"
 
 #. translators: 1: new format, 2: size before, 3: size after, 4: space saved
 #: build/manager.js:367
+#, js-format
 msgid "This image will be replaced by its %1$s version (%2$s → %3$s, %4$s saved). Its address changes:"
 msgstr "この画像は %1$s 版（%2$s → %3$s、%4$s 削減）に置き換えられます。アドレスが変わります:"
 
@@ -883,6 +1831,7 @@ msgstr "変更後"
 
 #. translators: %s: number of pages
 #: build/manager.js:374
+#, js-format
 msgid "Used in %s page. It will be updated to use the new file."
 msgid_plural "Used in %s pages. They will be updated to use the new file."
 msgstr[0] "%s ページで使用中。新しいファイルを使うように更新されます。"
@@ -910,92 +1859,13 @@ msgstr "戻る"
 
 #. translators: %s: new format, like "WebP"
 #: build/manager.js:378
+#, js-format
 msgid "Convert to %s"
 msgstr "%s に変換"
 
 #: build/manager.js:496
-#: build/manager.js:513
-msgid "Optimize this image"
-msgstr "この画像を最適化"
-
-#: build/manager.js:496
 msgid "Optimize before uploading"
 msgstr "アップロード前に最適化"
-
-#: build/manager.js:496
-msgid "Zoom"
-msgstr "ズーム"
-
-#: build/manager.js:496
-msgid "Zoom out"
-msgstr "縮小"
-
-#: build/manager.js:496
-msgid "Fit"
-msgstr "全体表示"
-
-#: build/manager.js:496
-msgid "Zoom in"
-msgstr "拡大"
-
-#: build/manager.js:496
-msgid "Scroll to zoom, drag to move"
-msgstr "スクロールでズーム、ドラッグで移動"
-
-#: build/manager.js:496
-#: build/manager.js:508
-msgid "Original"
-msgstr "元の画像"
-
-#: build/manager.js:496
-#: build/manager.js:508
-msgid "Optimized"
-msgstr "最適化後"
-
-#: build/manager.js:496
-msgid "Calculating…"
-msgstr "計算中…"
-
-#: build/manager.js:496
-msgid "Compare the original and the optimized image"
-msgstr "元の画像と最適化後の画像を比較"
-
-#: build/manager.js:496
-msgid "Previous image"
-msgstr "前の画像"
-
-#. translators: 1: image number, 2: number of images
-#: build/manager.js:498
-msgid "Image %1$s of %2$s"
-msgstr "画像 %1$s / %2$s"
-
-#: build/manager.js:501
-msgid "Next image"
-msgstr "次の画像"
-
-#: build/manager.js:501
-msgid "Format"
-msgstr "形式"
-
-#: build/manager.js:501
-msgid "AVIF (the smallest files, slower)"
-msgstr "AVIF（最小のファイル、やや低速）"
-
-#: build/manager.js:501
-msgid "AVIF is not available: your server cannot process AVIF images (it needs PHP 8.1 or later with GD or Imagick built with AVIF support). Ask your host."
-msgstr "AVIF は利用できません。お使いのサーバーは AVIF 画像を処理できません（AVIF 対応の GD または Imagick を備えた PHP 8.1 以降が必要です）。ホスティング会社にお問い合わせください。"
-
-#: build/manager.js:501
-msgid "WebP (smaller files)"
-msgstr "WebP（ファイルが小さくなります）"
-
-#: build/manager.js:501
-msgid "Keep the format"
-msgstr "形式を維持"
-
-#: build/manager.js:501
-msgid "Quality"
-msgstr "品質"
 
 #: build/manager.js:504
 msgid "PNG files are lossless: only the size can change. Choose WebP to compress them."
@@ -1004,19 +1874,6 @@ msgstr "PNGは可逆圧縮のため、変わるのはサイズだけです。圧
 #: build/manager.js:504
 msgid "Lower means a smaller file and less detail. Check the result on the image."
 msgstr "値を下げるとファイルは小さくなりますが、細部は失われます。画像で結果を確認してください。"
-
-#: build/manager.js:504
-msgid "Largest side"
-msgstr "長辺"
-
-#. translators: %s: pixels
-#: build/manager.js:506
-msgid "%s px"
-msgstr "%s px"
-
-#: build/manager.js:508
-msgid "Original size"
-msgstr "元のサイズ"
 
 #: build/manager.js:508
 msgid "This setting does not make this image smaller: nothing will be changed."
@@ -1034,15 +1891,6 @@ msgstr "この画像はここでは最適化できません。何も変更され
 msgid "This image cannot be optimized here: it will be uploaded as it is."
 msgstr "この画像はここでは最適化できません。そのままアップロードされます。"
 
-#. translators: 1: number of images, 2: estimated space saved
-#: build/manager.js:510
-msgid "Estimated for the %1$s images: about %2$s saved."
-msgstr "%1$s 枚の画像の見積もり: 約 %2$s 削減。"
-
-#: build/manager.js:513
-msgid "The format changes, so the file address changes too. Pixelpup updates the pages that use it."
-msgstr "形式が変わるため、ファイルのアドレスも変わります。Pixelpup が、それを使っているページを更新します。"
-
 #: build/manager.js:513
 msgid "The file address does not change and the original is kept: you can put it back at any time. Camera data (EXIF, location) is removed from the optimized image."
 msgstr "ファイルのアドレスは変わらず、元の画像も保存されるため、いつでも元に戻せます。最適化した画像からは、カメラのデータ（EXIF、位置情報）が削除されます。"
@@ -1051,52 +1899,21 @@ msgstr "ファイルのアドレスは変わらず、元の画像も保存され
 msgid "Camera data (EXIF, location) is removed from optimized images. Files that do not get smaller are uploaded unchanged."
 msgstr "最適化した画像からは、カメラのデータ（EXIF、位置情報）が削除されます。小さくならなかったファイルは変更せずにアップロードされます。"
 
-#: build/manager.js:513
-#: build/manager.js:614
-#: build/manager.js:1657
-#: build/manager.js:1665
-#: build/manager.js:1677
-#: build/manager.js:1785
-#: build/manager.js:1896
-#: build/manager.js:1942
-#: build/manager.js:1945
-#: build/manager.js:1972
-#: build/manager.js:1987
-msgid "Cancel"
-msgstr "キャンセル"
-
-#: build/manager.js:513
-msgid "Upload without optimizing"
-msgstr "最適化せずにアップロード"
-
-#: build/manager.js:513
-msgid "Continue"
-msgstr "続ける"
-
-#. translators: %s: number of files
-#: build/manager.js:515
-msgid "Optimize and upload %s file"
-msgid_plural "Optimize and upload %s files"
-msgstr[0] "%s 個のファイルを最適化してアップロード"
-
 #. translators: 1: number of copies deleted, 2: space freed, 3: number of pages or posts updated
 #: build/manager.js:570
+#, js-format
 msgid "%1$s copies merged. %2$s freed, %3$s pages updated."
 msgstr "%1$s 件のコピーを統合しました。%2$s を解放し、%3$s ページを更新しました。"
 
-#. translators: %s: number of media
-#: build/manager.js:576
-#: build/manager.js:1255
-msgid "%s could not be deleted (not allowed)."
-msgstr "%s を削除できませんでした（権限がありません）。"
-
 #. translators: 1: number of extra copies, 2: number of groups, 3: space used by the extra copies
 #: build/manager.js:587
+#, js-format
 msgid "%1$s extra copies in %2$s groups, %3$s that could be freed."
 msgstr "%2$s グループに余分なコピーが %1$s 件あり、%3$s を解放できます。"
 
 #. translators: %s: number of media still being analysed
 #: build/manager.js:593
+#, js-format
 msgid "%s media are still being analysed: the list may grow."
 msgstr "%s 件のメディアはまだ分析中です。リストが増える場合があります。"
 
@@ -1109,12 +1926,13 @@ msgid "The analysis was interrupted: the server took too long to answer. The dup
 msgstr "分析が中断されました。サーバーの応答に時間がかかりすぎました。ここまでに見つかった重複を下に表示しています。"
 
 #: build/manager.js:595
-#: build/manager.js:1903
+#: build/manager.js:1906
 msgid "Resume the analysis"
 msgstr "分析を再開"
 
 #. translators: 1: media analysed so far, 2: total number of media
 #: build/manager.js:597
+#, js-format
 msgid "Analyzing your media library: %1$s of %2$s"
 msgstr "メディアライブラリを分析中: %1$s / %2$s"
 
@@ -1140,6 +1958,7 @@ msgstr "重複は見つかりませんでした。"
 
 #. translators: %s: number of pages
 #: build/manager.js:602
+#, js-format
 msgid "Used in %s page"
 msgid_plural "Used in %s pages"
 msgstr[0] "%s ページで使用中"
@@ -1150,6 +1969,7 @@ msgstr "残す"
 
 #. translators: %s: number of copies
 #: build/manager.js:606
+#, js-format
 msgid "Merge %s copy into the one kept…"
 msgid_plural "Merge %s copies into the one kept…"
 msgstr[0] "%s 件のコピーを残すものに統合…"
@@ -1164,6 +1984,7 @@ msgstr "これらのコピーを統合しますか？"
 
 #. translators: 1: number of copies deleted, 2: space freed, 3: number of pages updated
 #: build/manager.js:610
+#, js-format
 msgid "%1$s copy will be deleted for good (%2$s freed). Everywhere it is used, %3$s page will be updated to use the media you kept. This cannot be undone."
 msgid_plural "%1$s copies will be deleted for good (%2$s freed). Everywhere they are used, %3$s pages will be updated to use the media you kept. This cannot be undone."
 msgstr[0] "%1$s 件のコピーを完全に削除します（%2$s を解放）。使用されているすべての場所で、%3$s ページが、残したメディアを使うように更新されます。この操作は元に戻せません。"
@@ -1180,147 +2001,10 @@ msgstr "統合中…"
 msgid "Merge and delete the copies"
 msgstr "統合してコピーを削除"
 
-#. translators: %s: media title
-#: build/manager.js:632
-msgid "Select %s"
-msgstr "%s を選択"
-
-#. translators: %s: media title
-#: build/manager.js:637
-msgid "Details of %s"
-msgstr "%s の詳細"
-
-#: build/manager.js:670
-#: build/manager.js:676
-msgid "You have unsaved changes. Leave without saving?"
-msgstr "保存されていない変更があります。保存せずに移動しますか？"
-
-#: build/manager.js:710
-#: build/manager.js:725
-msgid "Media details"
-msgstr "メディアの詳細"
-
-#. translators: 1: position, 2: total
-#. translators: 1: media done, 2: media total
-#: build/manager.js:712
-#: build/manager.js:938
-#: build/manager.js:1053
-#: build/manager.js:1063
-#: build/manager.js:1097
-#: build/manager.js:1209
-#: build/manager.js:1212
-#: build/manager.js:1226
-#: build/manager.js:1279
-#: build/manager.js:1283
-#: build/manager.js:1310
-msgid "%1$s of %2$s"
-msgstr "%1$s / %2$s"
-
-#: build/manager.js:715
-msgid "Previous media"
-msgstr "前のメディア"
-
-#: build/manager.js:715
-msgid "Next media"
-msgstr "次のメディア"
-
-#: build/manager.js:715
-#: build/manager.js:725
-#: build/manager.js:1873
-msgid "Close"
-msgstr "閉じる"
-
 #: build/manager.js:720
-msgid "Uploaded on"
-msgstr "アップロード日"
-
-#: build/manager.js:720
-msgid "Uploaded by"
-msgstr "アップロードした人"
-
-#: build/manager.js:720
-#: build/manager.js:725
-#: build/manager.js:1512
-msgid "Type"
-msgstr "種類"
-
-#: build/manager.js:720
-msgid "File size"
-msgstr "ファイルサイズ"
-
-#: build/manager.js:720
-msgid "Dimensions"
-msgstr "サイズ"
-
-#: build/manager.js:720
-#: build/manager.js:1556
-#: build/manager.js:1896
-msgid "Alternative text"
-msgstr "代替テキスト"
-
-#: build/manager.js:720
-msgid "Describe the image for people who cannot see it. Leave empty if it is purely decorative."
-msgstr "画像を見ることができない人のために画像を説明します。純粋に装飾目的の場合は空欄のままにしてください。"
-
-#: build/manager.js:720
-#: build/manager.js:725
-msgid "Title"
-msgstr "タイトル"
-
-#: build/manager.js:720
-msgid "Caption"
-msgstr "キャプション"
-
-#: build/manager.js:720
-msgid "Description"
-msgstr "説明"
-
-#: build/manager.js:720
-#: build/manager.js:725
-msgid "File address"
-msgstr "ファイルのアドレス"
-
-#: build/manager.js:720
-#: build/manager.js:725
-msgid "The file address never changes when you move a media to another folder."
-msgstr "メディアを別のフォルダに移動しても、ファイルのアドレスは変わりません。"
-
-#: build/manager.js:720
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Saving…"
 msgstr "保存中…"
-
-#: build/manager.js:720
-msgid "Saved"
-msgstr "保存しました"
-
-#: build/manager.js:720
-#: build/manager.js:730
-#: build/manager.js:1575
-msgid "Move to…"
-msgstr "移動先…"
-
-#: build/manager.js:720
-msgid "More options in WordPress"
-msgstr "WordPress のその他のオプション"
-
-#: build/manager.js:720
-msgid "Open the file"
-msgstr "ファイルを開く"
-
-#: build/manager.js:720
-#: build/manager.js:1578
-msgid "Delete"
-msgstr "削除"
-
-#. translators: 1: space saved, like "1.2 MB", 2: percentage
-#: build/manager.js:727
-msgid "Optimized: %1$s saved (−%2$s %%). The original is kept."
-msgstr "最適化しました: %1$s 削減（−%2$s %%）。元の画像は保存されています。"
-
-#: build/manager.js:730
-msgid "Enlarge and edit"
-msgstr "拡大して編集"
 
 #: build/manager.js:730
 msgid "Optimize…"
@@ -1330,911 +2014,534 @@ msgstr "最適化…"
 msgid "Restore the original"
 msgstr "元の画像に戻す"
 
-#: build/manager.js:934
+#: build/manager.js:937
 msgid "Writing alternative texts"
 msgstr "代替テキストを書き込み中"
 
 #. translators: %s: number of images
-#: build/manager.js:972
+#: build/manager.js:975
+#, js-format
 msgid "Alternative text written for %s image."
 msgid_plural "Alternative text written for %s images."
 msgstr[0] "%s 枚の画像に代替テキストを書き込みました。"
 
-#: build/manager.js:1003
+#: build/manager.js:1006
 msgid "Selecting media"
 msgstr "メディアを選択中"
 
-#: build/manager.js:1013
+#: build/manager.js:1016
 msgid "To check"
 msgstr "要確認"
 
-#: build/manager.js:1039
-msgid "Undoing the move"
-msgstr "移動を取り消し中"
-
-#. translators: %s: number of media
-#: build/manager.js:1042
-msgid "%s media put back."
-msgid_plural "%s media put back."
-msgstr[0] "%s 件のメディアを元に戻しました。"
-
-#: build/manager.js:1044
-msgid "Nothing to undo."
-msgstr "取り消すものがありません。"
-
-#: build/manager.js:1051
-#: build/manager.js:1063
-#: build/manager.js:1209
-#: build/manager.js:1212
-msgid "Moving media"
-msgstr "メディアを移動中"
-
-#. translators: %s: number of media
-#: build/manager.js:1070
-#: build/manager.js:1217
-msgid "%s media moved."
-msgid_plural "%s media moved."
-msgstr[0] "%s 件のメディアを移動しました。"
-
-#: build/manager.js:1086
-msgid "Every media is already in a folder."
-msgstr "すべてのメディアがすでにフォルダに入っています。"
-
-#: build/manager.js:1096
-msgid "Arranging media"
-msgstr "メディアを整理中"
-
-#. translators: %s: number of media
-#: build/manager.js:1109
-msgid "%s media arranged."
-msgid_plural "%s media arranged."
-msgstr[0] "%s 件のメディアを整理しました。"
-
-#: build/manager.js:1115
+#: build/manager.js:1118
 msgid "Loading the image"
 msgstr "画像を読み込み中"
 
-#: build/manager.js:1118
+#: build/manager.js:1121
 msgid "The image could not be loaded."
 msgstr "画像を読み込めませんでした。"
 
-#: build/manager.js:1135
+#: build/manager.js:1138
 msgid "Converting the image"
 msgstr "画像を変換中"
 
-#: build/manager.js:1135
+#: build/manager.js:1138
 msgid "Optimizing the image"
 msgstr "画像を最適化中"
 
-#: build/manager.js:1140
-#: build/manager.js:1178
+#: build/manager.js:1143
+#: build/manager.js:1181
 msgid "This setting does not make the image smaller: nothing was changed."
 msgstr "この設定では画像は小さくなりません。何も変更されませんでした。"
 
 #. translators: 1: new format, like "WebP", 2: space saved, like "12.4 MB"
-#: build/manager.js:1153
+#: build/manager.js:1156
+#, js-format
 msgid "Image converted to %1$s: %2$s saved."
 msgstr "画像を %1$s に変換しました: %2$s 削減。"
 
 #. translators: %s: space saved, like "12.4 MB"
-#: build/manager.js:1158
+#: build/manager.js:1161
+#, js-format
 msgid "Image optimized: %s saved."
 msgstr "画像を最適化しました: %s 削減。"
 
-#: build/manager.js:1172
-#: build/manager.js:1279
-#: build/manager.js:1283
-msgid "Checking files"
-msgstr "ファイルを確認中"
-
-#: build/manager.js:1189
+#: build/manager.js:1192
 msgid "Putting the original back"
 msgstr "元の画像に戻しています"
 
-#: build/manager.js:1193
+#: build/manager.js:1196
 msgid "The original image is back."
 msgstr "元の画像に戻しました。"
 
-#: build/manager.js:1205
-msgid "These media are already unfiled."
-msgstr "これらのメディアはすでに未分類です。"
-
-#: build/manager.js:1225
-msgid "Deleting media"
-msgstr "メディアを削除中"
-
-#. translators: %s: number of media
-#: build/manager.js:1251
-msgid "%s media deleted."
-msgid_plural "%s media deleted."
-msgstr[0] "%s 件のメディアを削除しました。"
-
-#: build/manager.js:1310
-msgid "Uploading media"
-msgstr "メディアをアップロード中"
-
-#. translators: %s: number of files
-#: build/manager.js:1388
-msgid "%s file uploaded."
-msgid_plural "%s files uploaded."
-msgstr[0] "%s 個のファイルをアップロードしました。"
-
-#. translators: 1: number of files, 2: file names
-#: build/manager.js:1395
-msgid "%1$s file skipped, already in the library: %2$s."
-msgid_plural "%1$s files skipped, already in the library: %2$s."
-msgstr[0] "ライブラリにすでにあるため %1$s 個のファイルをスキップしました: %2$s。"
-
-#. translators: %s: space saved, like "12.4 MB"
-#: build/manager.js:1403
-msgid "Optimization saved %s."
-msgstr "最適化で %s を削減しました。"
-
-#. translators: %s: number of files
-#: build/manager.js:1410
-msgid "%s file failed."
-msgid_plural "%s files failed."
-msgstr[0] "%s 個のファイルが失敗しました。"
-
-#: build/manager.js:1504
-msgid "Trial ended"
-msgstr "トライアル終了"
-
-#: build/manager.js:1504
-msgid "Trial: last day"
-msgstr "トライアル: 最終日"
-
-#. translators: %d: days left
-#: build/manager.js:1506
-msgid "Trial: %d day left"
-msgid_plural "Trial: %d days left"
-msgstr[0] "トライアル: あと %d 日"
-
-#. translators: %s: plugin version
-#: build/manager.js:1510
-msgid "Version %s"
-msgstr "バージョン %s"
-
-#: build/manager.js:1512
-msgid "Search media"
-msgstr "メディアを検索"
-
-#: build/manager.js:1512
-msgid "Type: all"
-msgstr "種類: すべて"
-
-#: build/manager.js:1512
-#: build/manager.js:1911
-msgid "Images"
-msgstr "画像"
-
-#: build/manager.js:1512
-#: build/manager.js:1913
-msgid "Videos"
-msgstr "動画"
-
-#: build/manager.js:1512
-#: build/manager.js:1914
-msgid "Audio"
-msgstr "音声"
-
-#: build/manager.js:1512
-#: build/manager.js:1912
-msgid "Documents"
-msgstr "ドキュメント"
-
-#: build/manager.js:1512
-msgid "Arrange by type…"
-msgstr "種類別に整理…"
-
-#: build/manager.js:1512
+#: build/manager.js:1515
 msgid "Added more than 6 months ago"
 msgstr "6か月以上前に追加"
 
-#: build/manager.js:1512
-msgid "Show only the images that have no alternative text"
-msgstr "代替テキストのない画像だけを表示"
-
-#: build/manager.js:1512
-msgid "No alternative text"
-msgstr "代替テキストなし"
-
-#: build/manager.js:1512
-msgid "Display mode"
-msgstr "表示モード"
-
-#: build/manager.js:1512
-msgid "Grid view"
-msgstr "グリッド表示"
-
-#: build/manager.js:1512
-msgid "List view"
-msgstr "リスト表示"
-
-#: build/manager.js:1515
-msgid "Add media"
-msgstr "メディアを追加"
-
-#: build/manager.js:1515
-msgid "Show the files that failed"
-msgstr "失敗したファイルを表示"
-
-#: build/manager.js:1515
-msgid "Error"
-msgstr "エラー"
-
-#: build/manager.js:1515
-msgid "Undo"
-msgstr "元に戻す"
-
-#: build/manager.js:1519
-msgid "Retry the files that failed"
-msgstr "失敗したファイルを再試行"
-
-#: build/manager.js:1519
-msgid "Dismiss"
-msgstr "閉じる"
-
-#: build/manager.js:1519
-msgid "Creating thumbnails"
-msgstr "サムネイルを作成中"
-
-#. translators: %s: number of images
-#: build/manager.js:1521
-msgid "%s image left"
-msgid_plural "%s images left"
-msgstr[0] "残り %s 枚の画像"
-
-#: build/manager.js:1523
-msgid "New"
-msgstr "新規"
-
-#: build/manager.js:1523
-msgid "Drag media onto a folder to file them. File addresses never change."
-msgstr "メディアをフォルダにドラッグして整理します。ファイルのアドレスは変わりません。"
-
-#: build/manager.js:1523
-msgid "Path"
-msgstr "パス"
-
-#. translators: %s: number of media
-#: build/manager.js:1525
-#: build/manager.js:1541
-msgid "%s media"
-msgid_plural "%s media"
-msgstr[0] "%s 件のメディア"
-
-#: build/manager.js:1527
-msgid "Size of the media files, sub-folders included. Thumbnails are not counted."
-msgstr "サブフォルダを含むメディアファイルのサイズです。サムネイルは含まれません。"
-
-#. translators: %s: total size of the folder, like "675.7 MB"
-#: build/manager.js:1529
-msgid "Total size: %s"
-msgstr "合計サイズ: %s"
-
-#: build/manager.js:1530
-msgid "calculating…"
-msgstr "計算中…"
-
-#. translators: %s: number of media directly in the folder
-#: build/manager.js:1533
-msgid "including %s directly in this folder"
-msgstr "うち %s 件はこのフォルダ直下"
-
-#: build/manager.js:1535
+#: build/manager.js:1538
 msgid "Share"
 msgstr "共有"
 
-#: build/manager.js:1535
-msgid "Rename"
-msgstr "名前を変更"
-
-#: build/manager.js:1535
-#: build/manager.js:1677
-msgid "Delete folder"
-msgstr "フォルダを削除"
-
-#. translators: %s: number of sub-folders
-#: build/manager.js:1537
-msgid "Sub-folder (%s)"
-msgid_plural "Sub-folders (%s)"
-msgstr[0] "サブフォルダ (%s)"
-
-#: build/manager.js:1549
+#: build/manager.js:1552
 msgid "Media in this folder"
 msgstr "このフォルダのメディア"
 
-#: build/manager.js:1549
+#: build/manager.js:1552
 msgid "Media"
 msgstr "メディア"
 
 #. translators: %s: number of media
-#: build/manager.js:1551
-#: build/manager.js:1575
+#: build/manager.js:1554
+#: build/manager.js:1578
+#, js-format
 msgid "Select all %s media"
 msgstr "%s 件のメディアをすべて選択"
 
-#: build/manager.js:1556
-msgid "Select all"
-msgstr "すべて選択"
-
-#: build/manager.js:1556
-msgid "Include media from sub-folders"
-msgstr "サブフォルダのメディアを含める"
-
-#. translators: %s: number of images
-#: build/manager.js:1558
-msgid "%s image has no alternative text here"
-msgid_plural "%s images have no alternative text here"
-msgstr[0] "代替テキストのない画像が %s 枚あります"
-
-#: build/manager.js:1560
+#: build/manager.js:1563
 msgid "Fill them all in…"
 msgstr "すべて入力…"
 
-#: build/manager.js:1560
-msgid "Selection"
-msgstr "選択"
-
-#. translators: %s: number of media
-#: build/manager.js:1562
-msgid "All %s media of the folder are selected"
-msgstr "このフォルダの %s 件のメディアをすべて選択しています"
-
-#. translators: %s: number of selected media
-#: build/manager.js:1566
-msgid "%s selected"
-msgid_plural "%s selected"
-msgstr[0] "%s 件を選択中"
-
-#. translators: %s: number of media in the folder
-#: build/manager.js:1573
-msgid "Select all %s media of the folder"
-msgstr "このフォルダの %s 件のメディアをすべて選択"
-
-#: build/manager.js:1575
+#: build/manager.js:1578
 msgid "Put aside…"
 msgstr "保留にする…"
 
-#: build/manager.js:1575
+#: build/manager.js:1578
 msgid "Alternative text…"
 msgstr "代替テキスト…"
 
-#: build/manager.js:1578
-msgid "Clear selection"
-msgstr "選択を解除"
-
-#: build/manager.js:1578
-msgid "No media here yet. Add media or drag some from another folder."
-msgstr "ここにはまだメディアがありません。メディアを追加するか、別のフォルダからドラッグしてください。"
-
-#. translators: %s: number of media to load
-#: build/manager.js:1580
-msgid "Show the next %s"
-msgstr "次の %s 件を表示"
-
 #. translators: %s: number of media
-#: build/manager.js:1655
+#: build/manager.js:1658
+#, js-format
 msgid "Put %s media aside?"
 msgid_plural "Put %s media aside?"
 msgstr[0] "%s 件のメディアを保留にしますか？"
 
-#: build/manager.js:1657
+#: build/manager.js:1660
 msgid "They are moved to a folder named “To check”, created if needed. Nothing is deleted and their file addresses do not change. Once you have seen that your site is fine, delete them from that folder."
 msgstr "「要確認」という名前のフォルダ（なければ作成）に移動します。何も削除されず、ファイルのアドレスも変わりません。サイトに問題がないことを確認したら、そのフォルダから削除してください。"
 
-#: build/manager.js:1661
+#: build/manager.js:1664
 msgid "Put aside"
 msgstr "保留にする"
 
-#: build/manager.js:1661
-msgid "Delete these media permanently?"
-msgstr "これらのメディアを完全に削除しますか？"
+#: build/manager.js:1668
+msgid "No use was found in pages, posts, featured images, Elementor pages or settings, but they may still be called by code that PixelOtter cannot see. Tip: make a backup of your site first, or put them aside instead."
+msgstr "ページ、投稿、アイキャッチ画像、Elementor のページ、設定のどこにも使用箇所は見つかりませんでしたが、PixelOtter が見えないコードから呼び出されている可能性があります。ヒント: 先にサイトのバックアップを取るか、保留にしてください。"
 
-#. translators: %s: number of media
-#: build/manager.js:1663
-msgid "%s media will be deleted for good, with its file and all its sizes. This cannot be undone, and anywhere it is used on your site it will no longer display."
-msgid_plural "%s media will be deleted for good, with their files and all their sizes. This cannot be undone, and anywhere they are used on your site they will no longer display."
-msgstr[0] "%s 件のメディアを、ファイルとすべてのサイズ違いも含めて完全に削除します。この操作は元に戻せません。サイト内で使用されている場所では表示されなくなります。"
-
-#: build/manager.js:1665
-msgid "No use was found in pages, posts, featured images, Elementor pages or settings, but they may still be called by code that Pixelpup cannot see. Tip: make a backup of your site first, or put them aside instead."
-msgstr "ページ、投稿、アイキャッチ画像、Elementor のページ、設定のどこにも使用箇所は見つかりませんでしたが、Pixelpup が見えないコードから呼び出されている可能性があります。ヒント: 先にサイトのバックアップを取るか、保留にしてください。"
-
-#: build/manager.js:1669
+#: build/manager.js:1672
 msgid "Put aside instead"
 msgstr "代わりに保留にする"
 
-#: build/manager.js:1673
-msgid "Delete permanently"
-msgstr "完全に削除"
-
-#: build/manager.js:1673
-msgid "Delete this folder?"
-msgstr "このフォルダを削除しますか？"
-
-#. translators: %s: folder name
-#: build/manager.js:1675
-msgid "The folder “%s” will be deleted. Its media are not deleted: they go back to “Unfiled”, and its sub-folders move up one level."
-msgstr "フォルダ「%s」を削除します。中のメディアは削除されず「未分類」に戻り、サブフォルダは1階層上に移動します。"
-
 #. translators: %s: name of a colour setting
-#: build/manager.js:1705
+#: build/manager.js:1708
+#, js-format
 msgid "%s (hexadecimal code)"
 msgstr "%s（16進コード）"
 
-#: build/manager.js:1731
+#: build/manager.js:1734
 msgid "Preview of the download page"
 msgstr "ダウンロードページのプレビュー"
 
-#: build/manager.js:1731
+#: build/manager.js:1734
 msgid "Folder name"
 msgstr "フォルダ名"
 
 #. translators: 1: number of files, 2: size
-#: build/manager.js:1733
+#: build/manager.js:1736
+#, js-format
 msgid "%1$s files · %2$s"
 msgstr "%1$s 個のファイル · %2$s"
 
-#: build/manager.js:1749
+#: build/manager.js:1752
 msgid "Download page"
 msgstr "ダウンロードページ"
 
-#: build/manager.js:1767
+#: build/manager.js:1770
 msgid "Download page saved. It applies to every link, old and new."
 msgstr "ダウンロードページを保存しました。新旧すべてのリンクに適用されます。"
 
-#: build/manager.js:1775
+#: build/manager.js:1778
 msgid "Customize the download page"
 msgstr "ダウンロードページをカスタマイズ"
 
-#: build/manager.js:1775
+#: build/manager.js:1778
 msgid "This is the page people see when they open a sharing link. These settings apply to all your links."
 msgstr "共有リンクを開いたときに表示されるページです。この設定はすべてのリンクに適用されます。"
 
-#: build/manager.js:1775
+#: build/manager.js:1778
 msgid "Logo"
 msgstr "ロゴ"
 
-#: build/manager.js:1775
+#: build/manager.js:1778
 msgid "No logo of yours yet."
 msgstr "独自のロゴはまだありません。"
 
-#: build/manager.js:1778
-#: build/manager.js:1785
+#: build/manager.js:1781
+#: build/manager.js:1788
 msgid "Sending…"
 msgstr "送信中…"
 
-#: build/manager.js:1778
+#: build/manager.js:1781
 msgid "Change the logo"
 msgstr "ロゴを変更"
 
-#: build/manager.js:1778
+#: build/manager.js:1781
 msgid "Choose a logo…"
 msgstr "ロゴを選択…"
 
-#: build/manager.js:1778
-#: build/manager.js:1785
+#: build/manager.js:1781
+#: build/manager.js:1788
 msgid "Remove"
 msgstr "削除"
 
-#: build/manager.js:1778
+#: build/manager.js:1781
 msgid "Recommended: a PNG with a transparent background, at least 96 px high. It is shown 48 px high."
 msgstr "推奨: 背景が透明で、高さ96 px以上のPNG。48 pxの高さで表示されます。"
 
-#. translators: %s: address of the Pixelpup site
-#: build/manager.js:1780
-msgid "Show the Pixelpup logo and a link to %s"
-msgstr "Pixelpup のロゴと %s へのリンクを表示する"
+#. translators: %s: address of the PixelOtter site
+#: build/manager.js:1783
+#, js-format
+msgid "Show the PixelOtter logo and a link to %s"
+msgstr "PixelOtter のロゴと %s へのリンクを表示する"
 
-#: build/manager.js:1782
-msgid "Off by default. If you turn it on, thank you: it helps Pixelpup reach other people. Without a logo of yours, the Pixelpup logo is shown at the top; otherwise a small “Shared with Pixelpup” line goes at the bottom."
-msgstr "初期設定ではオフです。オンにしていただければ幸いです。Pixelpup をより多くの人に知ってもらう助けになります。独自のロゴがない場合は上部に Pixelpup のロゴが、ある場合は下部に小さく「Pixelpup で共有」と表示されます。"
+#: build/manager.js:1785
+msgid "Off by default. If you turn it on, thank you: it helps PixelOtter reach other people. Without a logo of yours, the PixelOtter logo is shown at the top; otherwise a small “Shared with PixelOtter” line goes at the bottom."
+msgstr "初期設定ではオフです。オンにしていただければ幸いです。PixelOtter をより多くの人に知ってもらう助けになります。独自のロゴがない場合は上部に PixelOtter のロゴが、ある場合は下部に小さく「PixelOtter で共有」と表示されます。"
 
-#: build/manager.js:1782
+#: build/manager.js:1785
 msgid "Background"
 msgstr "背景"
 
-#: build/manager.js:1782
+#: build/manager.js:1785
 msgid "Colour"
 msgstr "色"
 
-#: build/manager.js:1782
+#: build/manager.js:1785
 msgid "Image"
 msgstr "画像"
 
-#: build/manager.js:1782
+#: build/manager.js:1785
 msgid "Gradient mesh"
 msgstr "グラデーションメッシュ"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Background colour"
 msgstr "背景色"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Change the image"
 msgstr "画像を変更"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Recommended: 1920 × 1080 px or larger, JPG or WebP, under 500 KB. The image covers the whole page and its edges may be cropped on small screens."
 msgstr "推奨: 1920 × 1080 px 以上、JPG または WebP、500 KB 未満。画像はページ全体を覆い、小さな画面では端が切れることがあります。"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Colour shown while the image loads"
 msgstr "画像の読み込み中に表示する色"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Generate another"
 msgstr "別のものを生成"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Random soft colours. Keep generating until you like it."
 msgstr "ランダムなやわらかい色です。気に入るまで生成してください。"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Texts and button"
 msgstr "テキストとボタン"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Button colour"
 msgstr "ボタンの色"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Welcome message (optional)"
 msgstr "ウェルカムメッセージ（任意）"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Footer text (optional)"
 msgstr "フッターのテキスト（任意）"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Preview. The real page also shows the folder name, its size and the password field."
 msgstr "プレビューです。実際のページには、フォルダ名、サイズ、パスワード欄も表示されます。"
 
-#: build/manager.js:1785
+#: build/manager.js:1788
 msgid "Reset to defaults"
 msgstr "初期設定に戻す"
 
-#: build/manager.js:1785
-#: build/manager.js:1987
+#: build/manager.js:1788
+#: build/manager.js:1990
 msgid "Save"
 msgstr "保存"
 
 #. translators: %s: date
-#: build/manager.js:1811
+#: build/manager.js:1814
+#, js-format
 msgid "Expired on %s"
 msgstr "%s に期限切れ"
 
 #. translators: %s: date
-#: build/manager.js:1815
+#: build/manager.js:1818
+#, js-format
 msgid "Until %s"
 msgstr "%s まで"
 
 #. translators: %s: folder name
-#: build/manager.js:1858
+#: build/manager.js:1861
+#, js-format
 msgid "Share “%s”"
 msgstr "「%s」を共有"
 
-#: build/manager.js:1860
+#: build/manager.js:1863
 msgid "Checking the folder…"
 msgstr "フォルダを確認中…"
 
 #. translators: 1: number of files, 2: size like "12 MB"
-#: build/manager.js:1862
+#: build/manager.js:1865
+#, js-format
 msgid "Anyone with the link can download this folder as one ZIP file: %1$s file, %2$s, sub-folders included."
 msgid_plural "Anyone with the link can download this folder as one ZIP file: %1$s files, %2$s, sub-folders included."
 msgstr[0] "リンクを知っている人は誰でも、このフォルダを1つのZIPファイルとしてダウンロードできます: %1$s 個のファイル、%2$s、サブフォルダを含む。"
 
-#: build/manager.js:1865
+#: build/manager.js:1868
 msgid "Files added to the folder later are not shared."
 msgstr "後からフォルダに追加したファイルは共有されません。"
 
 #. translators: %s: number of media
-#: build/manager.js:1867
+#: build/manager.js:1870
+#, js-format
 msgid "%s media has no file on the server and will be left out."
 msgid_plural "%s media have no file on the server and will be left out."
 msgstr[0] "%s 件のメディアはサーバー上にファイルがないため、除外されます。"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "The link stops working"
 msgstr "リンクが無効になる時期"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "after 24 hours"
 msgstr "24時間後"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "after 7 days"
 msgstr "7日後"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "after 30 days"
 msgstr "30日後"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "never (until you stop it)"
 msgstr "無期限（自分で停止するまで）"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "Ask for a password"
 msgstr "パスワードを要求する"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "Password (at least 4 characters)"
 msgstr "パスワード（4文字以上）"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "Customize the download page…"
 msgstr "ダウンロードページをカスタマイズ…"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "Creating…"
 msgstr "作成中…"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "Create a link"
 msgstr "リンクを作成"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "Links of this folder"
 msgstr "このフォルダのリンク"
 
-#: build/manager.js:1873
+#: build/manager.js:1876
 msgid "Link"
 msgstr "リンク"
 
 #. translators: %s: number of downloads
-#: build/manager.js:1875
+#: build/manager.js:1878
+#, js-format
 msgid "%s download"
 msgid_plural "%s downloads"
 msgstr[0] "%s 回ダウンロード"
 
-#: build/manager.js:1877
+#: build/manager.js:1880
 msgid "Copied"
 msgstr "コピーしました"
 
-#: build/manager.js:1877
+#: build/manager.js:1880
 msgid "Copy the link"
 msgstr "リンクをコピー"
 
-#: build/manager.js:1877
+#: build/manager.js:1880
 msgid "Stop sharing"
 msgstr "共有を停止"
 
 #. translators: %s: number of media
-#: build/manager.js:1894
+#: build/manager.js:1897
+#, js-format
 msgid "Alternative text for %s media"
 msgid_plural "Alternative text for %s media"
 msgstr[0] "%s 件のメディアの代替テキスト"
 
-#: build/manager.js:1896
+#: build/manager.js:1899
 msgid "The alternative text describes an image for people who cannot see it, and helps search engines. Only images are changed."
 msgstr "代替テキストは、画像を見ることができない人のために画像を説明するもので、検索エンジンにも役立ちます。変更されるのは画像だけです。"
 
-#: build/manager.js:1896
+#: build/manager.js:1899
 msgid "The same text for all"
 msgstr "すべて同じテキスト"
 
-#: build/manager.js:1896
+#: build/manager.js:1899
 msgid "A text made from each file name"
 msgstr "各ファイル名から作ったテキスト"
 
-#: build/manager.js:1896
+#: build/manager.js:1899
 msgid "Example: “mon-chat-roux_1200x800.jpg” becomes “Mon chat roux”. Files named only with numbers are left alone. Check the result: a file name is only a starting point."
 msgstr "例: 「mon-chat-roux_1200x800.jpg」は「Mon chat roux」になります。数字だけのファイル名は変更されません。結果を確認してください。ファイル名はあくまで出発点です。"
 
-#: build/manager.js:1896
+#: build/manager.js:1899
 msgid "Also replace texts that already exist"
 msgstr "すでにあるテキストも置き換える"
 
-#: build/manager.js:1896
+#: build/manager.js:1899
 msgid "Apply"
 msgstr "適用"
 
-#: build/manager.js:1903
+#: build/manager.js:1906
 msgid "Unused media analysis"
 msgstr "未使用メディアの分析"
 
-#: build/manager.js:1903
+#: build/manager.js:1906
 msgid "Analyse the whole media library"
 msgstr "メディアライブラリ全体を分析"
 
-#: build/manager.js:1903
-msgid "Pixelpup looks through your pages, posts, featured images, Elementor pages and site settings to find out which media are used. The analysis changes nothing and may take a few minutes on a large library; you can keep working."
-msgstr "Pixelpup は、ページ、投稿、アイキャッチ画像、Elementor のページ、サイト設定を調べて、どのメディアが使われているかを確認します。分析では何も変更されません。大きなライブラリでは数分かかることがありますが、その間も作業を続けられます。"
+#: build/manager.js:1906
+msgid "PixelOtter looks through your pages, posts, featured images, Elementor pages and site settings to find out which media are used. The analysis changes nothing and may take a few minutes on a large library; you can keep working."
+msgstr "PixelOtter は、ページ、投稿、アイキャッチ画像、Elementor のページ、サイト設定を調べて、どのメディアが使われているかを確認します。分析では何も変更されません。大きなライブラリでは数分かかることがありますが、その間も作業を続けられます。"
 
-#: build/manager.js:1903
+#: build/manager.js:1906
 msgid "Start the analysis"
 msgstr "分析を開始"
 
-#: build/manager.js:1903
-#: build/manager.js:1908
+#: build/manager.js:1906
+#: build/manager.js:1911
 msgid "How does it work?"
 msgstr "仕組みは？"
 
-#: build/manager.js:1903
+#: build/manager.js:1906
 msgid "Nothing is deleted automatically. You choose, you review, then you confirm."
 msgstr "自動で削除されるものはありません。あなたが選び、確認し、そのうえで実行します。"
 
-#: build/manager.js:1903
+#: build/manager.js:1906
 msgid "Analysis in progress…"
 msgstr "分析中…"
 
-#: build/manager.js:1903
-msgid "You can keep working while Pixelpup reads your site. Leaving this screen does not stop it."
-msgstr "Pixelpup がサイトを読み込んでいる間も作業を続けられます。この画面を離れても分析は止まりません。"
+#: build/manager.js:1906
+msgid "You can keep working while PixelOtter reads your site. Leaving this screen does not stop it."
+msgstr "PixelOtter がサイトを読み込んでいる間も作業を続けられます。この画面を離れても分析は止まりません。"
 
-#: build/manager.js:1903
+#: build/manager.js:1906
 msgid "media with no use found"
 msgstr "件のメディアに使用箇所なし"
 
-#: build/manager.js:1903
+#: build/manager.js:1906
 msgid "of space to free"
 msgstr "解放できる容量"
 
 #. translators: 1: date and time, 2: number of media checked
-#: build/manager.js:1905
+#: build/manager.js:1908
+#, js-format
 msgid "Analysis finished on %1$s · %2$s media checked"
 msgstr "%1$s に分析完了 · %2$s 件のメディアを確認"
 
-#: build/manager.js:1908
+#: build/manager.js:1911
 msgid "Run the analysis again"
 msgstr "もう一度分析する"
 
-#: build/manager.js:1930
-msgid "Welcome to Pixelpup"
-msgstr "Pixelpup へようこそ"
+#: build/manager.js:1933
+msgid "Welcome to PixelOtter"
+msgstr "PixelOtter へようこそ"
 
-#: build/manager.js:1930
+#: build/manager.js:1933
 msgid "Arrange media by type"
 msgstr "メディアを種類別に整理"
 
-#. translators: %s: number of media
-#: build/manager.js:1932
-msgid "Your site already has %s media that is not in a folder. Would you like Pixelpup to arrange it by type? You can then reorganize everything as you wish."
-msgid_plural "Your site already has %s media that are not in a folder. Would you like Pixelpup to arrange them by type? You can then reorganize everything as you wish."
-msgstr[0] "サイトには、フォルダに入っていないメディアがすでに %s 件あります。Pixelpup に種類別に整理させますか？ その後は自由に並べ替えられます。"
-
-#. translators: %s: number of files
-#: build/manager.js:1936
-msgid "%s file"
-msgid_plural "%s files"
-msgstr[0] "%s 個のファイル"
-
-#. translators: %s: folder name
-#: build/manager.js:1940
-msgid "into the folder “%s”"
-msgstr "フォルダ「%s」へ"
-
-#: build/manager.js:1942
-msgid "Nothing changes on the disk and no address moves: your pages stay intact. You can undo the arrangement with one click right after."
-msgstr "ディスク上では何も変わらず、アドレスも動きません。ページはそのままです。整理した直後なら、ワンクリックで元に戻せます。"
-
-#: build/manager.js:1942
+#: build/manager.js:1945
 msgid "I will arrange them myself"
 msgstr "自分で整理する"
 
-#: build/manager.js:1942
-msgid "Arrange my media"
-msgstr "メディアを整理する"
-
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "How does the detection work?"
 msgstr "検出の仕組みは？"
 
-#: build/manager.js:1945
-msgid "A media is “unused” when Pixelpup finds it nowhere on your site."
+#: build/manager.js:1948
+msgid "A media is “unused” when PixelOtter finds it nowhere on your site."
 msgstr "サイトのどこにも見つからないメディアを「未使用」と判定します。"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "What is checked"
 msgstr "確認する場所"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "The content of pages and posts (images, galleries, videos, links to a file)"
 msgstr "ページと投稿の内容（画像、ギャラリー、動画、ファイルへのリンク）"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "Featured images"
 msgstr "アイキャッチ画像"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "Elementor pages and other page builders that store their data in the site"
 msgstr "Elementor のページや、データをサイト内に保存するその他のページビルダー"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "Menus, widgets and theme settings (logo, site icon)"
 msgstr "メニュー、ウィジェット、テーマの設定（ロゴ、サイトアイコン）"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "What can escape the analysis"
 msgstr "分析で見つけられないもの"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "A media called directly by an address written in the code of a theme or a plugin"
 msgstr "テーマやプラグインのコードに書かれたアドレスから直接呼び出されているメディア"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "A media used in a page that no longer exists, or in an email already sent"
 msgstr "すでに存在しないページや、送信済みのメールで使われているメディア"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "This is why we advise you to put media aside before deleting them: they stay available, and you delete them once you have seen that your site is fine."
 msgstr "このため、削除する前にまず保留にすることをおすすめします。保留中も利用でき、サイトに問題がないことを確認してから削除できます。"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "I understand, start the analysis"
 msgstr "理解しました。分析を開始"
 
-#: build/manager.js:1945
+#: build/manager.js:1948
 msgid "I understand"
 msgstr "理解しました"
 
-#. translators: %s: number of media
-#: build/manager.js:1963
-msgid "Move %s media to…"
-msgid_plural "Move %s media to…"
-msgstr[0] "%s 件のメディアを移動…"
-
-#: build/manager.js:1965
-#: build/manager.js:1987
-msgid "New folder"
-msgstr "新しいフォルダ"
-
-#: build/manager.js:1965
-msgid "Name of the new folder"
-msgstr "新しいフォルダの名前"
-
-#. translators: %s: folder name
-#: build/manager.js:1967
-msgid "It will be created inside “%s”. Pick another folder above to change that."
-msgstr "「%s」の中に作成されます。変更するには、上で別のフォルダを選んでください。"
-
-#: build/manager.js:1969
-msgid "It will be created at the top level. Pick a folder above to create it inside."
-msgstr "最上位に作成されます。中に作成するには、上でフォルダを選んでください。"
-
-#: build/manager.js:1969
-msgid "File addresses do not change."
-msgstr "ファイルのアドレスは変わりません。"
-
-#: build/manager.js:1972
-msgid "Choose an existing folder"
-msgstr "既存のフォルダを選択"
-
-#: build/manager.js:1972
+#: build/manager.js:1975
 msgid "Create and move"
 msgstr "作成して移動"
 
-#: build/manager.js:1972
+#: build/manager.js:1975
 msgid "Move"
 msgstr "移動"
 
-#: build/manager.js:1987
+#: build/manager.js:1990
 msgid "Rename folder"
 msgstr "フォルダ名を変更"
 
-#: build/manager.js:1987
-msgid "Name"
-msgstr "名前"
-
-#: build/manager.js:1987
-msgid "Color"
-msgstr "色"
-
-#: build/manager.js:1987
-msgid "Custom color"
-msgstr "カスタムカラー"
-
-#: build/manager.js:1987
-msgid "Inside"
-msgstr "親フォルダ"
-
-#: build/manager.js:1987
-msgid "Top level"
-msgstr "最上位"
-
-#: build/manager.js:1987
+#: build/manager.js:1990
 msgid "Create folder"
 msgstr "フォルダを作成"

@@ -4,7 +4,7 @@
  *
  * One media sits in at most one folder. A media with no folder is "unfiled".
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -129,7 +129,7 @@ class Pixelpup_Folders {
 	 * Stores the current folder of these media (0 = unfiled) before they are moved.
 	 *
 	 * @param int[] $ids    Attachment IDs (already checked).
-	 * @param int[] $all_tt Term taxonomy IDs of all Pixelpup folders.
+	 * @param int[] $all_tt Term taxonomy IDs of all PixelOtter folders.
 	 */
 	private static function remember( array $ids, array $all_tt ) {
 		global $wpdb;

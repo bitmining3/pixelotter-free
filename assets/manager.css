@@ -1,4 +1,4 @@
-/* Pixelpup manager. Logical properties (inline-start/end) so right-to-left languages work. */
+/* PixelOtter manager. Logical properties (inline-start/end) so right-to-left languages work. */
 .media_page_pixelpup #wpcontent { padding-inline-start: 0; }
 .media_page_pixelpup #wpbody-content { padding-bottom: 0; }
 .media_page_pixelpup .notice, .media_page_pixelpup .update-nag { margin-inline: 20px; }

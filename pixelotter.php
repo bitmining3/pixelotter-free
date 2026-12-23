@@ -1,22 +1,22 @@
 <?php
 /**
- * Plugin Name:       Pixelpup
+ * Plugin Name:       PixelOtter – Media Folders
  * Description:       Media library manager with folders. Stable URLs, big libraries, its own interface.
- * Version:           0.30.13
+ * Version:           0.30.14
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            UNIFYPIXELS
  * License:           GPL v2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       pixelpup
+ * Text Domain:       pixelotter
  * Domain Path:       /languages
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PIXELPUP_VERSION', '0.30.13' );
+define( 'PIXELPUP_VERSION', '0.30.14' );
 define( 'PIXELPUP_FILE', __FILE__ );
 define( 'PIXELPUP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PIXELPUP_URL', plugin_dir_url( __FILE__ ) );

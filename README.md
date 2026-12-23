@@ -1,8 +1,8 @@
-# Pixelpup (free edition)
+# PixelOtter (free edition)
 
 Media library manager with folders for WordPress. Moving or renaming a folder never changes the URL of a file.
 
-This repository holds the source code of the free plugin published on WordPress.org: https://wordpress.org/plugins/pixelpup/
+This repository holds the source code of the free plugin published on WordPress.org: https://wordpress.org/plugins/pixelotter/
 
 ## Build the interface
 
@@ -15,9 +15,9 @@ npm run build
 
 Everything else (PHP, CSS, translations) is plain source and is used as is.
 
-## About Pixelpup Pro
+## About PixelOtter Pro
 
-Pixelpup Pro is a separate paid edition sold on https://pixelpup.org/. Its code is not part of this repository or of the plugin on WordPress.org. The interface source here is generated from the full source with the Pro parts removed, so it contains only what the free plugin does.
+PixelOtter Pro is a separate paid edition sold on https://pixelotter.org/. Its code is not part of this repository or of the plugin on WordPress.org. The interface source here is generated from the full source with the Pro parts removed, so it contains only what the free plugin does.
 
 ## License
 

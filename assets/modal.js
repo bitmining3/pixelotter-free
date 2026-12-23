@@ -1,5 +1,5 @@
 /**
- * Pixelpup: folder tree in the WordPress media window.
+ * PixelOtter: folder tree in the WordPress media window.
  * Plain JavaScript on purpose (no build step): it only extends wp.media.
  */
 ( function ( wp ) {
@@ -35,7 +35,7 @@
 		if ( opts.toggle ) {
 			var t = el( 'button', 'pp-m-toggle', opts.open ? '▾' : '▸' );
 			t.type = 'button';
-			t.setAttribute( 'aria-label', opts.open ? __( 'Collapse', 'pixelpup' ) : __( 'Expand', 'pixelpup' ) );
+			t.setAttribute( 'aria-label', opts.open ? __( 'Collapse', 'pixelotter' ) : __( 'Expand', 'pixelotter' ) );
 			t.addEventListener( 'click', function ( e ) { e.stopPropagation(); opts.toggle(); } );
 			line.appendChild( t );
 		} else {
@@ -62,8 +62,8 @@
 		var edition = ( window.pixelpupModal && window.pixelpupModal.edition ) || 'pro';
 		var box = el( 'div', 'pp-m-head' );
 		box.innerHTML = '<svg width="20" height="20" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="6" width="28" height="22" rx="4" fill="#F28C38"/><path d="M5 5 L12 5 L9 13 Z" fill="#F28C38"/><path d="M27 5 L20 5 L23 13 Z" fill="#F28C38"/><rect x="9" y="14" width="4" height="4" fill="#1B2236"/><rect x="19" y="14" width="4" height="4" fill="#1B2236"/><rect x="14" y="20" width="4" height="3" fill="#1B2236"/></svg>';
-		box.appendChild( el( 'strong', 'pp-m-brand', 'Pixelpup' ) );
-		box.appendChild( el( 'span', 'pp-m-edition' + ( 'free' === edition ? ' is-free' : '' ), 'free' === edition ? __( 'Free', 'pixelpup' ) : __( 'Pro', 'pixelpup' ) ) );
+		box.appendChild( el( 'strong', 'pp-m-brand', 'PixelOtter' ) );
+		box.appendChild( el( 'span', 'pp-m-edition' + ( 'free' === edition ? ' is-free' : '' ), 'free' === edition ? __( 'Free', 'pixelotter' ) : __( 'Pro', 'pixelotter' ) ) );
 		return box;
 	}
 
@@ -84,18 +84,18 @@
 			if ( this.pixelpupTree || ! this.$el || ! this.controller || ! this.controller.modal ) { return; }
 			var self = this;
 			this.pixelpupTree = el( 'nav', 'pp-m-tree' );
-			this.pixelpupTree.setAttribute( 'aria-label', __( 'Folders', 'pixelpup' ) );
+			this.pixelpupTree.setAttribute( 'aria-label', __( 'Folders', 'pixelotter' ) );
 			this.$el.addClass( 'pp-m-has-tree' ).prepend( this.pixelpupTree );
 			// One accent colour for the window (see modal.css): only windows that show our tree.
 			var modalEl = this.$el.closest( '.media-modal' );
 			if ( modalEl.length ) { modalEl.addClass( 'pp-themed' ); }
-			this.pixelpupTree.appendChild( el( 'p', 'pp-m-note', __( 'Loading…', 'pixelpup' ) ) );
+			this.pixelpupTree.appendChild( el( 'p', 'pp-m-note', __( 'Loading…', 'pixelotter' ) ) );
 			load().then( function ( data ) {
 				self.pixelpupData = data;
 				self.pixelpupDraw();
 			} ).catch( function () {
 				self.pixelpupTree.innerHTML = '';
-				self.pixelpupTree.appendChild( el( 'p', 'pp-m-note', __( 'Could not load the folders.', 'pixelpup' ) ) );
+				self.pixelpupTree.appendChild( el( 'p', 'pp-m-note', __( 'Could not load the folders.', 'pixelotter' ) ) );
 			} );
 		},
 
@@ -116,8 +116,8 @@
 			this.pixelpupTree.appendChild( head() );
 			var ul = el( 'ul', 'pp-m-list' );
 			var select = function ( v ) { self.pixelpupSelect( v ); };
-			ul.appendChild( row( __( 'All media', 'pixelpup' ), d.all, '', 0, { select: select } ) );
-			ul.appendChild( row( __( 'Unfiled', 'pixelpup' ), d.unfiled, 'none', 0, { select: select } ) );
+			ul.appendChild( row( __( 'All media', 'pixelotter' ), d.all, '', 0, { select: select } ) );
+			ul.appendChild( row( __( 'Unfiled', 'pixelotter' ), d.unfiled, 'none', 0, { select: select } ) );
 			var walk = function ( parent, depth ) {
 				d.folders.filter( function ( f ) { return f.parent === parent; } ).forEach( function ( f ) {
 					var kids = d.folders.some( function ( k ) { return k.parent === f.id; } );
@@ -135,8 +135,8 @@
 			this.pixelpupTree.appendChild( ul );
 			var hit = d.folders.filter( function ( f ) { return String( f.id ) === current; } )[ 0 ];
 			this.pixelpupTree.appendChild( el( 'p', 'pp-m-hint', hit
-				? sprintf( /* translators: %s: folder name */ __( 'Files you drop in this window go into “%s”.', 'pixelpup' ), hit.name )
-				: __( 'Files you drop in this window stay unfiled. Open a folder first to file them there.', 'pixelpup' ) ) );
+				? sprintf( /* translators: %s: folder name */ __( 'Files you drop in this window go into “%s”.', 'pixelotter' ), hit.name )
+				: __( 'Files you drop in this window stay unfiled. Open a folder first to file them there.', 'pixelotter' ) ) );
 		}
 	} );
 

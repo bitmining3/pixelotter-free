@@ -1,7 +1,7 @@
 {
-  "name": "pixelpup-free",
-  "version": "0.30.13",
-  "description": "Pixelpup free edition: media library manager with folders for WordPress.",
+  "name": "pixelotter-free",
+  "version": "0.30.14",
+  "description": "PixelOtter free edition: media library manager with folders for WordPress.",
   "license": "GPL-2.0-or-later",
   "private": true,
   "scripts": {

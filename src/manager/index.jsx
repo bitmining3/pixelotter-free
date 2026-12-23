@@ -1,4 +1,4 @@
-// ../pixelpup/src/manager/index.jsx
+// src/manager/index.jsx
 var { useState, useEffect, useCallback, useMemo, useRef, render, Fragment } = wp.element, { __, _n, sprintf } = wp.i18n, apiFetch = wp.apiFetch, DATA = window.pixelpupData || {}, PRO = !1, PRO_ON = PRO && !(DATA.license && DATA.license.locked), NUMBER = new Intl.NumberFormat(DATA.locale || void 0), fmt = (n) => NUMBER.format(n), MANAGE = DATA.manage !== !1, PER_PAGE = 60, api = (path, method = "GET", data) => apiFetch({ path: "/pixelpup/v1" + path, method, data });
 async function fingerprint(file) {
   if (!window.crypto || !window.crypto.subtle || file.size > 150 * 1024 * 1024)
@@ -25,12 +25,12 @@ function xhrUpload(file, folder, onProgress, srcHash, keepSize) {
       else {
         let code = sprintf(
           /* translators: %s: HTTP status code, like 504 */
-          __("HTTP %s", "pixelpup"),
+          __("HTTP %s", "pixelotter"),
           xhr.status
         );
-        fail((body.message || __("The server refused the file.", "pixelpup")) + " (" + code + ")", xhr.status >= 500 || xhr.status === 408 || xhr.status === 429);
+        fail((body.message || __("The server refused the file.", "pixelotter")) + " (" + code + ")", xhr.status >= 500 || xhr.status === 408 || xhr.status === 429);
       }
-    }, xhr.onerror = () => fail(__("No answer from the server (connection interrupted).", "pixelpup"), !0), xhr.ontimeout = () => fail(__("No answer from the server (timed out).", "pixelpup"), !0);
+    }, xhr.onerror = () => fail(__("No answer from the server (connection interrupted).", "pixelotter"), !0), xhr.ontimeout = () => fail(__("No answer from the server (timed out).", "pixelotter"), !0);
     let form = new FormData();
     form.append("file", file), folder && form.append("pixelpup_folder", String(folder)), srcHash && form.append("pixelpup_src", srcHash), keepSize && form.append("pixelpup_keep_size", "1"), DATA.defer && form.append("pixelpup_defer", "1"), xhr.send(form);
   });
@@ -40,17 +40,17 @@ function duration(seconds) {
   let s = Math.max(5, Math.ceil(seconds / 5) * 5);
   return s >= 3600 ? sprintf(
     /* translators: 1: hours, 2: minutes */
-    __("%1$s h %2$s min", "pixelpup"),
+    __("%1$s h %2$s min", "pixelotter"),
     Math.floor(s / 3600),
     String(Math.floor(s % 3600 / 60)).padStart(2, "0")
   ) : s >= 60 ? sprintf(
     /* translators: 1: minutes, 2: seconds */
-    __("%1$s min %2$s s", "pixelpup"),
+    __("%1$s min %2$s s", "pixelotter"),
     Math.floor(s / 60),
     String(s % 60).padStart(2, "0")
   ) : sprintf(
     /* translators: %s: seconds */
-    __("%s s", "pixelpup"),
+    __("%s s", "pixelotter"),
     s
   );
 }
@@ -58,19 +58,19 @@ function bytesLabel(bytes) {
   let one = new Intl.NumberFormat(DATA.locale || void 0, { maximumFractionDigits: 1 });
   return bytes >= 1024 * 1024 * 1024 ? sprintf(
     /* translators: %s: size in gigabytes */
-    __("%s GB", "pixelpup"),
+    __("%s GB", "pixelotter"),
     one.format(bytes / 1073741824)
   ) : bytes >= 1024 * 1024 ? sprintf(
     /* translators: %s: size in megabytes */
-    __("%s MB", "pixelpup"),
+    __("%s MB", "pixelotter"),
     one.format(bytes / 1048576)
   ) : bytes >= 1024 ? sprintf(
     /* translators: %s: size in kilobytes */
-    __("%s KB", "pixelpup"),
+    __("%s KB", "pixelotter"),
     one.format(bytes / 1024)
   ) : sprintf(
     /* translators: %s: size in bytes */
-    __("%s B", "pixelpup"),
+    __("%s B", "pixelotter"),
     fmt(bytes)
   );
 }
@@ -85,7 +85,7 @@ function ProgressBar({ label, detail, value }) {
 					{detail}{known ? " \xB7 " + Math.round(value) + " %" : ""}
 					{left !== null && " \xB7 " + sprintf(
     /* translators: %s: remaining time, like "2 min 10 s" */
-    __("about %s left", "pixelpup"),
+    __("about %s left", "pixelotter"),
     duration(left)
   )}
 				</span>
@@ -93,7 +93,7 @@ function ProgressBar({ label, detail, value }) {
 			<div className="pp-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow={known ? Math.round(value) : void 0} aria-label={label}>
 				<span className={known ? "" : "indeterminate"} style={known ? { inlineSize: Math.min(100, Math.max(0, value)) + "%" } : void 0} />
 			</div>
-			{left !== null && <p className="pp-progress-note">{__("Estimate only: it varies with your connection and your hosting.", "pixelpup")}</p>}
+			{left !== null && <p className="pp-progress-note">{__("Estimate only: it varies with your connection and your hosting.", "pixelotter")}</p>}
 		</div>;
 }
 function FolderIcon({ color, dashed }) {
@@ -207,7 +207,7 @@ function Tree({ folders, current, open, setOpen, onSelect, onDropMedia, onReorde
 				{count != null && <span className="pp-count">{fmt(count)}</span>}
 			</button>
 		</div>, nodes = [], walk = (parent, depth) => folders.filter((f) => f.parent === parent).forEach((f) => {
-    let kids = folders.some((k) => k.parent === f.id), isOpen = open.has(f.id), toggle = kids ? <button type="button" className="pp-toggle" aria-label={__(isOpen ? "Collapse" : "Expand", "pixelpup")} aria-expanded={isOpen} onClick={() => setOpen((s) => {
+    let kids = folders.some((k) => k.parent === f.id), isOpen = open.has(f.id), toggle = kids ? <button type="button" className="pp-toggle" aria-label={__(isOpen ? "Collapse" : "Expand", "pixelotter")} aria-expanded={isOpen} onClick={() => setOpen((s) => {
       let n = new Set(s);
       return n.has(f.id) ? n.delete(f.id) : n.add(f.id), n;
     })}>
@@ -215,9 +215,9 @@ function Tree({ folders, current, open, setOpen, onSelect, onDropMedia, onReorde
 					</button> : <span className="pp-toggle-gap" />;
     nodes.push(row("f" + f.id, current.kind === "folder" && current.id === f.id, f.name, f.total, <FolderIcon color={f.color} />, depth, toggle, f.id)), kids && isOpen && walk(f.id, depth + 1);
   });
-  return walk(0, 0), <nav className="pp-tree" aria-label={__("Folders", "pixelpup")}>
-			{row("all", current.kind === "all", __("All media", "pixelpup"), counts.all, <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 15 L8 10 L13 15 L16 12 L21 17" /></svg>, 0, null, 0)}
-			{row("none", current.kind === "none", __("Unfiled", "pixelpup"), counts.unfiled, <FolderIcon dashed />, 0, null, 0)}
+  return walk(0, 0), <nav className="pp-tree" aria-label={__("Folders", "pixelotter")}>
+			{row("all", current.kind === "all", __("All media", "pixelotter"), counts.all, <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 15 L8 10 L13 15 L16 12 L21 17" /></svg>, 0, null, 0)}
+			{row("none", current.kind === "none", __("Unfiled", "pixelotter"), counts.unfiled, <FolderIcon dashed />, 0, null, 0)}
 			{!1}
 			{!1}
 			<div className="pp-sep" />
@@ -336,87 +336,87 @@ function OptimizeDialog({ files, existing, onCancel, onSkip, onConfirm }) {
       }
     onConfirm(opt);
   };
-  return <Dialog title={__(existing ? "Optimize this image" : "Optimize before uploading", "pixelpup")} onClose={onCancel}>
+  return <Dialog title={__(existing ? "Optimize this image" : "Optimize before uploading", "pixelotter")} onClose={onCancel}>
 			<div className="pp-opt">
 				<div className="pp-opt-preview">
-					<div className="pp-zoombar" role="toolbar" aria-label={__("Zoom", "pixelpup")}>
-						<button type="button" className="pp-btn" onClick={() => zoomTo(view.z / 1.5)} aria-label={__("Zoom out", "pixelpup")}>−</button>
-						<button type="button" className={"pp-btn" + (view.z === 1 ? " on" : "")} onClick={() => zoomTo(1)}>{__("Fit", "pixelpup")}</button>
+					<div className="pp-zoombar" role="toolbar" aria-label={__("Zoom", "pixelotter")}>
+						<button type="button" className="pp-btn" onClick={() => zoomTo(view.z / 1.5)} aria-label={__("Zoom out", "pixelotter")}>−</button>
+						<button type="button" className={"pp-btn" + (view.z === 1 ? " on" : "")} onClick={() => zoomTo(1)}>{__("Fit", "pixelotter")}</button>
 						<button type="button" className="pp-btn" onClick={() => zoomTo(pxZ)}>100 %</button>
 						<button type="button" className="pp-btn" onClick={() => zoomTo(pxZ * 2)}>200 %</button>
 						<button type="button" className="pp-btn" onClick={() => zoomTo(pxZ * 4)}>400 %</button>
-						<button type="button" className="pp-btn" onClick={() => zoomTo(view.z * 1.5)} aria-label={__("Zoom in", "pixelpup")}>+</button>
+						<button type="button" className="pp-btn" onClick={() => zoomTo(view.z * 1.5)} aria-label={__("Zoom in", "pixelotter")}>+</button>
 						<span className="pp-zoomval">{shown} %</span>
-						<span className="pp-zoomhint">{__("Scroll to zoom, drag to move", "pixelpup")}</span>
+						<span className="pp-zoomhint">{__("Scroll to zoom, drag to move", "pixelotter")}</span>
 					</div>
 					<div className={"pp-cmp" + (view.z > 1 ? " zoomed" : "")} ref={frame} style={{ "--pos": pos + "%" }} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} onDoubleClick={() => zoomTo(view.z > 1 ? 1 : pxZ)}>
 						{res && <div className="pp-layer" style={layer}><img src={res.url} alt="" draggable="false" /></div>}
 						{orig && <div className="pp-cmp-before"><div className="pp-layer" style={layer}><img src={orig} alt="" draggable="false" onLoad={(e) => setNat({ w: e.target.naturalWidth, h: e.target.naturalHeight })} /></div></div>}
 						<span className="pp-cmp-line" />
-						<span className="pp-cmp-tag l">{__("Original", "pixelpup")}</span>
-						<span className="pp-cmp-tag r">{__("Optimized", "pixelpup")}</span>
-						{busy && <span className="pp-cmp-busy">{__("Calculating\u2026", "pixelpup")}</span>}
+						<span className="pp-cmp-tag l">{__("Original", "pixelotter")}</span>
+						<span className="pp-cmp-tag r">{__("Optimized", "pixelotter")}</span>
+						{busy && <span className="pp-cmp-busy">{__("Calculating\u2026", "pixelotter")}</span>}
 					</div>
-					<input type="range" min="0" max="100" value={pos} onChange={(e) => setPos(parseInt(e.target.value, 10))} aria-label={__("Compare the original and the optimized image", "pixelpup")} />
+					<input type="range" min="0" max="100" value={pos} onChange={(e) => setPos(parseInt(e.target.value, 10))} aria-label={__("Compare the original and the optimized image", "pixelotter")} />
 					{images.length > 1 && <div className="pp-opt-nav">
-							<button type="button" className="pp-btn" disabled={idx === 0} onClick={() => setIdx(idx - 1)} aria-label={__("Previous image", "pixelpup")}>‹</button>
+							<button type="button" className="pp-btn" disabled={idx === 0} onClick={() => setIdx(idx - 1)} aria-label={__("Previous image", "pixelotter")}>‹</button>
 							<span>{sprintf(
     /* translators: 1: image number, 2: number of images */
-    __("Image %1$s of %2$s", "pixelpup"),
+    __("Image %1$s of %2$s", "pixelotter"),
     fmt(idx + 1),
     fmt(images.length)
   )}</span>
-							<button type="button" className="pp-btn" disabled={idx === images.length - 1} onClick={() => setIdx(idx + 1)} aria-label={__("Next image", "pixelpup")}>›</button>
+							<button type="button" className="pp-btn" disabled={idx === images.length - 1} onClick={() => setIdx(idx + 1)} aria-label={__("Next image", "pixelotter")}>›</button>
 						</div>}
 				</div>
 				<div className="pp-opt-side">
 					<fieldset>
-						<legend>{__("Format", "pixelpup")}</legend>
-						{showAvif && <label><input type="radio" name="pp-fmt" checked={opt.format === "avif"} disabled={!hasAvif} onChange={() => setOpt({ ...opt, format: "avif" })} /> {__("AVIF (the smallest files, slower)", "pixelpup")}</label>}
-						{showAvif && !hasAvif && <small className="pp-opt-hint">{__("AVIF is not available: your server cannot process AVIF images (it needs PHP 8.1 or later with GD or Imagick built with AVIF support). Ask your host.", "pixelpup")}</small>}
-						{!(existing && file.type === "image/webp") && <label><input type="radio" name="pp-fmt" checked={opt.format === "webp"} disabled={!canWebp} onChange={() => setOpt({ ...opt, format: "webp" })} /> {__("WebP (smaller files)", "pixelpup")}</label>}
-						<label><input type="radio" name="pp-fmt" checked={opt.format === "keep"} onChange={() => setOpt({ ...opt, format: "keep" })} /> {__("Keep the format", "pixelpup")}</label>
+						<legend>{__("Format", "pixelotter")}</legend>
+						{showAvif && <label><input type="radio" name="pp-fmt" checked={opt.format === "avif"} disabled={!hasAvif} onChange={() => setOpt({ ...opt, format: "avif" })} /> {__("AVIF (the smallest files, slower)", "pixelotter")}</label>}
+						{showAvif && !hasAvif && <small className="pp-opt-hint">{__("AVIF is not available: your server cannot process AVIF images (it needs PHP 8.1 or later with GD or Imagick built with AVIF support). Ask your host.", "pixelotter")}</small>}
+						{!(existing && file.type === "image/webp") && <label><input type="radio" name="pp-fmt" checked={opt.format === "webp"} disabled={!canWebp} onChange={() => setOpt({ ...opt, format: "webp" })} /> {__("WebP (smaller files)", "pixelotter")}</label>}
+						<label><input type="radio" name="pp-fmt" checked={opt.format === "keep"} onChange={() => setOpt({ ...opt, format: "keep" })} /> {__("Keep the format", "pixelotter")}</label>
 					</fieldset>
 					<label className="pp-opt-field">
-						<span>{__("Quality", "pixelpup")} <strong>{png ? "\u2014" : (opt.format === "avif" ? opt.qa : opt.quality) + " %"}</strong></span>
+						<span>{__("Quality", "pixelotter")} <strong>{png ? "\u2014" : (opt.format === "avif" ? opt.qa : opt.quality) + " %"}</strong></span>
 						<input type="range" min={opt.format === "avif" ? 20 : 40} max="100" value={opt.format === "avif" ? opt.qa : opt.quality} disabled={png} onChange={(e) => {
     let v = parseInt(e.target.value, 10);
     setOpt(opt.format === "avif" ? { ...opt, qa: v } : { ...opt, quality: v });
   }} />
-						<small>{__(png ? "PNG files are lossless: only the size can change. Choose WebP to compress them." : "Lower means a smaller file and less detail. Check the result on the image.", "pixelpup")}</small>
+						<small>{__(png ? "PNG files are lossless: only the size can change. Choose WebP to compress them." : "Lower means a smaller file and less detail. Check the result on the image.", "pixelotter")}</small>
 					</label>
 					<label className="pp-opt-field">
-						<span>{__("Largest side", "pixelpup")}</span>
+						<span>{__("Largest side", "pixelotter")}</span>
 						<select className="pp-select" value={opt.max} onChange={(e) => setOpt({ ...opt, max: parseInt(e.target.value, 10) })}>
 							{OPT_SIZES.map((v) => <option key={v} value={v}>{v ? sprintf(
     /* translators: %s: pixels */
-    __("%s px", "pixelpup"),
+    __("%s px", "pixelotter"),
     fmt(v)
-  ) : __("Original size", "pixelpup")}</option>)}
+  ) : __("Original size", "pixelotter")}</option>)}
 						</select>
 					</label>
 					<dl className="pp-opt-stats">
-						<dt>{__("Original", "pixelpup")}</dt><dd>{bytesLabel(file.size)}</dd>
-						<dt>{__("Optimized", "pixelpup")}</dt><dd>{res ? bytesLabel(res.size) + " \xB7 " + res.width + "\xD7" + res.height : "\u2026"}{res && saving > 0 && <strong className="pp-opt-gain"> −{saving} %</strong>}</dd>
+						<dt>{__("Original", "pixelotter")}</dt><dd>{bytesLabel(file.size)}</dd>
+						<dt>{__("Optimized", "pixelotter")}</dt><dd>{res ? bytesLabel(res.size) + " \xB7 " + res.width + "\xD7" + res.height : "\u2026"}{res && saving > 0 && <strong className="pp-opt-gain"> −{saving} %</strong>}</dd>
 					</dl>
-					{res && saving === 0 && <p className="pp-opt-warn">{__(existing ? "This setting does not make this image smaller: nothing will be changed." : "This setting does not make this image smaller: it will be uploaded as it is.", "pixelpup")}</p>}
-					{!res && !busy && <p className="pp-opt-warn">{__(existing ? "This image cannot be optimized here: nothing will be changed." : "This image cannot be optimized here: it will be uploaded as it is.", "pixelpup")}</p>}
+					{res && saving === 0 && <p className="pp-opt-warn">{__(existing ? "This setting does not make this image smaller: nothing will be changed." : "This setting does not make this image smaller: it will be uploaded as it is.", "pixelotter")}</p>}
+					{!res && !busy && <p className="pp-opt-warn">{__(existing ? "This image cannot be optimized here: nothing will be changed." : "This image cannot be optimized here: it will be uploaded as it is.", "pixelotter")}</p>}
 					{images.length > 1 && res && <p className="pp-opt-total">{sprintf(
     /* translators: 1: number of images, 2: estimated space saved */
-    __("Estimated for the %1$s images: about %2$s saved.", "pixelpup"),
+    __("Estimated for the %1$s images: about %2$s saved.", "pixelotter"),
     fmt(images.length),
     bytesLabel(Math.max(0, Math.round(imagesBytes * (1 - ratio))))
   )}</p>}
-					{existing && opt.format !== "keep" && <p className="pp-opt-ok">{__("The format changes, so the file address changes too. Pixelpup updates the pages that use it.", "pixelpup")}</p>}
-					{!(existing && opt.format !== "keep") && <p className="pp-opt-note">{__(existing ? "The file address does not change and the original is kept: you can put it back at any time. Camera data (EXIF, location) is removed from the optimized image." : "Camera data (EXIF, location) is removed from optimized images. Files that do not get smaller are uploaded unchanged.", "pixelpup")}</p>}
+					{existing && opt.format !== "keep" && <p className="pp-opt-ok">{__("The format changes, so the file address changes too. PixelOtter updates the pages that use it.", "pixelotter")}</p>}
+					{!(existing && opt.format !== "keep") && <p className="pp-opt-note">{__(existing ? "The file address does not change and the original is kept: you can put it back at any time. Camera data (EXIF, location) is removed from the optimized image." : "Camera data (EXIF, location) is removed from optimized images. Files that do not get smaller are uploaded unchanged.", "pixelotter")}</p>}
 				</div>
 			</div>
 			<div className="pp-dialog-actions">
-				<button type="button" className="pp-btn" onClick={onCancel}>{__("Cancel", "pixelpup")}</button>
-				{!existing && <button type="button" className="pp-btn" onClick={onSkip}>{__("Upload without optimizing", "pixelpup")}</button>}
-				<button type="button" className="pp-primary" disabled={existing && (!res || saving === 0)} onClick={confirm}>{existing ? opt.format !== "keep" ? __("Continue", "pixelpup") : __("Optimize this image", "pixelpup") : sprintf(
+				<button type="button" className="pp-btn" onClick={onCancel}>{__("Cancel", "pixelotter")}</button>
+				{!existing && <button type="button" className="pp-btn" onClick={onSkip}>{__("Upload without optimizing", "pixelotter")}</button>}
+				<button type="button" className="pp-primary" disabled={existing && (!res || saving === 0)} onClick={confirm}>{existing ? opt.format !== "keep" ? __("Continue", "pixelotter") : __("Optimize this image", "pixelotter") : sprintf(
     /* translators: %s: number of files */
-    _n("Optimize and upload %s file", "Optimize and upload %s files", files.length, "pixelpup"),
+    _n("Optimize and upload %s file", "Optimize and upload %s files", files.length, "pixelotter"),
     fmt(files.length)
   )}</button>
 			</div>
@@ -435,13 +435,13 @@ function MediaCard({ item, selected, onToggle, onOpen, onEnlarge, selectedIds })
 			<label className="pp-check">
 				<input type="checkbox" checked={selected} onChange={() => onToggle(item.id)} aria-label={sprintf(
     /* translators: %s: media title */
-    __("Select %s", "pixelpup"),
+    __("Select %s", "pixelotter"),
     item.title
   )} />
 			</label>
 			<button type="button" className="pp-thumb" onClick={() => onOpen(item)} onDoubleClick={() => onEnlarge(item)} aria-label={sprintf(
     /* translators: %s: media title */
-    __("Details of %s", "pixelpup"),
+    __("Details of %s", "pixelotter"),
     item.title
   )}>
 				{isImage ? <img src={item.thumb} alt="" loading="lazy" /> : <span className="pp-type">{label}</span>}
@@ -461,9 +461,9 @@ function Viewer({ items, index, folders, onClose, onNavigate, onSaved, onMove, o
     onSaved(item.id, r), setSaved(!0), setError("");
   }).catch((e) => setError(e.message)).then(() => setSaving(!1))), go = (d) => {
     let n = index + d;
-    n < 0 || n >= items.length || dirty && !window.confirm(__("You have unsaved changes. Leave without saving?", "pixelpup")) || onNavigate(n);
+    n < 0 || n >= items.length || dirty && !window.confirm(__("You have unsaved changes. Leave without saving?", "pixelotter")) || onNavigate(n);
   }, close = () => {
-    dirty && !window.confirm(__("You have unsaved changes. Leave without saving?", "pixelpup")) || onClose();
+    dirty && !window.confirm(__("You have unsaved changes. Leave without saving?", "pixelotter")) || onClose();
   };
   if (useEffect(() => {
     let onKey = (e) => {
@@ -476,19 +476,19 @@ function Viewer({ items, index, folders, onClose, onNavigate, onSaved, onMove, o
   let set = (k) => (e) => {
     setForm({ ...form, [k]: e.target.value }), setSaved(!1);
   };
-  return <div className="pp-viewer" role="dialog" aria-modal="true" aria-label={__("Media details", "pixelpup")}>
+  return <div className="pp-viewer" role="dialog" aria-modal="true" aria-label={__("Media details", "pixelotter")}>
 			<header className="pp-viewer-head">
 				<strong>{item.filename}</strong>
 				<span className="pp-viewer-pos">{sprintf(
     /* translators: 1: position, 2: total */
-    __("%1$s of %2$s", "pixelpup"),
+    __("%1$s of %2$s", "pixelotter"),
     fmt(index + 1),
     fmt(items.length)
   )}</span>
 				<div className="pp-viewer-nav">
-					<button type="button" className="pp-btn" onClick={() => go(-1)} disabled={index === 0} aria-label={__("Previous media", "pixelpup")}>←</button>
-					<button type="button" className="pp-btn" onClick={() => go(1)} disabled={index >= items.length - 1} aria-label={__("Next media", "pixelpup")}>→</button>
-					<button type="button" className="pp-btn" onClick={close}>{__("Close", "pixelpup")}</button>
+					<button type="button" className="pp-btn" onClick={() => go(-1)} disabled={index === 0} aria-label={__("Previous media", "pixelotter")}>←</button>
+					<button type="button" className="pp-btn" onClick={() => go(1)} disabled={index >= items.length - 1} aria-label={__("Next media", "pixelotter")}>→</button>
+					<button type="button" className="pp-btn" onClick={close}>{__("Close", "pixelotter")}</button>
 				</div>
 			</header>
 			<div className="pp-viewer-body">
@@ -499,31 +499,31 @@ function Viewer({ items, index, folders, onClose, onNavigate, onSaved, onMove, o
     e.preventDefault(), dirty && save();
   }}>
 					<dl className="pp-facts">
-						<dt>{__("Uploaded on", "pixelpup")}</dt><dd>{new Date(item.date).toLocaleDateString(DATA.locale || void 0, { dateStyle: "long" })}</dd>
-						<dt>{__("Uploaded by", "pixelpup")}</dt><dd>{item.author}</dd>
-						<dt>{__("Type", "pixelpup")}</dt><dd>{item.mime}</dd>
-						{item.bytes > 0 && <Fragment><dt>{__("File size", "pixelpup")}</dt><dd>{bytesLabel(item.bytes)}</dd></Fragment>}
-						{item.width > 0 && <Fragment><dt>{__("Dimensions", "pixelpup")}</dt><dd>{item.width} × {item.height} px</dd></Fragment>}
-						<dt>{__("Folder", "pixelpup")}</dt><dd>{folder ? folder.name : __("Unfiled", "pixelpup")}</dd>
+						<dt>{__("Uploaded on", "pixelotter")}</dt><dd>{new Date(item.date).toLocaleDateString(DATA.locale || void 0, { dateStyle: "long" })}</dd>
+						<dt>{__("Uploaded by", "pixelotter")}</dt><dd>{item.author}</dd>
+						<dt>{__("Type", "pixelotter")}</dt><dd>{item.mime}</dd>
+						{item.bytes > 0 && <Fragment><dt>{__("File size", "pixelotter")}</dt><dd>{bytesLabel(item.bytes)}</dd></Fragment>}
+						{item.width > 0 && <Fragment><dt>{__("Dimensions", "pixelotter")}</dt><dd>{item.width} × {item.height} px</dd></Fragment>}
+						<dt>{__("Folder", "pixelotter")}</dt><dd>{folder ? folder.name : __("Unfiled", "pixelotter")}</dd>
 					</dl>
-					{isImage && <label>{__("Alternative text", "pixelpup")}
+					{isImage && <label>{__("Alternative text", "pixelotter")}
 							<textarea rows="2" value={form.alt} onChange={set("alt")} />
-							<small>{__("Describe the image for people who cannot see it. Leave empty if it is purely decorative.", "pixelpup")}</small>
+							<small>{__("Describe the image for people who cannot see it. Leave empty if it is purely decorative.", "pixelotter")}</small>
 						</label>}
-					<label>{__("Title", "pixelpup")}<input type="text" value={form.title} onChange={set("title")} /></label>
-					<label>{__("Caption", "pixelpup")}<textarea rows="2" value={form.caption} onChange={set("caption")} /></label>
-					<label>{__("Description", "pixelpup")}<textarea rows="3" value={form.description} onChange={set("description")} /></label>
-					<label>{__("File address", "pixelpup")}<input type="text" readOnly value={item.url} onFocus={(e) => e.target.select()} /><small>{__("The file address never changes when you move a media to another folder.", "pixelpup")}</small></label>
+					<label>{__("Title", "pixelotter")}<input type="text" value={form.title} onChange={set("title")} /></label>
+					<label>{__("Caption", "pixelotter")}<textarea rows="2" value={form.caption} onChange={set("caption")} /></label>
+					<label>{__("Description", "pixelotter")}<textarea rows="3" value={form.description} onChange={set("description")} /></label>
+					<label>{__("File address", "pixelotter")}<input type="text" readOnly value={item.url} onFocus={(e) => e.target.select()} /><small>{__("The file address never changes when you move a media to another folder.", "pixelotter")}</small></label>
 					{error && <p className="pp-viewer-error" role="alert">{error}</p>}
 					<div className="pp-viewer-actions">
-						<button type="submit" className="pp-btn primary" disabled={!dirty || saving}>{__(saving ? "Saving\u2026" : "Save changes", "pixelpup")}</button>
-						{saved && !dirty && <span className="pp-saved" role="status">{__("Saved", "pixelpup")}</span>}
+						<button type="submit" className="pp-btn primary" disabled={!dirty || saving}>{__(saving ? "Saving\u2026" : "Save changes", "pixelotter")}</button>
+						{saved && !dirty && <span className="pp-saved" role="status">{__("Saved", "pixelotter")}</span>}
 					</div>
 					<div className="pp-viewer-more">
-						<button type="button" className="pp-btn" onClick={() => onMove([item.id])}>{__("Move to\u2026", "pixelpup")}</button>
-						{item.edit && <a className="pp-btn" href={item.edit}>{__("More options in WordPress", "pixelpup")}</a>}
-						<a className="pp-btn" href={item.url} target="_blank" rel="noreferrer">{__("Open the file", "pixelpup")}</a>
-						<button type="button" className="pp-btn danger pp-viewer-delete" onClick={() => onDelete(item)}>{__("Delete", "pixelpup")}</button>
+						<button type="button" className="pp-btn" onClick={() => onMove([item.id])}>{__("Move to\u2026", "pixelotter")}</button>
+						{item.edit && <a className="pp-btn" href={item.edit}>{__("More options in WordPress", "pixelotter")}</a>}
+						<a className="pp-btn" href={item.url} target="_blank" rel="noreferrer">{__("Open the file", "pixelotter")}</a>
+						<button type="button" className="pp-btn danger pp-viewer-delete" onClick={() => onDelete(item)}>{__("Delete", "pixelotter")}</button>
 					</div>
 				</form>
 			</div>
@@ -531,35 +531,35 @@ function Viewer({ items, index, folders, onClose, onNavigate, onSaved, onMove, o
 }
 function Detail({ item, folders, onClose, onMove, onEnlarge, onOptimize, onRestore }) {
   let folder = folders.find((f) => f.id === item.folder);
-  return <aside className="pp-detail" aria-label={__("Media details", "pixelpup")}>
+  return <aside className="pp-detail" aria-label={__("Media details", "pixelotter")}>
 			<div className="pp-detail-head">
-				<strong>{__("Media details", "pixelpup")}</strong>
-				<button type="button" className="pp-btn" onClick={onClose}>{__("Close", "pixelpup")}</button>
+				<strong>{__("Media details", "pixelotter")}</strong>
+				<button type="button" className="pp-btn" onClick={onClose}>{__("Close", "pixelotter")}</button>
 			</div>
 			<div className="pp-detail-img">
 				{item.thumb && item.mime.indexOf("image/") === 0 ? <img src={item.thumb} alt="" /> : <span className="pp-type">{(item.mime.split("/")[1] || "").toUpperCase()}</span>}
 			</div>
 			<dl>
-				<dt>{__("Title", "pixelpup")}</dt>
+				<dt>{__("Title", "pixelotter")}</dt>
 				<dd>{item.title}</dd>
-				<dt>{__("Type", "pixelpup")}</dt>
+				<dt>{__("Type", "pixelotter")}</dt>
 				<dd>{item.mime}</dd>
-				<dt>{__("Folder", "pixelpup")}</dt>
-				<dd>{folder ? folder.name : __("Unfiled", "pixelpup")}</dd>
-				<dt>{__("File address", "pixelpup")}</dt>
+				<dt>{__("Folder", "pixelotter")}</dt>
+				<dd>{folder ? folder.name : __("Unfiled", "pixelotter")}</dd>
+				<dt>{__("File address", "pixelotter")}</dt>
 				<dd><input type="text" readOnly value={item.url} onFocus={(e) => e.target.select()} /></dd>
 			</dl>
-			<p className="pp-note">{__("The file address never changes when you move a media to another folder.", "pixelpup")}</p>
+			<p className="pp-note">{__("The file address never changes when you move a media to another folder.", "pixelotter")}</p>
 			{item.optimized && <p className="pp-opt-done">
 					{sprintf(
     /* translators: 1: space saved, like "1.2 MB", 2: percentage */
-    __("Optimized: %1$s saved (\u2212%2$s %%). The original is kept.", "pixelpup"),
+    __("Optimized: %1$s saved (\u2212%2$s %%). The original is kept.", "pixelotter"),
     bytesLabel(item.optimized.saved),
     fmt(item.optimized.original ? Math.round(item.optimized.saved / item.optimized.original * 100) : 0)
   )}
 				</p>}
-			<button type="button" className="pp-btn primary" onClick={onEnlarge}>{__("Enlarge and edit", "pixelpup")}</button>
-			<button type="button" className="pp-btn" onClick={() => onMove([item.id])}>{__("Move to\u2026", "pixelpup")}</button>
+			<button type="button" className="pp-btn primary" onClick={onEnlarge}>{__("Enlarge and edit", "pixelotter")}</button>
+			<button type="button" className="pp-btn" onClick={() => onMove([item.id])}>{__("Move to\u2026", "pixelotter")}</button>
 			{!1}
 			{!1}
 		</aside>;
@@ -621,7 +621,7 @@ function App() {
     let t = setTimeout(() => loadPage(1, !0), search ? 250 : 0);
     return () => clearTimeout(t);
   }, [loadPage]);
-  let folder = current.kind === "folder" ? data.folders.find((f) => f.id === current.id) : null, subfolders = folder ? data.folders.filter((f) => f.parent === folder.id) : [], counts = { all: data.all, unfiled: data.unfiled }, title = current.kind === "duplicates" ? __("Duplicates", "pixelpup") : current.kind === "unused" ? __("Unused media", "pixelpup") : folder ? folder.name : current.kind === "none" ? __("Unfiled", "pixelpup") : __("All media", "pixelpup"), crumbs = [];
+  let folder = current.kind === "folder" ? data.folders.find((f) => f.id === current.id) : null, subfolders = folder ? data.folders.filter((f) => f.parent === folder.id) : [], counts = { all: data.all, unfiled: data.unfiled }, title = current.kind === "duplicates" ? __("Duplicates", "pixelotter") : current.kind === "unused" ? __("Unused media", "pixelotter") : folder ? folder.name : current.kind === "none" ? __("Unfiled", "pixelotter") : __("All media", "pixelotter"), crumbs = [];
   for (let f = folder, g = 0; f && g < 20; f = data.folders.find((x) => x.id === f.parent), g++)
     crumbs.unshift(f);
   let total = folder ? folder.total : current.kind === "none" ? data.unfiled : current.kind === "unused" ? unusedStatus ? unusedStatus.unused : 0 : data.all, canSelectAll = (current.kind === "folder" || current.kind === "none") && !search && !mime && !children && !noalt, allTotal = current.kind === "folder" && folder ? folder.direct : current.kind === "none" ? data.unfiled : 0, countNoalt = useCallback(() => {
@@ -640,16 +640,16 @@ function App() {
     setNotice({ text, error, failed, undo }), error || setTimeout(() => setNotice((n) => n && n.text === text ? null : n), undo ? 3e4 : 9e3);
   }, finish = (text, error, failed, undo) => Promise.all([loadFolders(), loadPage(1, !0), loadUnused()]).then(() => {
     setProgress(null), toast(text, error, failed, undo);
-  }), newToken = () => Math.random().toString(36).slice(2, 12) + Date.now().toString(36), undoMove = (token) => (setNotice(null), setProgress({ label: __("Undoing the move", "pixelpup"), detail: "", value: 50 }), api("/media/undo", "POST", { token }).then((r) => finish(r.restored ? sprintf(
+  }), newToken = () => Math.random().toString(36).slice(2, 12) + Date.now().toString(36), undoMove = (token) => (setNotice(null), setProgress({ label: __("Undoing the move", "pixelotter"), detail: "", value: 50 }), api("/media/undo", "POST", { token }).then((r) => finish(r.restored ? sprintf(
     /* translators: %s: number of media */
-    _n("%s media put back.", "%s media put back.", r.restored, "pixelpup"),
+    _n("%s media put back.", "%s media put back.", r.restored, "pixelotter"),
     fmt(r.restored)
-  ) : __("Nothing to undo.", "pixelpup"))).catch((e) => finish(e.message, !0))), moveIds = (ids, target) => {
+  ) : __("Nothing to undo.", "pixelotter"))).catch((e) => finish(e.message, !0))), moveIds = (ids, target) => {
     setViewer(null);
     let total2 = ids.length, done = 0, token = newToken();
-    setProgress({ label: __("Moving media", "pixelpup"), detail: sprintf(
+    setProgress({ label: __("Moving media", "pixelotter"), detail: sprintf(
       /* translators: 1: media done, 2: media total */
-      __("%1$s of %2$s", "pixelpup"),
+      __("%1$s of %2$s", "pixelotter"),
       fmt(0),
       fmt(total2)
     ), value: 0 });
@@ -657,12 +657,12 @@ function App() {
     for (let i = 0; i < total2; i += 500)
       chunks.push(ids.slice(i, i + 500));
     return chunks.reduce((p, c) => p.then(() => api("/media/move", "POST", { ids: c, folder: target, undo: token }).then((r) => {
-      done += r.moved, setProgress({ label: __("Moving media", "pixelpup"), detail: sprintf(__("%1$s of %2$s", "pixelpup"), fmt(done), fmt(total2)), value: done / total2 * 100 });
+      done += r.moved, setProgress({ label: __("Moving media", "pixelotter"), detail: sprintf(__("%1$s of %2$s", "pixelotter"), fmt(done), fmt(total2)), value: done / total2 * 100 });
     })), Promise.resolve()).then(() => {
       setSelected([]), setAllMode(!1), setDetail(null);
     }).then(() => finish(sprintf(
       /* translators: %s: number of media */
-      _n("%s media moved.", "%s media moved.", done, "pixelpup"),
+      _n("%s media moved.", "%s media moved.", done, "pixelotter"),
       fmt(done)
     ), !1, null, done ? token : null)).catch((e) => finish(e.message, !0));
   };
@@ -673,11 +673,11 @@ function App() {
     });
   }, []);
   let openArrange = () => api("/organize").then((r) => {
-    r.total > 0 ? setDialog({ type: "welcome", first: !1, counts: r }) : toast(__("Every media is already in a folder.", "pixelpup"));
+    r.total > 0 ? setDialog({ type: "welcome", first: !1, counts: r }) : toast(__("Every media is already in a folder.", "pixelotter"));
   }).catch((e) => toast(e.message, !0)), answered = () => api("/organize", "POST", {}).catch(() => {
   }), arrange = (chosen, total2) => {
     setDialog(null), answered();
-    let token = newToken(), done = 0, label = __("Arranging media", "pixelpup"), show = () => setProgress({ label, detail: sprintf(__("%1$s of %2$s", "pixelpup"), fmt(Math.min(done, total2)), fmt(total2)), value: Math.min(99, done / Math.max(1, total2) * 100) });
+    let token = newToken(), done = 0, label = __("Arranging media", "pixelotter"), show = () => setProgress({ label, detail: sprintf(__("%1$s of %2$s", "pixelotter"), fmt(Math.min(done, total2)), fmt(total2)), value: Math.min(99, done / Math.max(1, total2) * 100) });
     show();
     let fill = (folder2, mime2) => api("/media/move", "POST", { selection: { folder: "none", mime: mime2 }, folder: folder2, limit: 1e3, undo: token }).then((r) => (done += r.moved, show(), r.done ? null : fill(folder2, mime2)));
     return chosen.reduce((p, t) => p.then(() => api("/folders").then((d) => {
@@ -685,20 +685,20 @@ function App() {
       return have ? have.id : api("/folders", "POST", { name: t.name }).then((r) => r.id);
     }).then((id) => t.mimes.reduce((q, m) => q.then(() => fill(id, m)), Promise.resolve()))), Promise.resolve()).then(() => finish(sprintf(
       /* translators: %s: number of media */
-      _n("%s media arranged.", "%s media arranged.", done, "pixelpup"),
+      _n("%s media arranged.", "%s media arranged.", done, "pixelotter"),
       fmt(done)
     ), !1, null, done ? token : null)).catch((e) => finish(e.message, !0));
   }, [optItem, setOptItem] = useState(null), startOptimize = null, [convAsk, setConvAsk] = useState(null), applyOptimize = null, confirmOptimize = null, restoreOriginal = null, moveAll = (target) => {
     let total2 = allTotal, sel = { folder: current.kind === "folder" ? current.id : "none" }, done = 0, token = newToken();
     if (target === 0 && sel.folder === "none")
-      return finish(__("These media are already unfiled.", "pixelpup"));
-    let step = () => api("/media/move", "POST", { selection: sel, folder: target, limit: 1e3, undo: token }).then((r) => (done += r.moved, setProgress({ label: __("Moving media", "pixelpup"), detail: sprintf(__("%1$s of %2$s", "pixelpup"), fmt(Math.min(done, total2)), fmt(total2)), value: Math.min(99, done / Math.max(1, total2) * 100) }), r.done ? null : step()));
-    return setProgress({ label: __("Moving media", "pixelpup"), detail: sprintf(__("%1$s of %2$s", "pixelpup"), fmt(0), fmt(total2)), value: 0 }), step().then(() => {
+      return finish(__("These media are already unfiled.", "pixelotter"));
+    let step = () => api("/media/move", "POST", { selection: sel, folder: target, limit: 1e3, undo: token }).then((r) => (done += r.moved, setProgress({ label: __("Moving media", "pixelotter"), detail: sprintf(__("%1$s of %2$s", "pixelotter"), fmt(Math.min(done, total2)), fmt(total2)), value: Math.min(99, done / Math.max(1, total2) * 100) }), r.done ? null : step()));
+    return setProgress({ label: __("Moving media", "pixelotter"), detail: sprintf(__("%1$s of %2$s", "pixelotter"), fmt(0), fmt(total2)), value: 0 }), step().then(() => {
       setSelected([]), setAllMode(!1), setDetail(null);
-    }).then(() => finish(sprintf(_n("%s media moved.", "%s media moved.", done, "pixelpup"), fmt(done)), !1, null, done ? token : null)).catch((e) => finish(e.message, !0));
+    }).then(() => finish(sprintf(_n("%s media moved.", "%s media moved.", done, "pixelotter"), fmt(done)), !1, null, done ? token : null)).catch((e) => finish(e.message, !0));
   }, deleteMedia = (ids, all) => {
     setViewer(null);
-    let total2 = all ? allTotal : ids.length, sel = { folder: current.kind === "folder" ? current.id : "none" }, done = 0, denied = 0, label = __("Deleting media", "pixelpup"), show = () => setProgress({ label, detail: sprintf(__("%1$s of %2$s", "pixelpup"), fmt(Math.min(done, total2)), fmt(total2)), value: Math.min(99, done / Math.max(1, total2) * 100) }), step = (body) => api("/media/delete", "POST", body).then((r) => (done += r.deleted, denied += r.denied, show(), r));
+    let total2 = all ? allTotal : ids.length, sel = { folder: current.kind === "folder" ? current.id : "none" }, done = 0, denied = 0, label = __("Deleting media", "pixelotter"), show = () => setProgress({ label, detail: sprintf(__("%1$s of %2$s", "pixelotter"), fmt(Math.min(done, total2)), fmt(total2)), value: Math.min(99, done / Math.max(1, total2) * 100) }), step = (body) => api("/media/delete", "POST", body).then((r) => (done += r.deleted, denied += r.denied, show(), r));
     show();
     let run;
     if (all) {
@@ -714,11 +714,11 @@ function App() {
       setSelected([]), setAllMode(!1), setDetail(null);
     }).then(() => finish(sprintf(
       /* translators: %s: number of media */
-      _n("%s media deleted.", "%s media deleted.", done, "pixelpup"),
+      _n("%s media deleted.", "%s media deleted.", done, "pixelotter"),
       fmt(done)
     ) + (denied ? " " + sprintf(
       /* translators: %s: number of media */
-      __("%s could not be deleted (not allowed).", "pixelpup"),
+      __("%s could not be deleted (not allowed).", "pixelotter"),
       fmt(denied)
     ) : ""), denied > 0)).catch((e) => finish(e.message, !0));
   }, optRef = useRef(null), [optAsk, setOptAsk] = useState(null), startUpload = (list) => {
@@ -728,10 +728,10 @@ function App() {
     optRef.current = opt || null;
     let saved = 0, files = Array.from(fileList), target = current.kind === "folder" ? current.id : 0, skipped = [], failed = [], todo = files, todoHashes = [];
     try {
-      setProgress({ label: __("Checking files", "pixelpup"), detail: sprintf(__("%1$s of %2$s", "pixelpup"), fmt(0), fmt(files.length)), value: 0 });
+      setProgress({ label: __("Checking files", "pixelotter"), detail: sprintf(__("%1$s of %2$s", "pixelotter"), fmt(0), fmt(files.length)), value: 0 });
       let hashes = [];
       for (let i = 0; i < files.length; i++)
-        hashes.push(await fingerprint(files[i])), setProgress({ label: __("Checking files", "pixelpup"), detail: sprintf(__("%1$s of %2$s", "pixelpup"), fmt(i + 1), fmt(files.length)), value: (i + 1) / files.length * 100 });
+        hashes.push(await fingerprint(files[i])), setProgress({ label: __("Checking files", "pixelotter"), detail: sprintf(__("%1$s of %2$s", "pixelotter"), fmt(i + 1), fmt(files.length)), value: (i + 1) / files.length * 100 });
       let known = {}, toCheck = hashes.filter(Boolean);
       for (let i = 0; i < toCheck.length; i += 200) {
         let r = await api("/media/check", "POST", { hashes: toCheck.slice(i, i + 200) });
@@ -742,7 +742,7 @@ function App() {
         let h = hashes[i];
         return h && (known[h] || seen.has(h)) ? (skipped.push({ name: f.name, where: known[h] ? known[h].folder : "" }), !1) : (h && seen.add(h), todoHashes.push(h), !0);
       });
-      let out = todo.slice(), sizes = todo.map((f) => f.size), prepared = new Array(todo.length).fill(!1), loaded = new Array(todo.length).fill(0), finished = 0, show = () => setProgress({ label: __("Uploading media", "pixelpup"), detail: sprintf(__("%1$s of %2$s", "pixelpup"), fmt(finished), fmt(todo.length)), value: loaded.reduce((a, b) => a + b, 0) / (sizes.reduce((a, b) => a + b, 0) || 1) * 100 });
+      let out = todo.slice(), sizes = todo.map((f) => f.size), prepared = new Array(todo.length).fill(!1), loaded = new Array(todo.length).fill(0), finished = 0, show = () => setProgress({ label: __("Uploading media", "pixelotter"), detail: sprintf(__("%1$s of %2$s", "pixelotter"), fmt(finished), fmt(todo.length)), value: loaded.reduce((a, b) => a + b, 0) / (sizes.reduce((a, b) => a + b, 0) || 1) * 100 });
       show();
       let next = 0, limit = 3, calm = 0, send = async (i) => {
         let last;
@@ -793,20 +793,20 @@ function App() {
     let sent = todo.length - failed.filter((f) => f.file).length, parts = [];
     return (sent > 0 || !skipped.length) && parts.push(sprintf(
       /* translators: %s: number of files */
-      _n("%s file uploaded.", "%s files uploaded.", Math.max(0, sent), "pixelpup"),
+      _n("%s file uploaded.", "%s files uploaded.", Math.max(0, sent), "pixelotter"),
       fmt(Math.max(0, sent))
     )), skipped.length && parts.push(sprintf(
       /* translators: 1: number of files, 2: file names */
-      _n("%1$s file skipped, already in the library: %2$s.", "%1$s files skipped, already in the library: %2$s.", skipped.length, "pixelpup"),
+      _n("%1$s file skipped, already in the library: %2$s.", "%1$s files skipped, already in the library: %2$s.", skipped.length, "pixelotter"),
       fmt(skipped.length),
       skipped.slice(0, 3).map((x) => x.name + (x.where ? " (" + x.where + ")" : "")).join(", ") + (skipped.length > 3 ? "\u2026" : "")
     )), saved > 0 && parts.push(sprintf(
       /* translators: %s: space saved, like "12.4 MB" */
-      __("Optimization saved %s.", "pixelpup"),
+      __("Optimization saved %s.", "pixelotter"),
       bytesLabel(saved)
     )), failed.length && parts.push(sprintf(
       /* translators: %s: number of files */
-      _n("%s file failed.", "%s files failed.", failed.length, "pixelpup"),
+      _n("%s file failed.", "%s files failed.", failed.length, "pixelotter"),
       fmt(failed.length)
     )), finish(parts.join(" "), failed.length > 0, failed.length ? failed : void 0);
   }, toggle = (id) => setSelected((s) => s.includes(id) ? s.filter((x) => x !== id) : s.concat(id)), saveFolder = (kind, values) => api(kind === "new" ? "/folders" : "/folders/" + folder.id, "POST", values).then((r) => loadFolders().then(() => {
@@ -857,19 +857,19 @@ function App() {
 			<header className="pp-head">
 				<div className="pp-brand">
 					<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="6" width="28" height="22" rx="4" fill="#F28C38" /><path d="M5 5 L12 5 L9 13 Z" fill="#F28C38" /><path d="M27 5 L20 5 L23 13 Z" fill="#F28C38" /><rect x="9" y="14" width="4" height="4" fill="#1B2236" /><rect x="19" y="14" width="4" height="4" fill="#1B2236" /><rect x="14" y="20" width="4" height="3" fill="#1B2236" /></svg>
-					<span>Pixelpup</span>
-					<span className={"pp-edition " + (DATA.edition === "free" ? "is-free" : "is-pro")}>{DATA.edition === "free" ? __("Free", "pixelpup") : __("Pro", "pixelpup")}</span>
+					<span>PixelOtter</span>
+					<span className={"pp-edition " + (DATA.edition === "free" ? "is-free" : "is-pro")}>{DATA.edition === "free" ? __("Free", "pixelotter") : __("Pro", "pixelotter")}</span>
 					{DATA.license && DATA.license.trial && <a className={"pp-trial" + (DATA.license.locked || DATA.license.days_left <= 7 ? " is-soon" : "")} href={DATA.license.url}>
-							{DATA.license.locked ? __("Trial ended", "pixelpup") : DATA.license.days_left === 0 ? __("Trial: last day", "pixelpup") : sprintf(
+							{DATA.license.locked ? __("Trial ended", "pixelotter") : DATA.license.days_left === 0 ? __("Trial: last day", "pixelotter") : sprintf(
     /* translators: %d: days left */
-    _n("Trial: %d day left", "Trial: %d days left", DATA.license.days_left, "pixelpup"),
+    _n("Trial: %d day left", "Trial: %d days left", DATA.license.days_left, "pixelotter"),
     DATA.license.days_left
   )}
 						</a>}
 				</div>
 				<span className="pp-version">{sprintf(
     /* translators: %s: plugin version */
-    __("Version %s", "pixelpup"),
+    __("Version %s", "pixelotter"),
     DATA.version
   )}</span>
 			</header>
@@ -877,33 +877,33 @@ function App() {
 			<section className="pp-toolbar">
 				<label className="pp-search">
 					<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6475" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20 L16 16" /></svg>
-					<input type="search" value={search} onChange={(e) => setSearch(e.target.value)} placeholder={__("Search media", "pixelpup")} aria-label={__("Search media", "pixelpup")} />
+					<input type="search" value={search} onChange={(e) => setSearch(e.target.value)} placeholder={__("Search media", "pixelotter")} aria-label={__("Search media", "pixelotter")} />
 				</label>
-				<select className="pp-select" value={mime} onChange={(e) => setMime(e.target.value)} aria-label={__("Type", "pixelpup")}>
-					<option value="">{__("Type: all", "pixelpup")}</option>
-					<option value="image">{__("Images", "pixelpup")}</option>
-					<option value="video">{__("Videos", "pixelpup")}</option>
-					<option value="audio">{__("Audio", "pixelpup")}</option>
-					<option value="application">{__("Documents", "pixelpup")}</option>
+				<select className="pp-select" value={mime} onChange={(e) => setMime(e.target.value)} aria-label={__("Type", "pixelotter")}>
+					<option value="">{__("Type: all", "pixelotter")}</option>
+					<option value="image">{__("Images", "pixelotter")}</option>
+					<option value="video">{__("Videos", "pixelotter")}</option>
+					<option value="audio">{__("Audio", "pixelotter")}</option>
+					<option value="application">{__("Documents", "pixelotter")}</option>
 				</select>
-				{current.kind === "none" && data.unfiled > 0 && <button type="button" className="pp-chip" onClick={openArrange}>{__("Arrange by type\u2026", "pixelpup")}</button>}
+				{current.kind === "none" && data.unfiled > 0 && <button type="button" className="pp-chip" onClick={openArrange}>{__("Arrange by type\u2026", "pixelotter")}</button>}
 				{!1}
-				<button type="button" className={"pp-chip" + (noalt ? " on" : "")} aria-pressed={noalt} onClick={() => setNoalt(!noalt)} title={__("Show only the images that have no alternative text", "pixelpup")}>
-					{__("No alternative text", "pixelpup")}{noaltCount !== null && current.kind !== "unused" && <span className="pp-chip-n">{fmt(noaltCount)}</span>}
+				<button type="button" className={"pp-chip" + (noalt ? " on" : "")} aria-pressed={noalt} onClick={() => setNoalt(!noalt)} title={__("Show only the images that have no alternative text", "pixelotter")}>
+					{__("No alternative text", "pixelotter")}{noaltCount !== null && current.kind !== "unused" && <span className="pp-chip-n">{fmt(noaltCount)}</span>}
 				</button>
 				<div className="pp-spacer" />
-				<div role="group" aria-label={__("Display mode", "pixelpup")} className="pp-toggle-group">
-					<button type="button" aria-pressed={view === "grid"} onClick={() => setView("grid")} aria-label={__("Grid view", "pixelpup")}>
+				<div role="group" aria-label={__("Display mode", "pixelotter")} className="pp-toggle-group">
+					<button type="button" aria-pressed={view === "grid"} onClick={() => setView("grid")} aria-label={__("Grid view", "pixelotter")}>
 						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1" /><rect x="14" y="4" width="6" height="6" rx="1" /><rect x="4" y="14" width="6" height="6" rx="1" /><rect x="14" y="14" width="6" height="6" rx="1" /></svg>
 					</button>
-					<button type="button" aria-pressed={view === "list"} onClick={() => setView("list")} aria-label={__("List view", "pixelpup")}>
+					<button type="button" aria-pressed={view === "list"} onClick={() => setView("list")} aria-label={__("List view", "pixelotter")}>
 						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7 H20 M4 12 H20 M4 17 H20" /></svg>
 					</button>
 				</div>
 				<input ref={fileInput} type="file" multiple hidden onChange={(e) => {
     startUpload(e.target.files), e.target.value = "";
   }} />
-				<button type="button" className="pp-primary" onClick={() => fileInput.current.click()}>{__("Add media", "pixelpup")}</button>
+				<button type="button" className="pp-primary" onClick={() => fileInput.current.click()}>{__("Add media", "pixelotter")}</button>
 			</section>
 
 			{progress && <ProgressBar label={progress.label} detail={progress.detail} value={progress.value} />}
@@ -911,65 +911,65 @@ function App() {
 					<div className="pp-notice-body">
 						<div>{notice.text}</div>
 						{notice.failed && <details>
-								<summary>{__("Show the files that failed", "pixelpup")}</summary>
-								<ul>{notice.failed.map((f, i) => <li key={i}><strong>{f.name || __("Error", "pixelpup")}</strong> — {f.message}</li>)}</ul>
+								<summary>{__("Show the files that failed", "pixelotter")}</summary>
+								<ul>{notice.failed.map((f, i) => <li key={i}><strong>{f.name || __("Error", "pixelotter")}</strong> — {f.message}</li>)}</ul>
 							</details>}
-						{notice.undo && <button type="button" className="pp-btn" onClick={() => undoMove(notice.undo)}>{__("Undo", "pixelpup")}</button>}
+						{notice.undo && <button type="button" className="pp-btn" onClick={() => undoMove(notice.undo)}>{__("Undo", "pixelotter")}</button>}
 						{notice.failed && notice.failed.some((f) => f.file) && <button type="button" className="pp-btn" onClick={() => {
     let again = notice.failed.filter((f) => f.file).map((f) => f.file);
     setNotice(null), upload(again, optRef.current);
-  }}>{__("Retry the files that failed", "pixelpup")}</button>}
+  }}>{__("Retry the files that failed", "pixelotter")}</button>}
 					</div>
-					<button type="button" className="pp-close" onClick={() => setNotice(null)} aria-label={__("Dismiss", "pixelpup")}>×</button>
+					<button type="button" className="pp-close" onClick={() => setNotice(null)} aria-label={__("Dismiss", "pixelotter")}>×</button>
 				</div>}
 
-			{!progress && thumbs && <ProgressBar label={__("Creating thumbnails", "pixelpup")} detail={sprintf(
+			{!progress && thumbs && <ProgressBar label={__("Creating thumbnails", "pixelotter")} detail={sprintf(
     /* translators: %s: number of images */
-    _n("%s image left", "%s images left", thumbs.left, "pixelpup"),
+    _n("%s image left", "%s images left", thumbs.left, "pixelotter"),
     fmt(thumbs.left)
   )} value={(thumbs.total - thumbs.left) / Math.max(1, thumbs.total) * 100} />}
 			<div className="pp-body">
 				<aside className="pp-side">
 					<div className="pp-side-head">
-						<h2>{__("Folders", "pixelpup")}</h2>
-						<button type="button" className="pp-btn" onClick={() => setDialog({ type: "new" })}>{__("New", "pixelpup")}</button>
+						<h2>{__("Folders", "pixelotter")}</h2>
+						<button type="button" className="pp-btn" onClick={() => setDialog({ type: "new" })}>{__("New", "pixelotter")}</button>
 					</div>
 					<Tree folders={data.folders} current={current} open={open} setOpen={setOpen} onSelect={select} onDropMedia={moveIds} onReorder={reorderFolder} counts={counts} dupExtra={dupSummary && dupSummary.extra > 0 ? dupSummary.extra : null} unusedCount={unusedStatus && unusedStatus.state === "done" && unusedStatus.unused > 0 ? unusedStatus.unused : null} />
-					<p className="pp-note">{__("Drag media onto a folder to file them. File addresses never change.", "pixelpup")}</p>
+					<p className="pp-note">{__("Drag media onto a folder to file them. File addresses never change.", "pixelotter")}</p>
 				</aside>
 
 				<section className="pp-main">
 					<Fragment>
 					<div className="pp-title-row">
 						<div>
-							{crumbs.length > 1 && <nav className="pp-crumbs" aria-label={__("Path", "pixelpup")}>{crumbs.slice(0, -1).map((c) => <button key={c.id} type="button" onClick={() => select({ kind: "folder", id: c.id })}>{c.name} /</button>)}</nav>}
+							{crumbs.length > 1 && <nav className="pp-crumbs" aria-label={__("Path", "pixelotter")}>{crumbs.slice(0, -1).map((c) => <button key={c.id} type="button" onClick={() => select({ kind: "folder", id: c.id })}>{c.name} /</button>)}</nav>}
 							<h1>{title} <span className="pp-total">{sprintf(
     /* translators: %s: number of media */
-    _n("%s media", "%s media", total, "pixelpup"),
+    _n("%s media", "%s media", total, "pixelotter"),
     fmt(total)
   )}</span></h1>
-							{folder && <p className="pp-sub" title={__("Size of the media files, sub-folders included. Thumbnails are not counted.", "pixelpup")}>{sprintf(
+							{folder && <p className="pp-sub" title={__("Size of the media files, sub-folders included. Thumbnails are not counted.", "pixelotter")}>{sprintf(
     /* translators: %s: total size of the folder, like "675.7 MB" */
-    __("Total size: %s", "pixelpup"),
-    indexing && !folder.bytes_total ? __("calculating\u2026", "pixelpup") : bytesLabel(folder.bytes_total)
+    __("Total size: %s", "pixelotter"),
+    indexing && !folder.bytes_total ? __("calculating\u2026", "pixelotter") : bytesLabel(folder.bytes_total)
   )}</p>}
 							{folder && folder.direct !== folder.total && <p className="pp-sub">{sprintf(
     /* translators: %s: number of media directly in the folder */
-    __("including %s directly in this folder", "pixelpup"),
+    __("including %s directly in this folder", "pixelotter"),
     fmt(folder.direct)
   )}</p>}
 						</div>
 						{folder && <div className="pp-actions">
 								{!1}
-								{MANAGE && <button type="button" className="pp-btn" onClick={() => setDialog({ type: "rename" })}>{__("Rename", "pixelpup")}</button>}
-								{MANAGE && <button type="button" className="pp-btn danger" onClick={() => setDialog({ type: "delete" })}>{__("Delete folder", "pixelpup")}</button>}
+								{MANAGE && <button type="button" className="pp-btn" onClick={() => setDialog({ type: "rename" })}>{__("Rename", "pixelotter")}</button>}
+								{MANAGE && <button type="button" className="pp-btn danger" onClick={() => setDialog({ type: "delete" })}>{__("Delete folder", "pixelotter")}</button>}
 							</div>}
 					</div>
 
 					{subfolders.length > 0 && current.kind !== "none" && <Fragment>
 							<h2 className="pp-h2">{sprintf(
     /* translators: %s: number of sub-folders */
-    _n("Sub-folder (%s)", "Sub-folders (%s)", subfolders.length, "pixelpup"),
+    _n("Sub-folder (%s)", "Sub-folders (%s)", subfolders.length, "pixelotter"),
     fmt(subfolders.length)
   )}</h2>
 							<div className="pp-subs">
@@ -978,7 +978,7 @@ function App() {
 										<span className="pp-sub-name">{f.name}</span>
 										<span className="pp-count">{sprintf(
     /* translators: %s: number of media */
-    _n("%s media", "%s media", f.total, "pixelpup"),
+    _n("%s media", "%s media", f.total, "pixelotter"),
     fmt(f.total)
   )}</span>
 									</button>)}
@@ -989,61 +989,61 @@ function App() {
 
 					{!unusedWait && <Fragment>
 					<div className="pp-list-head">
-						<h2 className="pp-h2">{__(folder ? "Media in this folder" : "Media", "pixelpup")}</h2>
+						<h2 className="pp-h2">{__(folder ? "Media in this folder" : "Media", "pixelotter")}</h2>
 						{!1}
 						{canSelectAll && allTotal > 0 && selected.length === 0 && !allMode && <button type="button" className="pp-btn" onClick={() => {
     setAllMode(!0), setSelected(items.map((i) => i.id));
-  }}>{__("Select all", "pixelpup")}</button>}
-						{folder && subfolders.length > 0 && <label className="pp-inline"><input type="checkbox" checked={children} onChange={(e) => setChildren(e.target.checked)} /> {__("Include media from sub-folders", "pixelpup")}</label>}
+  }}>{__("Select all", "pixelotter")}</button>}
+						{folder && subfolders.length > 0 && <label className="pp-inline"><input type="checkbox" checked={children} onChange={(e) => setChildren(e.target.checked)} /> {__("Include media from sub-folders", "pixelotter")}</label>}
 					</div>
 
-					{noalt && noaltCount > 0 && selected.length === 0 && <div className="pp-bulk" role="region" aria-label={__("Alternative text", "pixelpup")}>
+					{noalt && noaltCount > 0 && selected.length === 0 && <div className="pp-bulk" role="region" aria-label={__("Alternative text", "pixelotter")}>
 							<strong>{sprintf(
     /* translators: %s: number of images */
-    _n("%s image has no alternative text here", "%s images have no alternative text here", noaltCount, "pixelpup"),
+    _n("%s image has no alternative text here", "%s images have no alternative text here", noaltCount, "pixelotter"),
     fmt(noaltCount)
   )}</strong>
 							{!1}
 						</div>}
 
-					{(selected.length > 0 || allMode) && <div className="pp-bulk" role="region" aria-label={__("Selection", "pixelpup")}>
+					{(selected.length > 0 || allMode) && <div className="pp-bulk" role="region" aria-label={__("Selection", "pixelotter")}>
 							<strong>{allMode ? sprintf(
     /* translators: %s: number of media */
-    __("All %s media of the folder are selected", "pixelpup"),
+    __("All %s media of the folder are selected", "pixelotter"),
     fmt(allTotal)
   ) : sprintf(
     /* translators: %s: number of selected media */
-    _n("%s selected", "%s selected", selected.length, "pixelpup"),
+    _n("%s selected", "%s selected", selected.length, "pixelotter"),
     fmt(selected.length)
   )}</strong>
 							{canSelectAll && !allMode && allTotal > selected.length && <button type="button" className="pp-btn" onClick={() => {
     setAllMode(!0), setSelected(items.map((i) => i.id));
   }}>{sprintf(
     /* translators: %s: number of media in the folder */
-    __("Select all %s media of the folder", "pixelpup"),
+    __("Select all %s media of the folder", "pixelotter"),
     fmt(allTotal)
   )}</button>}
 							{!1}
 							{!1}
-							<button type="button" className="pp-btn" onClick={() => setDialog({ type: "move", ids: selected, all: allMode })}>{__("Move to\u2026", "pixelpup")}</button>
+							<button type="button" className="pp-btn" onClick={() => setDialog({ type: "move", ids: selected, all: allMode })}>{__("Move to\u2026", "pixelotter")}</button>
 							{!1}
 							<button type="button" className="pp-btn" onClick={() => {
     setSelected([]), setAllMode(!1);
-  }}>{__("Clear selection", "pixelpup")}</button>
-							<button type="button" className="pp-btn danger pp-bulk-delete" onClick={() => setDialog({ type: "deleteMedia", ids: selected, all: allMode })}>{__("Delete", "pixelpup")}</button>
+  }}>{__("Clear selection", "pixelotter")}</button>
+							<button type="button" className="pp-btn danger pp-bulk-delete" onClick={() => setDialog({ type: "deleteMedia", ids: selected, all: allMode })}>{__("Delete", "pixelotter")}</button>
 						</div>}
 
-					{!loading && items.length === 0 && <p className="pp-empty">{__("No media here yet. Add media or drag some from another folder.", "pixelpup")}</p>}
+					{!loading && items.length === 0 && <p className="pp-empty">{__("No media here yet. Add media or drag some from another folder.", "pixelotter")}</p>}
 
 					<div className={view === "grid" ? "pp-grid" : "pp-listview"}>
 						{items.map((it) => <MediaCard key={it.id} item={it} selected={selected.includes(it.id)} selectedIds={selected} onToggle={toggle} onOpen={setDetail} onEnlarge={(it2) => setViewer(it2.id)} />)}
 					</div>
 
 					<div className="pp-more">
-						{loading && <span>{__("Loading\u2026", "pixelpup")}</span>}
+						{loading && <span>{__("Loading\u2026", "pixelotter")}</span>}
 						{!loading && hasMore && <button type="button" className="pp-btn big" onClick={() => loadPage(page + 1, !1)}>{sprintf(
     /* translators: %s: number of media to load */
-    __("Show the next %s", "pixelpup"),
+    __("Show the next %s", "pixelotter"),
     fmt(PER_PAGE)
   )}</button>}
 					</div>
@@ -1094,50 +1094,50 @@ function App() {
   }} onArrange={arrange} />}
 			{!1}
 			{!1}
-			{dialog && dialog.type === "deleteMedia" && <Dialog title={__("Delete these media permanently?", "pixelpup")} onClose={() => setDialog(null)}>
+			{dialog && dialog.type === "deleteMedia" && <Dialog title={__("Delete these media permanently?", "pixelotter")} onClose={() => setDialog(null)}>
 					<p>{sprintf(
     /* translators: %s: number of media */
-    _n("%s media will be deleted for good, with its file and all its sizes. This cannot be undone, and anywhere it is used on your site it will no longer display.", "%s media will be deleted for good, with their files and all their sizes. This cannot be undone, and anywhere they are used on your site they will no longer display.", dialog.all ? allTotal : dialog.ids.length, "pixelpup"),
+    _n("%s media will be deleted for good, with its file and all its sizes. This cannot be undone, and anywhere it is used on your site it will no longer display.", "%s media will be deleted for good, with their files and all their sizes. This cannot be undone, and anywhere they are used on your site they will no longer display.", dialog.all ? allTotal : dialog.ids.length, "pixelotter"),
     fmt(dialog.all ? allTotal : dialog.ids.length)
   )}</p>
 					{!1}
 					<div className="pp-dialog-actions">
-						<button type="button" className="pp-btn" onClick={() => setDialog(null)}>{__("Cancel", "pixelpup")}</button>
+						<button type="button" className="pp-btn" onClick={() => setDialog(null)}>{__("Cancel", "pixelotter")}</button>
 						{!1}
 						<button type="button" className="pp-btn danger" onClick={() => {
     let d = dialog;
     setDialog(null), deleteMedia(d.ids, d.all);
-  }}>{__("Delete permanently", "pixelpup")}</button>
+  }}>{__("Delete permanently", "pixelotter")}</button>
 					</div>
 				</Dialog>}
-			{dialog && dialog.type === "delete" && folder && <Dialog title={__("Delete this folder?", "pixelpup")} onClose={() => setDialog(null)}>
+			{dialog && dialog.type === "delete" && folder && <Dialog title={__("Delete this folder?", "pixelotter")} onClose={() => setDialog(null)}>
 					<p>{sprintf(
     /* translators: %s: folder name */
-    __("The folder \u201C%s\u201D will be deleted. Its media are not deleted: they go back to \u201CUnfiled\u201D, and its sub-folders move up one level.", "pixelpup"),
+    __("The folder \u201C%s\u201D will be deleted. Its media are not deleted: they go back to \u201CUnfiled\u201D, and its sub-folders move up one level.", "pixelotter"),
     folder.name
   )}</p>
 					<div className="pp-dialog-actions">
-						<button type="button" className="pp-btn" onClick={() => setDialog(null)}>{__("Cancel", "pixelpup")}</button>
-						<button type="button" className="pp-btn danger" onClick={deleteFolder}>{__("Delete folder", "pixelpup")}</button>
+						<button type="button" className="pp-btn" onClick={() => setDialog(null)}>{__("Cancel", "pixelotter")}</button>
+						<button type="button" className="pp-btn danger" onClick={deleteFolder}>{__("Delete folder", "pixelotter")}</button>
 					</div>
 				</Dialog>}
 		</div>;
 }
 var arrangeTypes = () => [
-  { key: "image", name: __("Images", "pixelpup"), mimes: ["image/%"] },
-  { key: "document", name: __("Documents", "pixelpup"), mimes: ["application/%", "text/%"] },
-  { key: "video", name: __("Videos", "pixelpup"), mimes: ["video/%"] },
-  { key: "audio", name: __("Audio", "pixelpup"), mimes: ["audio/%"] }
+  { key: "image", name: __("Images", "pixelotter"), mimes: ["image/%"] },
+  { key: "document", name: __("Documents", "pixelotter"), mimes: ["application/%", "text/%"] },
+  { key: "video", name: __("Videos", "pixelotter"), mimes: ["video/%"] },
+  { key: "audio", name: __("Audio", "pixelotter"), mimes: ["audio/%"] }
 ];
 function WelcomeDialog({ first, counts, onClose, onArrange }) {
   let types = arrangeTypes().filter((t) => counts[t.key] > 0), [on, setOn] = useState(() => new Set(types.map((t) => t.key))), flip = (k) => setOn((s) => {
     let n = new Set(s);
     return n.has(k) ? n.delete(k) : n.add(k), n;
   }), chosen = types.filter((t) => on.has(t.key)), total = chosen.reduce((n, t) => n + counts[t.key], 0);
-  return <Dialog title={__(first ? "Welcome to Pixelpup" : "Arrange media by type", "pixelpup")} onClose={onClose}>
+  return <Dialog title={__(first ? "Welcome to PixelOtter" : "Arrange media by type", "pixelotter")} onClose={onClose}>
 			<p>{sprintf(
     /* translators: %s: number of media */
-    _n("Your site already has %s media that is not in a folder. Would you like Pixelpup to arrange it by type? You can then reorganize everything as you wish.", "Your site already has %s media that are not in a folder. Would you like Pixelpup to arrange them by type? You can then reorganize everything as you wish.", counts.total, "pixelpup"),
+    _n("Your site already has %s media that is not in a folder. Would you like PixelOtter to arrange it by type? You can then reorganize everything as you wish.", "Your site already has %s media that are not in a folder. Would you like PixelOtter to arrange them by type? You can then reorganize everything as you wish.", counts.total, "pixelotter"),
     fmt(counts.total)
   )}</p>
 			<ul className="pp-wl">
@@ -1146,21 +1146,21 @@ function WelcomeDialog({ first, counts, onClose, onArrange }) {
 							<input type="checkbox" checked={on.has(t.key)} onChange={() => flip(t.key)} />
 							<span className="pp-wl-name">{t.name} <span className="pp-wl-n">{sprintf(
     /* translators: %s: number of files */
-    _n("%s file", "%s files", counts[t.key], "pixelpup"),
+    _n("%s file", "%s files", counts[t.key], "pixelotter"),
     fmt(counts[t.key])
   )}</span></span>
 							<span className="pp-wl-to">{sprintf(
     /* translators: %s: folder name */
-    __("into the folder \u201C%s\u201D", "pixelpup"),
+    __("into the folder \u201C%s\u201D", "pixelotter"),
     t.name
   )}</span>
 						</label>
 					</li>)}
 			</ul>
-			<p className="pp-note">{__("Nothing changes on the disk and no address moves: your pages stay intact. You can undo the arrangement with one click right after.", "pixelpup")}</p>
+			<p className="pp-note">{__("Nothing changes on the disk and no address moves: your pages stay intact. You can undo the arrangement with one click right after.", "pixelotter")}</p>
 			<div className="pp-dialog-actions">
-				<button type="button" className="pp-btn" onClick={onClose}>{__(first ? "I will arrange them myself" : "Cancel", "pixelpup")}</button>
-				<button type="button" className="pp-primary" disabled={!chosen.length} onClick={() => onArrange(chosen, total)}>{__("Arrange my media", "pixelpup")}</button>
+				<button type="button" className="pp-btn" onClick={onClose}>{__(first ? "I will arrange them myself" : "Cancel", "pixelotter")}</button>
+				<button type="button" className="pp-primary" disabled={!chosen.length} onClick={() => onArrange(chosen, total)}>{__("Arrange my media", "pixelotter")}</button>
 			</div>
 		</Dialog>;
 }
@@ -1170,26 +1170,26 @@ function MoveDialog({ folders, count, exclude, onClose, onMove }) {
   };
   return <Dialog title={sprintf(
     /* translators: %s: number of media */
-    _n("Move %s media to\u2026", "Move %s media to\u2026", count, "pixelpup"),
+    _n("Move %s media to\u2026", "Move %s media to\u2026", count, "pixelotter"),
     fmt(count)
   )} onClose={onClose}>
 			<form onSubmit={go}>
-				<FolderPicker folders={folders} value={target} onChange={setTarget} rootLabel={__("Unfiled", "pixelpup")} exclude={exclude} />
+				<FolderPicker folders={folders} value={target} onChange={setTarget} rootLabel={__("Unfiled", "pixelotter")} exclude={exclude} />
 				{creating ? <div className="pp-newfolder">
-						<label className="pp-field">{__("Name of the new folder", "pixelpup")}<input type="text" value={name} onChange={(e) => setName(e.target.value)} autoFocus /></label>
+						<label className="pp-field">{__("Name of the new folder", "pixelotter")}<input type="text" value={name} onChange={(e) => setName(e.target.value)} autoFocus /></label>
 						<p className="pp-note">{parent ? sprintf(
     /* translators: %s: folder name */
-    __("It will be created inside \u201C%s\u201D. Pick another folder above to change that.", "pixelpup"),
+    __("It will be created inside \u201C%s\u201D. Pick another folder above to change that.", "pixelotter"),
     parent.name
-  ) : __("It will be created at the top level. Pick a folder above to create it inside.", "pixelpup")}</p>
-					</div> : MANAGE && <button type="button" className="pp-link-btn" onClick={() => setCreating(!0)}>+ {__("New folder", "pixelpup")}</button>}
-				<p className="pp-note">{__("File addresses do not change.", "pixelpup")}</p>
+  ) : __("It will be created at the top level. Pick a folder above to create it inside.", "pixelotter")}</p>
+					</div> : MANAGE && <button type="button" className="pp-link-btn" onClick={() => setCreating(!0)}>+ {__("New folder", "pixelotter")}</button>}
+				<p className="pp-note">{__("File addresses do not change.", "pixelotter")}</p>
 				<div className="pp-dialog-actions">
 					{creating && <button type="button" className="pp-btn" onClick={() => {
     setCreating(!1), setName("");
-  }}>{__("Choose an existing folder", "pixelpup")}</button>}
-					<button type="button" className="pp-btn" onClick={onClose}>{__("Cancel", "pixelpup")}</button>
-					<button type="submit" className="pp-primary" disabled={!canGo}>{__(creating ? "Create and move" : "Move", "pixelpup")}</button>
+  }}>{__("Choose an existing folder", "pixelotter")}</button>}
+					<button type="button" className="pp-btn" onClick={onClose}>{__("Cancel", "pixelotter")}</button>
+					<button type="submit" className="pp-primary" disabled={!canGo}>{__(creating ? "Create and move" : "Move", "pixelotter")}</button>
 				</div>
 			</form>
 		</Dialog>;
@@ -1198,22 +1198,22 @@ function NameDialog({ kind, folders, folder, parentDefault, onClose, onSave }) {
   let [name, setName] = useState(kind === "rename" ? folder.name : ""), [parent, setParent] = useState(kind === "new" ? parentDefault : 0), [color, setColor] = useState(kind === "rename" && folder.color ? folder.color : "#3B6FD4"), colors = ["#3B6FD4", "#0E8FC9", "#14A38B", "#2E8B57", "#7CA82B", "#D9A406", "#B7791F", "#E8710A", "#C0392B", "#D6457E", "#7B4FC9", "#4F46E5", "#8A5A3C", "#5B6475", "#2B2F3A"], custom = !colors.includes(color), submit = (e) => {
     e.preventDefault(), name.trim() && onSave(kind, kind === "new" ? { name, parent, color } : { name, color });
   };
-  return <Dialog title={__(kind === "new" ? "New folder" : "Rename folder", "pixelpup")} onClose={onClose}>
+  return <Dialog title={__(kind === "new" ? "New folder" : "Rename folder", "pixelotter")} onClose={onClose}>
 			<form onSubmit={submit}>
-				<label className="pp-field">{__("Name", "pixelpup")}<input type="text" value={name} onChange={(e) => setName(e.target.value)} autoFocus /></label>
-				<div className="pp-field">{__("Color", "pixelpup")}
+				<label className="pp-field">{__("Name", "pixelotter")}<input type="text" value={name} onChange={(e) => setName(e.target.value)} autoFocus /></label>
+				<div className="pp-field">{__("Color", "pixelotter")}
 					<div className="pp-colors">{colors.map((c) => <button key={c} type="button" aria-label={c} aria-pressed={color === c} className={color === c ? "on" : ""} style={{ background: c }} onClick={() => setColor(c)} />)}
-						<label className={"pp-color-custom" + (custom ? " on" : "")} title={__("Custom color", "pixelpup")} style={custom ? { background: color } : void 0}>
-							<input type="color" value={/^#[0-9a-fA-F]{6}$/.test(color) ? color : "#3B6FD4"} onChange={(e) => setColor(e.target.value.toUpperCase())} aria-label={__("Custom color", "pixelpup")} />
+						<label className={"pp-color-custom" + (custom ? " on" : "")} title={__("Custom color", "pixelotter")} style={custom ? { background: color } : void 0}>
+							<input type="color" value={/^#[0-9a-fA-F]{6}$/.test(color) ? color : "#3B6FD4"} onChange={(e) => setColor(e.target.value.toUpperCase())} aria-label={__("Custom color", "pixelotter")} />
 						</label>
 					</div>
 				</div>
-				{kind === "new" && <div className="pp-field">{__("Inside", "pixelpup")}
-						<FolderPicker folders={folders} value={parent} onChange={setParent} rootLabel={__("Top level", "pixelpup")} />
+				{kind === "new" && <div className="pp-field">{__("Inside", "pixelotter")}
+						<FolderPicker folders={folders} value={parent} onChange={setParent} rootLabel={__("Top level", "pixelotter")} />
 					</div>}
 				<div className="pp-dialog-actions">
-					<button type="button" className="pp-btn" onClick={onClose}>{__("Cancel", "pixelpup")}</button>
-					<button type="submit" className="pp-primary">{__(kind === "new" ? "Create folder" : "Save", "pixelpup")}</button>
+					<button type="button" className="pp-btn" onClick={onClose}>{__("Cancel", "pixelotter")}</button>
+					<button type="submit" className="pp-primary">{__(kind === "new" ? "Create folder" : "Save", "pixelotter")}</button>
 				</div>
 			</form>
 		</Dialog>;

@@ -5,7 +5,7 @@
  * Folders are kept by default. They are deleted only if the option
  * `pixelpup_delete_data_on_uninstall` is set to 1. Media files are never touched.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;

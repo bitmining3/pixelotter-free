@@ -2,7 +2,7 @@
 /**
  * Life of the plugin on a site: links on the Plugins screen and upgrades between versions.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -24,7 +24,7 @@ class Pixelpup_Lifecycle {
 	}
 
 	/**
-	 * "Open Pixelpup" and "Settings" next to Deactivate on the Plugins screen.
+	 * "Open PixelOtter" and "Settings" next to Deactivate on the Plugins screen.
 	 *
 	 * @param string[] $links Existing links.
 	 * @return string[]
@@ -34,8 +34,8 @@ class Pixelpup_Lifecycle {
 			return $links;
 		}
 		$mine = array(
-			'open'     => '<a href="' . esc_url( admin_url( 'admin.php?page=pixelpup' ) ) . '"><strong>' . esc_html__( 'Open Pixelpup', 'pixelpup' ) . '</strong></a>',
-			'settings' => '<a href="' . esc_url( admin_url( 'admin.php?page=' . Pixelpup_Settings::PAGE ) ) . '">' . esc_html__( 'Settings', 'pixelpup' ) . '</a>',
+			'open'     => '<a href="' . esc_url( admin_url( 'admin.php?page=pixelpup' ) ) . '"><strong>' . esc_html__( 'Open PixelOtter', 'pixelotter' ) . '</strong></a>',
+			'settings' => '<a href="' . esc_url( admin_url( 'admin.php?page=' . Pixelpup_Settings::PAGE ) ) . '">' . esc_html__( 'Settings', 'pixelotter' ) . '</a>',
 		);
 		return $mine + $links;
 	}
@@ -70,7 +70,7 @@ class Pixelpup_Lifecycle {
 		update_option( self::OPT_VERSION, PIXELPUP_VERSION, true );
 		if ( '' !== $from ) {
 			/**
-			 * Fires after Pixelpup was upgraded on this site.
+			 * Fires after PixelOtter was upgraded on this site.
 			 *
 			 * @param string $from Version before.
 			 * @param string $to   Version now.

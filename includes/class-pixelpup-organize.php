@@ -4,7 +4,7 @@
  *
  * Only reads and counts here. The move itself goes through the usual move route, so it can be undone.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;

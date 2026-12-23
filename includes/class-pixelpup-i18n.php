@@ -2,12 +2,12 @@
 /**
  * Translations.
  *
- * Every visible text goes through the "pixelpup" text domain, in PHP and in JavaScript.
+ * Every visible text goes through the "pixelotter" text domain, in PHP and in JavaScript.
  * The languages listed in Pixelpup_Settings ship in the plugin (languages/). Other languages come from
  * translate.wordpress.org once the plugin is published; WordPress loads them by itself.
  * A user can pick a language of their own in the settings: it replaces the WordPress language for that user only.
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -17,7 +17,7 @@ defined( 'ABSPATH' ) || exit;
  */
 class Pixelpup_I18n {
 
-	const DOMAIN = 'pixelpup';
+	const DOMAIN = 'pixelotter';
 
 	/**
 	 * Hooks.
@@ -147,6 +147,6 @@ class Pixelpup_I18n {
 		if ( ! $mine ) {
 			return $file;
 		}
-		return preg_replace( '/pixelpup-[A-Za-z_]+-([0-9a-f]{32})\.json$/', 'pixelpup-' . $mine . '-$1.json', $file );
+		return preg_replace( '/pixelotter-[A-Za-z_]+-([0-9a-f]{32})\.json$/', 'pixelotter-' . $mine . '-$1.json', $file );
 	}
 }

@@ -4,7 +4,7 @@
  *
  * Who can use it: users who can upload files (filter "pixelpup_capability").
  *
- * @package Pixelpup
+ * @package PixelOtter
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -268,7 +268,7 @@ class Pixelpup_REST {
 	public static function create_folder( $req ) {
 		$name = trim( wp_strip_all_tags( (string) $req['name'] ) );
 		if ( '' === $name ) {
-			return new WP_Error( 'pixelpup_empty_name', __( 'The folder needs a name.', 'pixelpup' ), array( 'status' => 400 ) );
+			return new WP_Error( 'pixelpup_empty_name', __( 'The folder needs a name.', 'pixelotter' ), array( 'status' => 400 ) );
 		}
 		$color = sanitize_hex_color( (string) $req['color'] );
 		$id    = Pixelpup_Folders::create( $name, (int) $req['parent'], $color ? $color : '' );
@@ -288,18 +288,18 @@ class Pixelpup_REST {
 	public static function order_folders( $req ) {
 		$ids = array_values( array_unique( array_filter( array_map( 'intval', (array) $req['ids'] ) ) ) );
 		if ( count( $ids ) < 2 ) {
-			return new WP_Error( 'pixelpup_bad_order', __( 'Nothing to reorder.', 'pixelpup' ), array( 'status' => 400 ) );
+			return new WP_Error( 'pixelpup_bad_order', __( 'Nothing to reorder.', 'pixelotter' ), array( 'status' => 400 ) );
 		}
 		$parent = null;
 		foreach ( $ids as $id ) {
 			$term = get_term( $id, Pixelpup_Taxonomy::NAME );
 			if ( ! $term || is_wp_error( $term ) ) {
-				return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelpup' ), array( 'status' => 404 ) );
+				return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelotter' ), array( 'status' => 404 ) );
 			}
 			if ( null === $parent ) {
 				$parent = (int) $term->parent;
 			} elseif ( (int) $term->parent !== $parent ) {
-				return new WP_Error( 'pixelpup_bad_order', __( 'Only folders at the same level can be reordered.', 'pixelpup' ), array( 'status' => 400 ) );
+				return new WP_Error( 'pixelpup_bad_order', __( 'Only folders at the same level can be reordered.', 'pixelotter' ), array( 'status' => 400 ) );
 			}
 		}
 		foreach ( $ids as $i => $id ) {
@@ -318,20 +318,20 @@ class Pixelpup_REST {
 		$id   = (int) $req['id'];
 		$term = get_term( $id, Pixelpup_Taxonomy::NAME );
 		if ( ! $term || is_wp_error( $term ) ) {
-			return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelpup' ), array( 'status' => 404 ) );
+			return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelotter' ), array( 'status' => 404 ) );
 		}
 		$args = array();
 		if ( null !== $req->get_param( 'name' ) ) {
 			$name = trim( wp_strip_all_tags( (string) $req['name'] ) );
 			if ( '' === $name ) {
-				return new WP_Error( 'pixelpup_empty_name', __( 'The folder needs a name.', 'pixelpup' ), array( 'status' => 400 ) );
+				return new WP_Error( 'pixelpup_empty_name', __( 'The folder needs a name.', 'pixelotter' ), array( 'status' => 400 ) );
 			}
 			$args['name'] = $name;
 		}
 		if ( null !== $req->get_param( 'parent' ) ) {
 			$parent = (int) $req['parent'];
 			if ( $parent === $id || ( $parent && term_is_ancestor_of( $id, $parent, Pixelpup_Taxonomy::NAME ) ) ) {
-				return new WP_Error( 'pixelpup_bad_parent', __( 'A folder cannot be moved inside itself.', 'pixelpup' ), array( 'status' => 400 ) );
+				return new WP_Error( 'pixelpup_bad_parent', __( 'A folder cannot be moved inside itself.', 'pixelotter' ), array( 'status' => 400 ) );
 			}
 			$args['parent'] = $parent;
 		}
@@ -364,7 +364,7 @@ class Pixelpup_REST {
 		$id   = (int) $req['id'];
 		$term = get_term( $id, Pixelpup_Taxonomy::NAME );
 		if ( ! $term || is_wp_error( $term ) ) {
-			return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelpup' ), array( 'status' => 404 ) );
+			return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelotter' ), array( 'status' => 404 ) );
 		}
 		// wp_delete_term() moves the children to the parent of the deleted term.
 		$res = wp_delete_term( $id, Pixelpup_Taxonomy::NAME );
@@ -576,10 +576,10 @@ class Pixelpup_REST {
 		$id = (int) $req['id'];
 		$p  = get_post( $id );
 		if ( ! $p || 'attachment' !== $p->post_type ) {
-			return new WP_Error( 'pixelpup_not_found', __( 'Media not found.', 'pixelpup' ), array( 'status' => 404 ) );
+			return new WP_Error( 'pixelpup_not_found', __( 'Media not found.', 'pixelotter' ), array( 'status' => 404 ) );
 		}
 		if ( ! current_user_can( 'edit_post', $id ) ) {
-			return new WP_Error( 'pixelpup_forbidden', __( 'You are not allowed to edit this media.', 'pixelpup' ), array( 'status' => 403 ) );
+			return new WP_Error( 'pixelpup_forbidden', __( 'You are not allowed to edit this media.', 'pixelotter' ), array( 'status' => 403 ) );
 		}
 		$update = array( 'ID' => $id );
 		if ( null !== $req['title'] ) {
@@ -617,7 +617,7 @@ class Pixelpup_REST {
 	public static function move_media( $req ) {
 		$folder = (int) $req['folder'];
 		if ( $folder && ! Pixelpup_Folders::tt_id( $folder ) ) {
-			return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelpup' ), array( 'status' => 404 ) );
+			return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelotter' ), array( 'status' => 404 ) );
 		}
 		if ( $req['undo'] ) {
 			Pixelpup_Folders::start_undo( (string) $req['undo'] );
@@ -641,7 +641,7 @@ class Pixelpup_REST {
 		}
 		if ( is_array( $req['selection'] ) ) {
 			if ( ! current_user_can( self::manage_capability() ) ) {
-				return new WP_Error( 'pixelpup_forbidden', __( 'You cannot move a whole selection of the library.', 'pixelpup' ), array( 'status' => 403 ) );
+				return new WP_Error( 'pixelpup_forbidden', __( 'You cannot move a whole selection of the library.', 'pixelotter' ), array( 'status' => 403 ) );
 			}
 			$limit = max( 1, min( 20000, (int) ( $req['limit'] ? $req['limit'] : 10000 ) ) );
 			$sel   = $req['selection'];
@@ -658,7 +658,7 @@ class Pixelpup_REST {
 				)
 			);
 		}
-		return new WP_Error( 'pixelpup_no_selection', __( 'Nothing to move.', 'pixelpup' ), array( 'status' => 400 ) );
+		return new WP_Error( 'pixelpup_no_selection', __( 'Nothing to move.', 'pixelotter' ), array( 'status' => 400 ) );
 	}
 
 	/**
@@ -719,12 +719,12 @@ class Pixelpup_REST {
 			} else {
 				$tt = Pixelpup_Folders::tt_id( (int) $f );
 				if ( ! $tt ) {
-					return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelpup' ), array( 'status' => 404 ) );
+					return new WP_Error( 'pixelpup_not_found', __( 'Folder not found.', 'pixelotter' ), array( 'status' => 404 ) );
 				}
 				$ids = $wpdb->get_col( $wpdb->prepare( "SELECT p.ID FROM {$wpdb->posts} p INNER JOIN {$wpdb->term_relationships} r ON r.object_id = p.ID WHERE p.post_type = 'attachment' AND r.term_taxonomy_id = %d ORDER BY p.ID ASC LIMIT %d", $tt, $limit ) );
 			}
 		} else {
-			return new WP_Error( 'pixelpup_no_selection', __( 'Nothing to delete.', 'pixelpup' ), array( 'status' => 400 ) );
+			return new WP_Error( 'pixelpup_no_selection', __( 'Nothing to delete.', 'pixelotter' ), array( 'status' => 400 ) );
 		}
 		$deleted = 0;
 		$denied  = 0;
