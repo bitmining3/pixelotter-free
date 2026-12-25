@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-23T12:05:37+00:00\n"
-"Project-Id-Version: PixelOtter – Media Folders 0.30.13\n"
+"POT-Creation-Date: 2026-12-25T10:56:05+00:00\n"
+"Project-Id-Version: PixelOtter – Media Folders 0.30.20\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pixelotter\n"
 "X-Domain: pixelotter\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -69,7 +69,7 @@ msgstr "Nada que reordenar."
 #: includes/class-pixelpup-rest.php:321
 #: includes/class-pixelpup-rest.php:367
 #: includes/class-pixelpup-rest.php:620
-#: includes/class-pixelpup-rest.php:722
+#: includes/class-pixelpup-rest.php:716
 #: includes/pro/class-pixelpup-shares.php:169
 msgid "Folder not found."
 msgstr "Carpeta no encontrada."
@@ -90,15 +90,15 @@ msgstr "Medio no encontrado."
 msgid "You are not allowed to edit this media."
 msgstr "No tienes permiso para editar este medio."
 
-#: includes/class-pixelpup-rest.php:644
+#: includes/class-pixelpup-rest.php:634
 msgid "You cannot move a whole selection of the library."
 msgstr "No puede mover toda una selección de la biblioteca."
 
-#: includes/class-pixelpup-rest.php:661
+#: includes/class-pixelpup-rest.php:651
 msgid "Nothing to move."
 msgstr "Nada que mover."
 
-#: includes/class-pixelpup-rest.php:727
+#: includes/class-pixelpup-rest.php:721
 msgid "Nothing to delete."
 msgstr "Nada que eliminar."
 
@@ -782,6 +782,10 @@ msgstr "Ir a Plugins para actualizar"
 #: includes/pro/class-pixelpup-updater.php:415
 msgid "When a version is out, it appears in Plugins like any WordPress update."
 msgstr "Cuando sale una versión, aparece en Plugins como cualquier actualización de WordPress."
+
+#: pixelotter.php:25
+msgid "Another copy of PixelOtter is already active, so this one did not load. Deactivate one of the two."
+msgstr "Ya hay otra copia de PixelOtter activa, por lo que esta no se ha cargado. Desactive una de las dos."
 
 #: assets/modal.js:38
 #: build/manager.js:272

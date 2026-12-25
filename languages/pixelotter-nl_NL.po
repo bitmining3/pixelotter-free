@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-23T12:05:37+00:00\n"
-"Project-Id-Version: PixelOtter – Media Folders 0.30.13\n"
+"POT-Creation-Date: 2026-12-25T10:56:05+00:00\n"
+"Project-Id-Version: PixelOtter – Media Folders 0.30.20\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pixelotter\n"
 "X-Domain: pixelotter\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -69,7 +69,7 @@ msgstr "Niets om te herordenen."
 #: includes/class-pixelpup-rest.php:321
 #: includes/class-pixelpup-rest.php:367
 #: includes/class-pixelpup-rest.php:620
-#: includes/class-pixelpup-rest.php:722
+#: includes/class-pixelpup-rest.php:716
 #: includes/pro/class-pixelpup-shares.php:169
 msgid "Folder not found."
 msgstr "Map niet gevonden."
@@ -90,15 +90,15 @@ msgstr "Media niet gevonden."
 msgid "You are not allowed to edit this media."
 msgstr "Je mag dit media-item niet bewerken."
 
-#: includes/class-pixelpup-rest.php:644
+#: includes/class-pixelpup-rest.php:634
 msgid "You cannot move a whole selection of the library."
 msgstr "Je kunt geen hele selectie van de bibliotheek verplaatsen."
 
-#: includes/class-pixelpup-rest.php:661
+#: includes/class-pixelpup-rest.php:651
 msgid "Nothing to move."
 msgstr "Niets om te verplaatsen."
 
-#: includes/class-pixelpup-rest.php:727
+#: includes/class-pixelpup-rest.php:721
 msgid "Nothing to delete."
 msgstr "Niets om te verwijderen."
 
@@ -782,6 +782,10 @@ msgstr "Ga naar Plugins om te updaten"
 #: includes/pro/class-pixelpup-updater.php:415
 msgid "When a version is out, it appears in Plugins like any WordPress update."
 msgstr "Wanneer er een versie uitkomt, verschijnt ze bij Plugins zoals elke WordPress-update."
+
+#: pixelotter.php:25
+msgid "Another copy of PixelOtter is already active, so this one did not load. Deactivate one of the two."
+msgstr "Er is al een andere kopie van PixelOtter actief, dus deze is niet geladen. Deactiveer een van de twee."
 
 #: assets/modal.js:38
 #: build/manager.js:272

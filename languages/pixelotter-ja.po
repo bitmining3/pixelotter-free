@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-23T12:05:37+00:00\n"
-"Project-Id-Version: PixelOtter – Media Folders 0.30.13\n"
+"POT-Creation-Date: 2026-12-25T10:56:05+00:00\n"
+"Project-Id-Version: PixelOtter – Media Folders 0.30.20\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pixelotter\n"
 "X-Domain: pixelotter\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -69,7 +69,7 @@ msgstr "並べ替えるものがありません。"
 #: includes/class-pixelpup-rest.php:321
 #: includes/class-pixelpup-rest.php:367
 #: includes/class-pixelpup-rest.php:620
-#: includes/class-pixelpup-rest.php:722
+#: includes/class-pixelpup-rest.php:716
 #: includes/pro/class-pixelpup-shares.php:169
 msgid "Folder not found."
 msgstr "フォルダが見つかりません。"
@@ -90,15 +90,15 @@ msgstr "メディアが見つかりません。"
 msgid "You are not allowed to edit this media."
 msgstr "このメディアを編集する権限がありません。"
 
-#: includes/class-pixelpup-rest.php:644
+#: includes/class-pixelpup-rest.php:634
 msgid "You cannot move a whole selection of the library."
 msgstr "ライブラリの選択範囲全体を移動することはできません。"
 
-#: includes/class-pixelpup-rest.php:661
+#: includes/class-pixelpup-rest.php:651
 msgid "Nothing to move."
 msgstr "移動するものがありません。"
 
-#: includes/class-pixelpup-rest.php:727
+#: includes/class-pixelpup-rest.php:721
 msgid "Nothing to delete."
 msgstr "削除するものがありません。"
 
@@ -777,6 +777,10 @@ msgstr "プラグインページで更新する"
 #: includes/pro/class-pixelpup-updater.php:415
 msgid "When a version is out, it appears in Plugins like any WordPress update."
 msgstr "新しいバージョンが出ると、WordPress の他の更新と同じようにプラグインページに表示されます。"
+
+#: pixelotter.php:25
+msgid "Another copy of PixelOtter is already active, so this one did not load. Deactivate one of the two."
+msgstr "PixelOtter の別のコピーがすでに有効になっているため、このコピーは読み込まれませんでした。どちらか一方を無効化してください。"
 
 #: assets/modal.js:38
 #: build/manager.js:272

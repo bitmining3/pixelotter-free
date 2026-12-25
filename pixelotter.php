@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       PixelOtter – Media Folders
  * Description:       Media library manager with folders. Stable URLs, big libraries, its own interface.
- * Version:           0.30.19
+ * Version:           0.30.20
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            UNIFYPIXELS
@@ -16,7 +16,20 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PIXELPUP_VERSION', '0.30.19' );
+// The free and the Pro edition use the same code names, so only one of them can run. If a copy is already loaded, this one stays out of the way and says why.
+if ( defined( 'PIXELPUP_VERSION' ) ) {
+	add_action(
+		'admin_notices',
+		static function () {
+			if ( current_user_can( 'activate_plugins' ) ) {
+				echo '<div class="notice notice-warning"><p>' . esc_html__( 'Another copy of PixelOtter is already active, so this one did not load. Deactivate one of the two.', 'pixelotter' ) . '</p></div>';
+			}
+		}
+	);
+	return;
+}
+
+define( 'PIXELPUP_VERSION', '0.30.20' );
 define( 'PIXELPUP_FILE', __FILE__ );
 define( 'PIXELPUP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PIXELPUP_URL', plugin_dir_url( __FILE__ ) );
