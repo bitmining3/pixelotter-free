@@ -50,6 +50,22 @@ class Pixelpup_Alt {
 		$args['posts_per_page'] = 1;
 		$args['no_found_rows']  = false;
 		$q                      = new WP_Query( $args );
-		return rest_ensure_response( array( 'count' => (int) $q->found_posts ) );
+		$count                  = (int) $q->found_posts;
+
+		// Media attached to a post the user cannot read are not shown in the lists, so they are not counted.
+		$args['post_parent__not_in'] = array( 0 );
+		$args['posts_per_page']      = 500;
+		$args['no_found_rows']       = true;
+		$args['paged']               = 1;
+		do {
+			$page = new WP_Query( $args );
+			foreach ( $page->posts as $id ) {
+				if ( ! Pixelpup_REST::can_see( (int) $id ) ) {
+					--$count;
+				}
+			}
+			++$args['paged'];
+		} while ( count( $page->posts ) === 500 );
+		return rest_ensure_response( array( 'count' => max( 0, $count ) ) );
 	}
 }

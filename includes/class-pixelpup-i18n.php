@@ -82,10 +82,7 @@ class Pixelpup_I18n {
 		if ( ! array_key_exists( $mine, $cache ) ) {
 			$cache[ $mine ] = false; // Chosen language without a catalogue (English): keep the original text.
 			$file           = PIXELPUP_DIR . 'languages/' . self::DOMAIN . '-' . $mine . '.mo';
-			if ( is_readable( $file ) ) {
-				if ( ! class_exists( 'MO' ) ) {
-					require_once ABSPATH . WPINC . '/pomo/mo.php';
-				}
+			if ( is_readable( $file ) && class_exists( 'MO' ) ) { // WordPress loads the MO class itself at startup.
 				$mo = new MO();
 				if ( $mo->import_from_file( $file ) ) {
 					$cache[ $mine ] = $mo;

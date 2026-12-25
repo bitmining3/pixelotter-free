@@ -172,6 +172,12 @@ class Pixelpup_Duplicates {
 	 */
 	public static function rest_check( $req ) {
 		$hashes = is_array( $req['hashes'] ) ? array_slice( $req['hashes'], 0, 500 ) : array();
-		return rest_ensure_response( array( 'found' => (object) self::find( $hashes ) ) );
+		$found  = array();
+		foreach ( self::find( $hashes ) as $hash => $media ) {
+			if ( Pixelpup_REST::can_see( (int) $media['id'] ) ) {
+				$found[ $hash ] = $media;
+			}
+		}
+		return rest_ensure_response( array( 'found' => (object) $found ) );
 	}
 }

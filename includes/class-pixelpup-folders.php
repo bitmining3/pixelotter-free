@@ -153,9 +153,10 @@ class Pixelpup_Folders {
 	 * A folder that no longer exists sends its media back to "unfiled".
 	 *
 	 * @param string $token Token of the move.
+	 * @param bool   $check Put back only the media the current user may still edit.
 	 * @return int Number of media put back.
 	 */
-	public static function undo( $token ) {
+	public static function undo( $token, $check = false ) {
 		global $wpdb;
 		$token = self::undo_key( $token );
 		if ( '' === $token || '1' !== get_option( 'pixelpup_undo_db' ) ) {
@@ -176,7 +177,7 @@ class Pixelpup_Folders {
 		foreach ( $groups as $tt => $ids ) {
 			$term = $tt && isset( $map[ $tt ] ) ? $map[ $tt ] : 0;
 			foreach ( array_chunk( $ids, 2000 ) as $chunk ) {
-				$back += self::move( $chunk, $term );
+				$back += self::move( $chunk, $term, $check );
 			}
 		}
 		$wpdb->query( $wpdb->prepare( "DELETE FROM {$table} WHERE token = %s", $token ) );
@@ -190,9 +191,10 @@ class Pixelpup_Folders {
 	 *
 	 * @param int[] $ids       Attachment IDs.
 	 * @param int   $folder_id Target folder term ID, 0 for unfiled.
+	 * @param bool  $check     Keep only the media the current user may edit (always true for a request from a person).
 	 * @return int Number of media moved.
 	 */
-	public static function move( array $ids, $folder_id ) {
+	public static function move( array $ids, $folder_id, $check = false ) {
 		global $wpdb;
 		$ids = array_values( array_filter( array_map( 'intval', $ids ) ) );
 		if ( ! $ids ) {
@@ -205,6 +207,20 @@ class Pixelpup_Folders {
 		// Keep only real media: an ID of a post or a page must never get a folder.
 		$in_ids = $wpdb->prepare( implode( ',', array_fill( 0, count( $ids ), '%d' ) ), $ids ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery, WordPress.DB.PreparedSQL, PluginCheck.Security.DirectDB.UnescapedDBParameter -- the list was built with %d placeholders.
 		$ids    = array_map( 'intval', $wpdb->get_col( "SELECT ID FROM {$wpdb->posts} WHERE post_type = 'attachment' AND ID IN ($in_ids)" ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery, WordPress.DB.PreparedSQL, PluginCheck.Security.DirectDB.UnescapedDBParameter -- the list was built with %d placeholders.
+		if ( $check && $ids ) {
+			_prime_post_caches( $ids, false, false );
+			$ids = array_values(
+				array_filter(
+					$ids,
+					static function ( $id ) {
+						return current_user_can( 'edit_post', $id );
+					}
+				)
+			);
+			if ( ! $ids ) {
+				return 0;
+			}
+		}
 		if ( ! $ids ) {
 			return 0;
 		}
@@ -249,9 +265,10 @@ class Pixelpup_Folders {
 	 * @param int   $target    Target folder term ID, 0 for unfiled.
 	 * @param int   $batch     Batch size.
 	 * @param int   $limit     Maximum media to move (0 = all).
+	 * @param bool  $check     Move only the media the current user may edit.
 	 * @return array{moved:int,batches:int}
 	 */
-	public static function move_selection( array $selection, $target, $batch = 2000, $limit = 0 ) {
+	public static function move_selection( array $selection, $target, $batch = 2000, $limit = 0, $check = false ) {
 		global $wpdb;
 		$where  = array( "p.post_type = 'attachment'" );
 		$join   = '';
@@ -299,7 +316,7 @@ class Pixelpup_Folders {
 				break;
 			}
 			$last   = (int) end( $ids );
-			$moved += self::move( $ids, $target );
+			$moved += self::move( $ids, $target, $check );
 			++$batches;
 		}
 		return array(

@@ -536,7 +536,7 @@ class Pixelpup_REST {
 	 * @param int $id Attachment ID.
 	 * @return bool
 	 */
-	private static function can_see( $id ) {
+	public static function can_see( $id ) {
 		$parent = (int) wp_get_post_parent_id( $id );
 		return ! $parent || current_user_can( 'read_post', $parent );
 	}
@@ -623,19 +623,9 @@ class Pixelpup_REST {
 			Pixelpup_Folders::start_undo( (string) $req['undo'] );
 		}
 		if ( is_array( $req['ids'] ) ) {
+			// Each media is checked against the user's own right to edit it, whatever their role on the library.
 			$ids = array_slice( array_map( 'intval', $req['ids'] ), 0, 2000 );
-			if ( ! current_user_can( self::manage_capability() ) ) {
-				// Without the right to manage the library, one can only file the media one may edit.
-				$ids = array_values(
-					array_filter(
-						$ids,
-						static function ( $id ) {
-							return current_user_can( 'edit_post', $id );
-						}
-					)
-				);
-			}
-			$n = Pixelpup_Folders::move( $ids, $folder );
+			$n   = Pixelpup_Folders::move( $ids, $folder, true );
 			Pixelpup_Folders::recount();
 			return rest_ensure_response( array( 'moved' => $n, 'done' => true ) );
 		}
@@ -649,7 +639,7 @@ class Pixelpup_REST {
 				// Media already in the target must not be walked again.
 				$sel['exclude_folder'] = $folder;
 			}
-			$res = Pixelpup_Folders::move_selection( $sel, $folder, 2000, $limit );
+			$res = Pixelpup_Folders::move_selection( $sel, $folder, 2000, $limit, true );
 			Pixelpup_Folders::recount();
 			return rest_ensure_response(
 				array(
@@ -668,7 +658,8 @@ class Pixelpup_REST {
 	 * @return WP_REST_Response
 	 */
 	public static function undo_move( $req ) {
-		return rest_ensure_response( array( 'restored' => Pixelpup_Folders::undo( (string) $req['token'] ) ) );
+		// Media the user can no longer edit are left where they are.
+		return rest_ensure_response( array( 'restored' => Pixelpup_Folders::undo( (string) $req['token'], true ) ) );
 	}
 
 	/**
@@ -681,6 +672,9 @@ class Pixelpup_REST {
 		$limit = max( 1, min( 5, (int) ( $req['limit'] ? $req['limit'] : 3 ) ) );
 		$done  = array();
 		foreach ( Pixelpup_Thumbnails::process( $limit, 20 ) as $id ) {
+			if ( ! self::can_see( $id ) ) {
+				continue; // The sizes are built, but nothing is shown about media attached to a post the user cannot read.
+			}
 			$thumb  = wp_get_attachment_image_src( $id, 'medium' );
 			$done[] = array(
 				'id'    => $id,
